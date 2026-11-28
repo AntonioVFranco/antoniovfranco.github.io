@@ -1,6 +1,6 @@
 import { articleSlugs } from './article-slugs.mjs';
 
-const supported = new Set(['en', 'pt', 'es', 'zh', 'ar', 'ru', 'it', 'fr', 'de', 'ja', 'ko']);
+const supported = new Set(["en", "hi", "pt", "es", "it", "fr", "de", "el", "tr", "fa", "ar", "ru", "uk", "zh", "ja", "ko"]);
 const sections = new Set(['blog', 'about', 'contact', 'research', 'open-source', 'privacy']);
 const countryGroups = {
   pt: 'BR PT AO MZ CV GW ST TL',
@@ -13,6 +13,11 @@ const countryGroups = {
   de: 'DE AT LI',
   ja: 'JP',
   ko: 'KR KP',
+  hi: 'IN',
+  fa: 'IR',
+  el: 'GR CY',
+  tr: 'TR',
+  uk: 'UA',
 };
 const countryLocale = new Map(Object.entries(countryGroups).flatMap(([language, countries]) =>
   countries.split(' ').map(country => [country, language])));

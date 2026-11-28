@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 from lxml import html
 
 DOMAIN = 'https://antoniovfranco.com'
-LANGUAGES = {'en', 'pt', 'es', 'zh', 'ar', 'ru', 'it', 'fr', 'de', 'ja', 'ko'}
+LANGUAGES = {'zh', 'fr', 'de', 'ja', 'it', 'ru', 'el', 'en', 'ko', 'hi', 'es', 'fa', 'pt', 'tr', 'ar', 'uk'}
 
 
 def parse(path):
@@ -70,7 +70,7 @@ for path in sorted(args.root.rglob('index.html')):
     lang = doc.get('lang').split('-')[0]
     choices = set(doc.xpath('//a[@data-lang-choice]/@data-lang-choice'))
     require(choices == LANGUAGES, rel, 'incomplete language selector')
-    require(doc.get('dir') == ('rtl' if lang == 'ar' else 'ltr'), rel, 'invalid direction')
+    require(doc.get('dir') == ('rtl' if lang in {'ar', 'fa'} else 'ltr'), rel, 'invalid direction')
     require(doc.get('data-theme') == 'dark', rel, 'invalid default theme')
     require(doc.xpath('string(//body/@data-analytics)') == expected_mode, rel, 'invalid analytics mode')
     require(len(doc.xpath('//h1')) == 1, rel, 'missing or multiple h1 elements')

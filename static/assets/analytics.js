@@ -15,7 +15,12 @@ const copy={
  fr:['Analyse des visites','Pouvons-nous utiliser Google Analytics pour comprendre les visites ? C’est facultatif.','Autoriser','Refuser','Préférences d’analyse','Votre choix a été réinitialisé.'],
  de:['Besuchsanalyse','Dürfen wir Google Analytics zur Auswertung der Besuche verwenden? Dies ist freiwillig.','Zulassen','Ablehnen','Analyse-Einstellungen','Ihre Auswahl wurde zurückgesetzt.'],
  ja:['アクセス解析','訪問状況を把握するために Google Analytics を使用してもよろしいですか？ 任意です。','許可する','拒否する','解析の設定','選択をリセットしました。'],
- ko:['방문 분석','방문 현황을 파악하기 위해 Google Analytics를 사용해도 될까요? 선택 사항입니다.','허용','거부','분석 설정','선택을 초기화했습니다.']
+ ko:['방문 분석','방문 현황을 파악하기 위해 Google Analytics를 사용해도 될까요? 선택 사항입니다.','허용','거부','분석 설정','선택을 초기화했습니다.'],
+ hi:["विज़िट का विश्लेषण","क्या हम विज़िट को समझने के लिए Google Analytics का उपयोग कर सकते हैं? यह वैकल्पिक है।","अनुमति दें","अस्वीकार करें","विश्लेषण की सेटिंग","आपकी पसंद रीसेट कर दी गई है।"],
+ fa:["تحلیل بازدیدهای سایت","آیا اجازه می‌دهید برای بررسی بازدیدها از Google Analytics استفاده کنیم؟ این کار اختیاری است.","اجازه می‌دهم","رد کردن","تنظیمات تحلیل بازدیدها","انتخاب شما بازنشانی شد."],
+ el:["Ανάλυση επισκέψεων","Μπορούμε να χρησιμοποιήσουμε το Google Analytics για την ανάλυση των επισκέψεων; Είναι προαιρετικό.","Να επιτραπεί","Απόρριψη","Ρυθμίσεις ανάλυσης","Η επιλογή σας επαναφέρθηκε."],
+ tr:["Ziyaret analizi","Ziyaretleri anlamak için Google Analytics kullanabilir miyiz? Bu isteğe bağlıdır.","İzin ver","Reddet","Analiz tercihleri","Seçiminiz sıfırlandı."],
+ uk:["Аналітика відвідувань","Чи можемо ми використовувати Google Analytics для аналізу відвідувань? Це необов’язково.","Дозволити","Відхилити","Налаштування аналітики","Ваш вибір скинуто."]
 }[lang];
 function stored(){try{return localStorage.getItem(key)}catch{return null}}
 function save(value){try{localStorage.setItem(key,value)}catch{}}

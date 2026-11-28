@@ -1,0 +1,235 @@
+.sq-demo {
+  margin-block: clamp(1.75rem, 4vw, 2.5rem);
+  padding: clamp(.75rem, 2.5vw, 1.25rem);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--surface);
+  color: var(--text);
+  font-size: .875rem;
+  line-height: 1.45;
+}
+
+.sq-demo h3 {
+  margin-block: .15rem .85rem;
+  padding-inline: .2rem;
+  font-size: clamp(1.05rem, 3vw, 1.32rem);
+  font-weight: 750;
+  text-wrap: pretty;
+}
+
+.sq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: .6rem;
+}
+
+.sq-stage {
+  display: grid;
+  align-items: center;
+  min-inline-size: 0;
+  padding: .25rem;
+  border: 1px solid var(--line);
+  border-radius: .9rem;
+  background: var(--bg);
+}
+
+.sq-stage svg {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  direction: ltr;
+}
+
+.sq-edge, .sq-axis, .sq-guide, .sq-grid, .sq-panel, .sq-curve {
+  fill: none;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.sq-edge { stroke: var(--text); stroke-width: 1.35; }
+.sq-axis { stroke: var(--strong-line); }
+.sq-guide { stroke: var(--strong-line); stroke-dasharray: 3 4; }
+.sq-grid { stroke: var(--line); }
+.sq-panel { fill: var(--surface); stroke: var(--line); }
+.sq-fill { fill: var(--link); opacity: .52; }
+.sq-label, .sq-axis-label {
+  fill: var(--muted);
+  font: 600 12px/1 var(--font);
+  font-variant-numeric: tabular-nums;
+}
+.sq-axis-label { fill: var(--subtle); font-size: 11px; }
+.sq-curve { stroke: var(--link); stroke-width: 2.5; stroke-linecap: round; }
+.sq-dot { fill: var(--link); stroke: var(--bg); stroke-width: 2; }
+
+.sq-controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: .75rem;
+  min-inline-size: 0;
+  padding: clamp(.75rem, 2vw, 1rem);
+  border: 1px solid var(--line);
+  border-radius: .9rem;
+  background: var(--bg);
+}
+
+.sq-position label {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .2rem .6rem;
+  color: var(--muted);
+  font-weight: 650;
+}
+
+.sq-position output {
+  color: var(--text);
+  font-weight: 800;
+}
+
+.sq-position output, .sq-area output { font-variant-numeric: tabular-nums; }
+
+.sq-position input {
+  --sq-progress: 40%;
+  appearance: none;
+  display: block;
+  inline-size: 100%;
+  block-size: 2.75rem;
+  margin: 0;
+  border-radius: .45rem;
+  background: transparent;
+  direction: ltr;
+  cursor: pointer;
+}
+
+.sq-position input::-webkit-slider-runnable-track {
+  block-size: .3rem;
+  border-radius: .3rem;
+  background: linear-gradient(to right, var(--link) var(--sq-progress), var(--strong-line) var(--sq-progress));
+}
+
+.sq-position input::-moz-range-track {
+  block-size: .3rem;
+  border-radius: .3rem;
+  background: linear-gradient(to right, var(--link) var(--sq-progress), var(--strong-line) var(--sq-progress));
+}
+
+.sq-position input::-webkit-slider-thumb {
+  appearance: none;
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  margin-block-start: -.425rem;
+  border: 2px solid var(--bg);
+  border-radius: 50%;
+  background: var(--link);
+  box-shadow: 0 0 0 1px var(--link);
+}
+
+.sq-position input::-moz-range-thumb {
+  box-sizing: border-box;
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  border: 2px solid var(--bg);
+  border-radius: 50%;
+  background: var(--link);
+  box-shadow: 0 0 0 1px var(--link);
+}
+
+.sq-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: .55rem;
+  padding-block-start: .65rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.sq-area { flex: 1 1 auto; color: var(--muted); font-size: .813rem; font-weight: 650; }
+.sq-area output { display: block; inline-size: fit-content; margin-block-start: .12rem; color: var(--text); font-size: 1.65rem; font-weight: 750; line-height: 1.15; }
+.sq-state {
+  display: block;
+  max-inline-size: 100%;
+  padding: .28rem .55rem;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--surface);
+  color: var(--text);
+  font-size: .75rem;
+  font-weight: 750;
+}
+.sq-demo[data-state="overlap"] .sq-state {
+  border-color: transparent;
+  background: var(--link-fill);
+  color: var(--link);
+}
+
+.sq-presets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .25rem;
+  margin-block-start: .6rem;
+  padding: .25rem;
+  border: 1px solid var(--line);
+  border-radius: .85rem;
+  background: var(--bg);
+}
+
+.sq-presets .data-button {
+  min-block-size: 2.75rem;
+  padding: .45rem .22rem;
+  border: 1px solid transparent;
+  border-radius: .6rem;
+  background: transparent;
+  color: var(--muted);
+  font-size: .813rem;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+.sq-presets .data-button:hover { background: var(--surface); color: var(--text); }
+.sq-presets .data-button[aria-pressed="true"] {
+  border-color: var(--link);
+  background: var(--link-fill);
+  color: var(--link);
+}
+
+.sq-demo button:focus-visible, .sq-demo input:focus-visible { outline-offset: 2px; }
+.sq-caption { margin-block-start: .65rem; padding-inline: .2rem; color: var(--subtle); font-size: .8rem; }
+
+.sq-video { margin-block: 2rem; }
+.sq-video video {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: .9rem;
+  background: #000;
+}
+.sq-video figcaption { margin-block-start: .45rem; color: var(--subtle); font-size: .875rem; }
+
+.sq-equation {
+  direction: ltr;
+  padding: .65rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--surface);
+  text-align: center;
+  font: 500 clamp(.875rem, 2.5vw, 1.05rem)/1.6 ui-monospace, monospace;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 620px) {
+  .sq-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (forced-colors: active) {
+  .sq-position input { appearance: auto; }
+  .sq-edge, .sq-axis, .sq-guide, .sq-grid, .sq-panel { stroke: CanvasText; }
+  .sq-panel { fill: Canvas; }
+  .sq-label, .sq-axis-label { fill: CanvasText; }
+  .sq-curve, .sq-dot { stroke: Highlight; }
+  .sq-fill, .sq-dot { fill: Highlight; }
+  .sq-presets .data-button[aria-pressed="true"] { border-color: Highlight; }
+}

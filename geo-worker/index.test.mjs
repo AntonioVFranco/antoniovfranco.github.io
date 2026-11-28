@@ -29,15 +29,15 @@ test('country routing and English fallback', () => {
 });
 
 test('localized paths are authoritative and do not loop', () => {
-  for (const locale of ['en', 'pt', 'es', 'zh', 'ar', 'ru', 'it', 'fr', 'de', 'ja', 'ko']) {
+  for (const locale of Object.keys(articleSlugs['ai-mathematics-001'])) {
     assert.equal(target(`/${locale}/`, { country: 'BR' }), undefined);
     assert.equal(target(`/blog/${locale}/index.html`, { country: 'JP' }), undefined);
-    assert.equal(target(`/articles/${articleSlugs.agents[locale]}/${locale}/`, { country: 'FR' }), undefined);
+    assert.equal(target(`/articles/${articleSlugs['ai-mathematics-001'][locale]}/${locale}/`, { country: 'FR' }), undefined);
   }
 });
 
-test('legacy article slugs map to the localized article for every language', () => {
-  const countries = { en: 'US', pt: 'BR', es: 'ES', zh: 'CN', ar: 'SA', ru: 'RU', it: 'IT', fr: 'FR', de: 'DE', ja: 'JP', ko: 'KR' };
+test('article entry slugs map to the localized article for every language', () => {
+  const countries = { en: 'US', pt: 'BR', es: 'ES', zh: 'CN', ar: 'SA', ru: 'RU', it: 'IT', fr: 'FR', de: 'DE', ja: 'JP', ko: 'KR', hi: 'IN', fa: 'IR', el: 'GR', tr: 'TR', uk: 'UA' };
   for (const [id, slugs] of Object.entries(articleSlugs)) {
     for (const [locale, country] of Object.entries(countries)) {
       assert.equal(target(`/articles/${id}/`, { country }), `https://antoniovfranco.com/articles/${encodeURI(slugs[locale])}/${locale}/`);

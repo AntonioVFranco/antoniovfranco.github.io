@@ -258,3 +258,12 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Keep the featured article and archive readable while the blog has one entry. */
+.editorial-grid-single, .stories-grid-single { grid-template-columns: minmax(0, 1fr); }
+.editorial-grid-single .lead-story { max-inline-size: 50rem; }
+.stories-grid-single .story { max-inline-size: 36rem; }
+[dir="rtl"] :is(.masthead h1, .archive-title, .article-header h1, .feature-copy h2, .story h3,
+  .article-dek, .prose h2, .privacy-page h1),
+:lang(hi) :is(.masthead h1, .archive-title, .article-header h1, .feature-copy h2, .story h3,
+  .article-dek, .prose h2, .privacy-page h1) { letter-spacing: normal; }

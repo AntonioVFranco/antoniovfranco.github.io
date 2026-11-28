@@ -66,7 +66,7 @@
   if (search) {
     const buttons = [...document.querySelectorAll('[data-category-filter]')];
     const stories = [...document.querySelectorAll('[data-category]')];
-    const normalize = text => text.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
+    const normalize = text => text.toLocaleLowerCase(root.lang).normalize('NFD').replace(/([\p{Script=Latin}\p{Script=Greek}])\p{M}+/gu, '$1');
     const filters = buttons.map(button => button.dataset.categoryFilter);
     let category = filters.includes(params.get('topic')) ? params.get('topic') : 'all';
 
