@@ -16,5 +16,23 @@ export const articleSlugs = {
     "el": "πότε-επικαλύπτονται-δύο-τετράγωνα",
     "tr": "iki-kare-ne-zaman-ortusur",
     "uk": "коли-два-квадрати-перекриваються"
+  },
+  "universeamplun-beta-01": {
+    "ar": "universeamplun-beta-01",
+    "de": "universeamplun-beta-01",
+    "el": "universeamplun-beta-01",
+    "en": "universeamplun-beta-01",
+    "es": "universeamplun-beta-01",
+    "fa": "universeamplun-beta-01",
+    "fr": "universeamplun-beta-01",
+    "hi": "universeamplun-beta-01",
+    "it": "universeamplun-beta-01",
+    "ja": "universeamplun-beta-01",
+    "ko": "universeamplun-beta-01",
+    "pt": "universeamplun-beta-01",
+    "ru": "universeamplun-beta-01",
+    "tr": "universeamplun-beta-01",
+    "uk": "universeamplun-beta-01",
+    "zh": "universeamplun-beta-01"
   }
 };

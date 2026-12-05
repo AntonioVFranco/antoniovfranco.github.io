@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>UniverseAmplun Beta 0.1: from exploring space to observing the sky | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css">
+<link rel="icon" href="../../../favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<link rel="icon" href="../../../favicon.png" type="image/png" sizes="64x64">
+<meta name="description" content="An astronomy simulator that brings spaceflight, sky observation and ephemeris calculations together in one Android app.">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:type" content="article">
+<meta property="og:title" content="UniverseAmplun Beta 0.1: from exploring space to observing the sky">
+<meta property="og:description" content="An astronomy simulator that brings spaceflight, sky observation and ephemeris calculations together in one Android app.">
+<meta property="og:url" content="https://antoniovfranco.com/articles/universeamplun-beta-01/en/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN"><meta property="og:locale:alternate" content="pt_BR"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="it_IT"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="el_GR"><meta property="og:locale:alternate" content="tr_TR"><meta property="og:locale:alternate" content="fa_IR"><meta property="og:locale:alternate" content="ar_SA"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="uk_UA"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:image" content="https://antoniovfranco.com/assets/universeamplun-beta-01-cover.png">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/universeamplun-beta-01-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Cover artwork showing the Earth at night, with the Americas and city lights visible.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UniverseAmplun Beta 0.1: from exploring space to observing the sky">
+<meta name="twitter:description" content="An astronomy simulator that brings spaceflight, sky observation and ephemeris calculations together in one Android app.">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/universeamplun-beta-01-cover.png">
+<meta name="twitter:image:alt" content="Cover artwork showing the Earth at night, with the Americas and city lights visible.">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/en/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"},"worksFor":{"@id":"https://solutions.huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"Organization","@id":"https://solutions.huyawo.com/#organization","name":"Huyawo Solutions","url":"https://solutions.huyawo.com/","founder":{"@id":"https://antoniovfranco.com/#person"},"parentOrganization":{"@id":"https://huyawo.com/#organization"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#webpage","url":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/","name":"UniverseAmplun Beta 0.1: from exploring space to observing the sky","description":"An astronomy simulator that brings spaceflight, sky observation and ephemeris calculations together in one Android app.","inLanguage":"en","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/universeamplun-beta-01-cover.png","contentUrl":"https://antoniovfranco.com/assets/universeamplun-beta-01-cover.png","width":1672,"height":941,"caption":"Cover artwork showing the Earth at night, with the Americas and city lights visible."},"mainEntity":{"@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#article"},"breadcrumb":{"@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#breadcrumb"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#article","url":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/","headline":"UniverseAmplun Beta 0.1: from exploring space to observing the sky","description":"An astronomy simulator that brings spaceflight, sky observation and ephemeris calculations together in one Android app.","inLanguage":"en","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/universeamplun-beta-01-cover.png","contentUrl":"https://antoniovfranco.com/assets/universeamplun-beta-01-cover.png","width":1672,"height":941,"caption":"Cover artwork showing the Earth at night, with the Americas and city lights visible."},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#webpage"},"articleSection":"Astronomy and engineering","articleBody":"Exploring space and observing the sky start from different perspectives. In the first, we can move around the objects we are looking at. In the second, we need to know where we are and when we are looking. I started building UniverseAmplun with flight and the visual representation of space, then added sky observation and scientific tools. That work led to three modes: Flight, Sky and Science. In this article, I start with a view of Saturn and follow the simulator from a visual exploration to an observing question, a calculation and a comparison against an external reference. Download the free Android APK Navigating space In Flight, we can move through three-dimensional space and change our position relative to the objects around us. Choose an object in the Atlas, then decide how to reach it. Travel starts a guided trip. Visit moves you straight to its vicinity. Orbit lets you look at the object from different positions around it. The two zoom controls do different things. Three-dimensional zoom moves the camera. Optical changes the magnification without moving it. Saturn makes that distinction easy to see. As we move around the planet in Orbit, its rings come into view at different angles. Saturn in Flight mode. Texture by Björn Jónsson, based on Cassini ISS and Voyager 2 imagery. The Saturn texture is a mosaic by Björn Jónsson, made from Cassini and Voyager 2 imagery. The planet's flattening is modelled, and the ring profile draws on data from the Planetary Data System (PDS). The rendering includes shadows between the planet and its rings. The data behind the rendering and the image on the screen are not the same thing. This is not a photograph taken at that instant. It is a view built from those inputs. The camera and positions use double precision. The brightness of distant points and the placement of labels are visual choices that help make the scene readable. Guided trips are shortened for navigation. The spacecraft uses a kinematic model, so its travel time to Saturn does not represent the duration of a physical spaceflight. Seeing Saturn from other angles is part of exploring it. To find where an object appears in the sky for someone on Earth, we need a different calculation. The sky from an observer's location UniverseAmplun separates these perspectives into three modes. Each one places the observer in a different relationship to the object. Three ways to explore Choose a mode to see the question it helps answer. Flight Sky Science How can I explore an object from different positions? Navigate in three dimensions and move around a target. Where does an object appear in my sky right now? Look up its apparent position for a time and place. How does an object's position change over time? Calculate, compare and export ephemeris series. In Sky, the apparent position is calculated for the observer's location. This is a topocentric view: the calculation accounts for the location, the time and the refraction setting. Take an observer in São Paulo at 21:00 UTC on 4 December 2026. For this example, the latitude is 23.5505 degrees south, the longitude is 46.6333 degrees west and the elevation is 760 metres. Atmospheric refraction is switched off. With those conditions set, we can calculate where an object appears for that observer at that instant. Refraction changes an object's apparent altitude near the horizon. When enabled, the app calculates it using a standard atmosphere. The location shown in Sky needs to be read in light of those inputs. Changing them changes the observing question. From observation to calculation Once we know where an object appears, we can ask how its altitude changes over the next few hours. With two targets, we can also measure how close they appear to each other. That is what the Science mode is for. The ephemeris tool calculates time series of up to seven days and compares two targets. Its charts show altitude and angular separation. Comparing the ephemerides of Jupiter and Europa in Science. Instead of checking the sky at successive times, we can look through the series and identify the moments that interest us. The app can also estimate when an object crosses an altitude we choose, and show twilight times. Select a sample in Science and you can open Sky at that instant. That lets us examine the view and the numbers under the same observing conditions. The series can be exported as CSV or VOTable 1.4. VOTable is an interchange format supported by other astronomy tools. One question remains: how do the app's calculations compare with an external reference? Comparing with NASA/JPL Horizons During development, I compared apparent positions from UniverseAmplun with NASA/JPL Horizons, the Jet Propulsion Laboratory's ephemeris system. I used the São Paulo observing conditions above for four objects: the Moon, Mars, Jupiter and Europa. I measured the separation between the directions calculated by the app and Horizons in equatorial and horizontal coordinates. The differences are in arcseconds. Differences from NASA/JPL Horizons São Paulo, 4 December 2026 at 21:00 UTC, elevation 760 metres, refraction off. Chart Table Object Equatorial (Arcseconds) Horizontal (Arcseconds) Moon 2.38 1.23 Mars 0.98 1.68 Jupiter 2.65 4.09 Europa 2.68 4.11 Object Moon Mars Jupiter Europa Arcseconds Equatorial Horizontal Moon Equatorial 2.38 2.38 Arcseconds Horizontal 1.23 1.23 Arcseconds Mars Equatorial 0.98 0.98 Arcseconds Horizontal 1.68 1.68 Arcseconds Jupiter Equatorial 2.65 2.65 Arcseconds Horizontal 4.09 4.09 Arcseconds Europa Equatorial 2.68 2.68 Arcseconds Horizontal 4.11 4.11 Arcseconds In this check, Mars had the smallest equatorial difference, at 0.98 arcseconds. The Moon had the smallest horizontal difference, at 1.23 arcseconds. Those results apply to the four objects, the instant and the conditions used in the check. They do not establish the app's accuracy for other times, locations or atmospheric conditions. The app accepts dates from 1900 to 2200. This test does not establish the same accuracy across that range. The rendering of distant objects and black holes also includes approximations. I also tested the Alpha 0.1.5 build in an Android 15 emulator. I checked flight, orbit and Sky, compared two targets in a 13-sample series and validated the exported VOTable. Those tests do not measure performance on a phone. UniverseAmplun runs offline on Android 8.0 or later, uses OpenGL ES 2.0 and has an English interface. What interests me is being able to move from a view of Saturn to a question about the sky, then check the calculation. The image helps start the investigation. The answer rests on the observing conditions and the comparison with a reference. References NASA/JPL, Horizons System Manual IVOA, VOTable 1.4 specification Björn Jónsson, Saturn mosaic","datePublished":"2026-12-05","dateModified":"2026-12-05","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#section-1","name":"Navigating space"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#section-2","name":"The sky from an observer's location"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#section-3","name":"From observation to calculation"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#section-4","name":"Comparing with NASA/JPL Horizons"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#section-5","name":"References"}],"citation":[{"@type":"CreativeWork","url":"https://ssd.jpl.nasa.gov/horizons/manual.html","name":"NASA/JPL, Horizons System Manual"},{"@type":"CreativeWork","url":"https://www.ivoa.net/documents/VOTable/20191021/REC-VOTable-1.4-20191021.html","name":"IVOA, VOTable 1.4 specification"},{"@type":"CreativeWork","url":"https://bjj.mmedia.is/data/saturn/","name":"Björn Jónsson, Saturn mosaic"}],"translationOfWork":{"@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/pt/#article"}},{"@type":"BreadcrumbList","@id":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Blog","item":"https://antoniovfranco.com/blog/en/"},{"@type":"ListItem","position":2,"name":"UniverseAmplun Beta 0.1: from exploring space to observing the sky","item":"https://antoniovfranco.com/articles/universeamplun-beta-01/en/"}]}]}</script>
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<link rel="canonical" href="https://antoniovfranco.com/articles/universeamplun-beta-01/en/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/universeamplun-beta-01/en/"><link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/universeamplun-beta-01/hi/"><link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/universeamplun-beta-01/pt/"><link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/universeamplun-beta-01/es/"><link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/universeamplun-beta-01/it/"><link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/universeamplun-beta-01/fr/"><link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/universeamplun-beta-01/de/"><link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/universeamplun-beta-01/el/"><link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/universeamplun-beta-01/tr/"><link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/universeamplun-beta-01/fa/"><link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/universeamplun-beta-01/ar/"><link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/universeamplun-beta-01/ru/"><link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/universeamplun-beta-01/uk/"><link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/universeamplun-beta-01/zh/"><link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/universeamplun-beta-01/ja/"><link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/universeamplun-beta-01/ko/"><link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/universeamplun-beta-01/en/"><link rel="alternate" type="application/rss+xml" title="Antonio V. Franco" href="../../../blog/en/index.xml">
+<link rel="preload" as="image" href="/assets/universeamplun-beta-01-cover.png">
+<script src="../../../assets/editorial.js" defer></script>
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<script src="../../../assets/article-data.js" defer></script>
+<script src="../../../assets/analytics-config.js" defer></script>
+<script src="../../../assets/analytics.js" defer></script>
+<meta property="article:section" content="Astronomy and engineering"><link rel="stylesheet" href="/assets/universeamplun-beta-01.css">
+<script src="/assets/universeamplun-beta-01.js" defer></script>
+</head>
+<body data-analytics="production">
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand" href="../../../en/" aria-label="Antonio V. Franco">
+    <img class="brand-dark" src="../../../assets/antonio-logo-dark.png" alt="" width="1487" height="578">
+    <img class="brand-light" src="../../../assets/antonio-logo-light.png" alt="" width="1487" height="578">
+  </a>
+  <nav class="header-actions" aria-label="Browse all articles">
+    <a class="header-link" href="../../../blog/en/">Blog</a>
+    <a class="header-link" href="https://solutions.huyawo.com/" target="_blank" rel="noopener">Huyawo Solutions</a>
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="Choose language · English"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">EN</span></summary>
+        <ul class="language-menu"><li><a href="/articles/universeamplun-beta-01/en/" data-lang-choice="en" hreflang="en" lang="en" aria-current="page"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/universeamplun-beta-01/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/universeamplun-beta-01/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/universeamplun-beta-01/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/universeamplun-beta-01/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/universeamplun-beta-01/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/universeamplun-beta-01/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/universeamplun-beta-01/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/universeamplun-beta-01/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/universeamplun-beta-01/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/universeamplun-beta-01/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/universeamplun-beta-01/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/universeamplun-beta-01/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/universeamplun-beta-01/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/universeamplun-beta-01/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/universeamplun-beta-01/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="Toggle light theme" title="Toggle light theme" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">Astronomy and engineering</span></div>
+  <h1>UniverseAmplun Beta 0.1: from exploring space to observing the sky</h1>
+  <p class="article-byline">Antonio V. Franco</p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">Read article</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/universeamplun-beta-01/en/" data-copied="Link copied" data-copy-label="Copy link"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>Share</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/universeamplun-beta-01-cover.png" width="1672" height="941" alt="Cover artwork showing the Earth at night, with the Americas and city lights visible." fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+  <p class="article-dek">An astronomy simulator that brings spaceflight, sky observation and ephemeris calculations together in one Android app.</p>
+  <aside class="toc"><details><summary>On this page</summary><nav aria-label="On this page"><ul>
+<li><a href="#section-1">Navigating space</a>
+</li>
+<li><a href="#section-2">The sky from an observer's location</a>
+</li>
+<li><a href="#section-3">From observation to calculation</a>
+</li>
+<li><a href="#section-4">Comparing with NASA/JPL Horizons</a>
+</li>
+<li><a href="#section-5">References</a>
+</li>
+</ul></nav></details></aside>
+  <article class="prose" id="article-text">
+<p>Exploring space and observing the sky start from different perspectives. In the first, we can move around the objects we are looking at. In the second, we need to know where we are and when we are looking.</p>
+<p>I started building UniverseAmplun with flight and the visual representation of space, then added sky observation and scientific tools. That work led to three modes: Flight, Sky and Science.</p>
+<p>In this article, I start with a view of Saturn and follow the simulator from a visual exploration to an observing question, a calculation and a comparison against an external reference.</p>
+<p class="ua-download"><a href="https://github.com/AntonioVFranco/UniverseAmplun">Download the free Android APK</a>
+</p>
+<section id="section-1"><h2>Navigating space</h2>
+<p>In Flight, we can move through three-dimensional space and change our position relative to the objects around us.</p>
+<p>Choose an object in the Atlas, then decide how to reach it. Travel starts a guided trip. Visit moves you straight to its vicinity. Orbit lets you look at the object from different positions around it.</p>
+<p>The two zoom controls do different things. Three-dimensional zoom moves the camera. Optical changes the magnification without moving it.</p>
+<p>Saturn makes that distinction easy to see. As we move around the planet in Orbit, its rings come into view at different angles.</p>
+<figure class="ua-capture"><img src="/assets/universeamplun-beta-01-flight.png" alt="Saturn and its rings in the UniverseAmplun Orbit interface" width="1600" height="900" loading="lazy" decoding="async">
+<figcaption>Saturn in Flight mode. Texture by Björn Jónsson, based on Cassini ISS and Voyager 2 imagery.</figcaption>
+</figure>
+<p>The Saturn texture is a mosaic by Björn Jónsson, made from Cassini and Voyager 2 imagery. The planet's flattening is modelled, and the ring profile draws on data from the Planetary Data System (PDS). The rendering includes shadows between the planet and its rings.</p>
+<p>The data behind the rendering and the image on the screen are not the same thing. This is not a photograph taken at that instant. It is a view built from those inputs.</p>
+<p>The camera and positions use double precision. The brightness of distant points and the placement of labels are visual choices that help make the scene readable.</p>
+<p>Guided trips are shortened for navigation. The spacecraft uses a kinematic model, so its travel time to Saturn does not represent the duration of a physical spaceflight.</p>
+<p>Seeing Saturn from other angles is part of exploring it. To find where an object appears in the sky for someone on Earth, we need a different calculation.</p>
+</section>
+<section id="section-2"><h2>The sky from an observer's location</h2>
+<p>UniverseAmplun separates these perspectives into three modes. Each one places the observer in a different relationship to the object.</p>
+<div class="article-data ua-widget" role="region" aria-labelledby="ua-modes-title"><h3 id="ua-modes-title">Three ways to explore</h3>
+<p>Choose a mode to see the question it helps answer.</p>
+<div hidden="" data-ua-modes=""><button type="button" aria-controls="ua-mode-flight" aria-pressed="false">Flight</button>
+<button type="button" aria-controls="ua-mode-sky" aria-pressed="false">Sky</button>
+<button type="button" aria-controls="ua-mode-science" aria-pressed="false">Science</button>
+</div>
+<div id="ua-mode-flight" data-ua-panel=""><h4>How can I explore an object from different positions?</h4>
+<p>Navigate in three dimensions and move around a target.</p>
+</div>
+<div id="ua-mode-sky" data-ua-panel=""><h4>Where does an object appear in my sky right now?</h4>
+<p>Look up its apparent position for a time and place.</p>
+</div>
+<div id="ua-mode-science" data-ua-panel=""><h4>How does an object's position change over time?</h4>
+<p>Calculate, compare and export ephemeris series.</p>
+</div>
+</div>
+<p>In Sky, the apparent position is calculated for the observer's location. This is a topocentric view: the calculation accounts for the location, the time and the refraction setting.</p>
+<p>Take an observer in São Paulo at 21:00 UTC on 4 December 2026.</p>
+<p>For this example, the latitude is 23.5505 degrees south, the longitude is 46.6333 degrees west and the elevation is 760 metres. Atmospheric refraction is switched off.</p>
+<p>With those conditions set, we can calculate where an object appears for that observer at that instant.</p>
+<p>Refraction changes an object's apparent altitude near the horizon. When enabled, the app calculates it using a standard atmosphere.</p>
+<p>The location shown in Sky needs to be read in light of those inputs. Changing them changes the observing question.</p>
+</section>
+<section id="section-3"><h2>From observation to calculation</h2>
+<p>Once we know where an object appears, we can ask how its altitude changes over the next few hours. With two targets, we can also measure how close they appear to each other.</p>
+<p>That is what the Science mode is for.</p>
+<p>The ephemeris tool calculates time series of up to seven days and compares two targets. Its charts show altitude and angular separation.</p>
+<figure class="ua-capture"><img src="/assets/universeamplun-beta-01-science.png" alt="Ephemeris chart for Jupiter and Europa in the UniverseAmplun Science interface" width="1600" height="900" loading="lazy" decoding="async">
+<figcaption>Comparing the ephemerides of Jupiter and Europa in Science.</figcaption>
+</figure>
+<p>Instead of checking the sky at successive times, we can look through the series and identify the moments that interest us.</p>
+<p>The app can also estimate when an object crosses an altitude we choose, and show twilight times.</p>
+<p>Select a sample in Science and you can open Sky at that instant.</p>
+<p>That lets us examine the view and the numbers under the same observing conditions.</p>
+<p>The series can be exported as CSV or VOTable 1.4. VOTable is an interchange format supported by other astronomy tools.</p>
+<p>One question remains: how do the app's calculations compare with an external reference?</p>
+</section>
+<section id="section-4"><h2>Comparing with NASA/JPL Horizons</h2>
+<p>During development, I compared apparent positions from UniverseAmplun with NASA/JPL Horizons, the Jet Propulsion Laboratory's ephemeris system.</p>
+<p>I used the São Paulo observing conditions above for four objects: the Moon, Mars, Jupiter and Europa.</p>
+<p>I measured the separation between the directions calculated by the app and Horizons in equatorial and horizontal coordinates. The differences are in arcseconds.</p>
+<div class="article-data ua-widget" role="region" aria-labelledby="ua-horizons-title"><h3 id="ua-horizons-title">Differences from NASA/JPL Horizons</h3>
+<p>São Paulo, 4 December 2026 at 21:00 UTC, elevation 760 metres, refraction off.</p>
+<div hidden="" data-ua-views=""><button type="button" aria-controls="ua-chart" aria-pressed="false">Chart</button>
+<button type="button" aria-controls="ua-data" aria-pressed="true">Table</button>
+</div>
+<div id="ua-data" data-ua-panel=""><table><thead><tr><th scope="col">Object</th>
+<th scope="col">Equatorial (Arcseconds)</th>
+<th scope="col">Horizontal (Arcseconds)</th>
+</tr>
+</thead>
+<tbody><tr><th scope="row">Moon</th>
+<td dir="ltr">2.38</td>
+<td dir="ltr">1.23</td>
+</tr>
+<tr><th scope="row">Mars</th>
+<td dir="ltr">0.98</td>
+<td dir="ltr">1.68</td>
+</tr>
+<tr><th scope="row">Jupiter</th>
+<td dir="ltr">2.65</td>
+<td dir="ltr">4.09</td>
+</tr>
+<tr><th scope="row">Europa</th>
+<td dir="ltr">2.68</td>
+<td dir="ltr">4.11</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="ua-chart" data-ua-panel="" hidden=""><div class="ua-chart-filters"><label><span>Object</span>
+<select data-ua-object=""><option value="0">Moon</option>
+<option value="1">Mars</option>
+<option value="2">Jupiter</option>
+<option value="3">Europa</option>
+</select>
+</label>
+<label><span>Arcseconds</span>
+<select data-ua-metric=""><option value="equatorial">Equatorial</option>
+<option value="horizontal">Horizontal</option>
+</select>
+</label>
+</div>
+<output data-ua-result="" aria-live="polite"></output>
+<ul class="ua-chart-points"><li data-ua-point="0"><strong>Moon</strong>
+<div class="ua-chart-series"><div data-ua-metric="equatorial"><span>Equatorial</span>
+<meter min="0" max="4.11" value="2.38" aria-hidden="true">2.38</meter>
+<b dir="auto">2.38 Arcseconds</b>
+</div>
+<div data-ua-metric="horizontal"><span>Horizontal</span>
+<meter min="0" max="4.11" value="1.23" aria-hidden="true">1.23</meter>
+<b dir="auto">1.23 Arcseconds</b>
+</div>
+</div>
+</li>
+<li data-ua-point="1"><strong>Mars</strong>
+<div class="ua-chart-series"><div data-ua-metric="equatorial"><span>Equatorial</span>
+<meter min="0" max="4.11" value="0.98" aria-hidden="true">0.98</meter>
+<b dir="auto">0.98 Arcseconds</b>
+</div>
+<div data-ua-metric="horizontal"><span>Horizontal</span>
+<meter min="0" max="4.11" value="1.68" aria-hidden="true">1.68</meter>
+<b dir="auto">1.68 Arcseconds</b>
+</div>
+</div>
+</li>
+<li data-ua-point="2"><strong>Jupiter</strong>
+<div class="ua-chart-series"><div data-ua-metric="equatorial"><span>Equatorial</span>
+<meter min="0" max="4.11" value="2.65" aria-hidden="true">2.65</meter>
+<b dir="auto">2.65 Arcseconds</b>
+</div>
+<div data-ua-metric="horizontal"><span>Horizontal</span>
+<meter min="0" max="4.11" value="4.09" aria-hidden="true">4.09</meter>
+<b dir="auto">4.09 Arcseconds</b>
+</div>
+</div>
+</li>
+<li data-ua-point="3"><strong>Europa</strong>
+<div class="ua-chart-series"><div data-ua-metric="equatorial"><span>Equatorial</span>
+<meter min="0" max="4.11" value="2.68" aria-hidden="true">2.68</meter>
+<b dir="auto">2.68 Arcseconds</b>
+</div>
+<div data-ua-metric="horizontal"><span>Horizontal</span>
+<meter min="0" max="4.11" value="4.11" aria-hidden="true">4.11</meter>
+<b dir="auto">4.11 Arcseconds</b>
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<p>In this check, Mars had the smallest equatorial difference, at 0.98 arcseconds. The Moon had the smallest horizontal difference, at 1.23 arcseconds.</p>
+<p>Those results apply to the four objects, the instant and the conditions used in the check. They do not establish the app's accuracy for other times, locations or atmospheric conditions.</p>
+<p>The app accepts dates from 1900 to 2200. This test does not establish the same accuracy across that range. The rendering of distant objects and black holes also includes approximations.</p>
+<p>I also tested the Alpha 0.1.5 build in an Android 15 emulator. I checked flight, orbit and Sky, compared two targets in a 13-sample series and validated the exported VOTable. Those tests do not measure performance on a phone.</p>
+<p>UniverseAmplun runs offline on Android 8.0 or later, uses OpenGL ES 2.0 and has an English interface.</p>
+<p>What interests me is being able to move from a view of Saturn to a question about the sky, then check the calculation. The image helps start the investigation. The answer rests on the observing conditions and the comparison with a reference.</p>
+</section>
+<section id="section-5"><h2>References</h2>
+<ul><li><a href="https://ssd.jpl.nasa.gov/horizons/manual.html">NASA/JPL, Horizons System Manual</a>
+</li>
+<li><a href="https://www.ivoa.net/documents/VOTable/20191021/REC-VOTable-1.4-20191021.html">IVOA, VOTable 1.4 specification</a>
+</li>
+<li><a href="https://bjj.mmedia.is/data/saturn/">Björn Jónsson, Saturn mosaic</a>
+</li>
+</ul>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small>© Antonio V. Franco</small>
+  <div class="footer-links"><a href="https://solutions.huyawo.com/">Huyawo Solutions</a><a href="../../../privacy/en/">Privacy</a></div>
+</div></footer>
+</body>
+</html>
