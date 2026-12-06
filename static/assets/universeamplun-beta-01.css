@@ -9,13 +9,103 @@
 .ua-chart-points li { margin-block: 1rem; }
 .ua-chart-series > div { display: grid; grid-template-columns: minmax(5em, 1.2fr) minmax(2em, 1.5fr) auto; align-items: center; gap: 0.4em; }
 .ua-chart-series span { overflow-wrap: anywhere; }
-.ua-widget meter { inline-size: 100%; }
+/* Preserve the native meter value and paint the fill in the article palette. */
+.ua-widget meter {
+  display: block;
+  appearance: none;
+  -webkit-appearance: none;
+  inline-size: 100%;
+  min-inline-size: 0;
+  block-size: .55rem;
+  background: var(--plot-track, #e4e7ec);
+  border-radius: 999px;
+}
+.ua-widget meter::-webkit-meter-bar {
+  block-size: 100%;
+  background: var(--plot-track, #e4e7ec);
+  border: 0;
+  border-radius: 999px;
+  box-shadow: none;
+}
+.ua-widget meter::-webkit-meter-optimum-value {
+  background: var(--plot-fill, #246bdd);
+  border-radius: 999px;
+}
+.ua-widget meter::-webkit-meter-suboptimum-value {
+  background: var(--plot-fill, #246bdd);
+  border-radius: 999px;
+}
+.ua-widget meter::-webkit-meter-even-less-good-value {
+  background: var(--plot-fill, #246bdd);
+  border-radius: 999px;
+}
+.ua-widget meter::-moz-meter-bar {
+  background: var(--plot-fill, #246bdd);
+  border-radius: 999px;
+}
 .ua-capture { margin: 1.5rem 0; }
 .ua-capture img { display: block; max-inline-size: 100%; block-size: auto; margin-inline: auto; border-radius: 0.45rem; }
 .ua-capture figcaption { margin-block-start: 0.65rem; font-size: 0.9em; }
-.ua-chart-filters { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: .8rem; }
-.ua-chart-filters label { display: grid; gap: .25rem; }
-.ua-chart-filters select { min-block-size: 44px; max-inline-size: 100%; padding: .25rem .5rem; color: inherit; background: var(--surface, #20232b); font: inherit; }
+.ua-chart-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.4rem), 1fr));
+  gap: .7rem;
+  margin-block: 1rem;
+  max-inline-size: 30rem;
+}
+.ua-chart-filters label {
+  position: relative;
+  display: flex;
+  min-inline-size: 0;
+  flex-direction: column;
+  justify-content: end;
+  gap: .32rem;
+}
+.ua-chart-filters label > span {
+  font-size: .88em;
+  font-weight: 700;
+  color: var(--data-muted);
+  overflow-wrap: anywhere;
+}
+.ua-chart-filters label::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset-inline-end: 1rem;
+  inset-block-end: 1.33rem;
+  inline-size: .45rem;
+  block-size: .45rem;
+  border-right: 2px solid var(--data-accent, currentColor);
+  border-bottom: 2px solid var(--data-accent, currentColor);
+  transform: rotate(45deg);
+}
+.ua-chart-filters select {
+  appearance: none;
+  -webkit-appearance: none;
+  inline-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 48px;
+  padding: .65rem .8rem;
+  padding-inline-end: 2.25rem;
+  border: 1px solid var(--strong-line, #777);
+  border-radius: .8rem;
+  background: var(--bg, Canvas);
+  color: var(--data-ink, CanvasText);
+  font: inherit;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.ua-chart-filters select:hover { border-color: var(--data-accent); }
+.ua-chart-filters select:focus-visible {
+  outline: 2px solid var(--focus, currentColor);
+  outline-offset: 2px;
+}
 .ua-chart-filters option { background: Canvas; color: CanvasText; }
+@media (forced-colors: active) {
+  .ua-chart-filters label::after { display: none; }
+  .ua-chart-filters select { appearance: auto; padding-inline-end: .8rem; }
+  .ua-widget meter { appearance: auto; -webkit-appearance: auto; }
+}
 .ua-chart-points [data-ua-selected] { outline: 1px solid currentColor; outline-offset: .28rem; border-radius: .2rem; }
 .ua-widget [data-ua-result] { font-weight: 700; }
