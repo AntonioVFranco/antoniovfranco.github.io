@@ -50,3 +50,24 @@ release date used for sitemap modification dates; do not invent editorial dates.
 
 See `HERMES-HANDOFF.md`, `reports/SEO-GEO-AUDIT.md` and
 `reports/validation.json` for the scope and verification evidence.
+
+## Current article search workflow (16 languages)
+
+The Pages workflow runs `python3 scripts/prepare-article-data.py` and
+`python3 scripts/validate-editorial.py` before publishing `static/`. The first
+command also prepares the article search block and the optional `static/llms.txt`
+index. Commit the generated files as well as the article sources. New articles
+use an English slug shared by the localized routes; leave existing public paths
+in place unless a migration also preserves the old links.
+
+For each published translation, keep the URL, primary heading, local description,
+cover and author consistent with its server-delivered `BlogPosting` graph. Include
+dates only when known and use direct reference links in the article. Update the
+reciprocal alternatives, sitemap and language feed together. Keep essential text
+and references in HTML, independent of interactive components. The search check
+cross-validates these signals, checks crawl access for Googlebot, Bingbot and
+OAI-SearchBot and does not change the robots policy.
+
+Search guidance: [Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+and [OpenAI crawler documentation](https://developers.openai.com/api/docs/bots).
+The discovery index is supplementary and does not guarantee indexing or citations.

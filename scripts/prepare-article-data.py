@@ -6,6 +6,8 @@ import posixpath
 
 from lxml import html
 
+from article_search import prepare_search
+
 
 ASSETS = (('link', 'href', 'article-data.css'), ('script', 'src', 'article-data.js'))
 
@@ -41,6 +43,7 @@ def main():
     root = parser.parse_args().root
     articles = sorted((root / 'articles').glob('*/*/index.html'))
     changed = sum(prepare_page(page, root) for page in articles)
+    prepare_search(root)
     print(f'Article data components available on {len(articles)} pages ({changed} newly prepared).')
 
 

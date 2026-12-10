@@ -10,6 +10,8 @@ import xml.etree.ElementTree as ET
 
 from lxml import html
 
+from article_search import prepare_search
+
 DOMAIN = 'https://antoniovfranco.com'
 LANGUAGES = {'zh', 'fr', 'de', 'ja', 'it', 'ru', 'el', 'en', 'ko', 'hi', 'es', 'fa', 'pt', 'tr', 'ar', 'uk'}
 
@@ -119,6 +121,9 @@ require(bool(re.search(r"measurementId:\s*'G-[A-Z0-9]+'", (args.root / 'assets' 
 if not args.preview:
     require((args.root / '.nojekyll').is_file(), 'Pages', 'missing .nojekyll')
     require((args.root / 'CNAME').read_text().strip() == urlsplit(DOMAIN).netloc, 'Pages', 'unexpected custom domain')
+
+if not args.preview and not errors:
+    prepare_search(args.root, apply=False)
 
 if errors:
     raise SystemExit('\n'.join(errors))
