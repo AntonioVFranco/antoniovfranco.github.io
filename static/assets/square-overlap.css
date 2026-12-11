@@ -245,8 +245,8 @@
   --iu-soft: #232323;
   --iu-muted: #adadad;
   --iu-ink: #f5f5f5;
-  --iu-blue: #71aaff;
-  --iu-blue-mark: #76aaff;
+  --iu-blue: #4785da;
+  --iu-blue-mark: #4785da;
   --iu-focus: #9a9a9a;
   padding: clamp(.95rem, 3.1vw, 1.55rem);
   border: 1px solid var(--iu-line);
@@ -265,8 +265,8 @@
   --iu-soft: #f5f5f5;
   --iu-muted: #5c5c5c;
   --iu-ink: #181818;
-  --iu-blue: #3477c6;
-  --iu-blue-mark: #3779ca;
+  --iu-blue: #4785da;
+  --iu-blue-mark: #4785da;
   --iu-focus: #595959;
 }
 .prose .sq-demo h3 {
