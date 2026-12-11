@@ -28,7 +28,14 @@
         for (const row of item.querySelectorAll('[data-ua-metric]')) {
           row.hidden = row.dataset.uaMetric !== metric.value;
           if (item === current && !row.hidden) {
-            result.textContent = item.querySelector('strong').textContent + ': ' + row.querySelector('b').textContent;
+            const caption = document.createElement('span');
+            caption.className = 'ua-metric-caption';
+            caption.textContent = item.querySelector('strong').textContent + ':';
+            const measurement = document.createElement('strong');
+            measurement.className = 'ua-metric-value';
+            measurement.dir = 'auto';
+            measurement.textContent = row.querySelector('b').textContent;
+            result.replaceChildren(caption, document.createTextNode(' '), measurement);
           }
         }
       }
