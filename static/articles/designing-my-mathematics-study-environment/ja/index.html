@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ja" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>ChatGPTとIntelligent UIで数学の学習環境をどう設計したか | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css">
+<link rel="icon" href="../../../favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<link rel="icon" href="../../../favicon.png" type="image/png" sizes="64x64">
+<meta name="description" content="IITマドラスのQualifierに向けた準備の中で、対話型の学習方法を組み立てる。">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ChatGPTとIntelligent UIで数学の学習環境をどう設計したか">
+<meta property="og:description" content="IITマドラスのQualifierに向けた準備の中で、対話型の学習方法を組み立てる。">
+<meta property="og:url" content="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="hi_IN"><meta property="og:locale:alternate" content="pt_BR"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="it_IT"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="el_GR"><meta property="og:locale:alternate" content="tr_TR"><meta property="og:locale:alternate" content="fa_IR"><meta property="og:locale:alternate" content="ar_SA"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="uk_UA"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:image" content="https://antoniovfranco.com/assets/math-study-cover-ja.png">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/math-study-cover-ja.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="ChatGPTとIntelligent UIで数学の学習環境をどう設計したか">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ChatGPTとIntelligent UIで数学の学習環境をどう設計したか">
+<meta name="twitter:description" content="IITマドラスのQualifierに向けた準備の中で、対話型の学習方法を組み立てる。">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/math-study-cover-ja.png">
+<meta name="twitter:image:alt" content="ChatGPTとIntelligent UIで数学の学習環境をどう設計したか">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/about/ja/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"},"worksFor":{"@id":"https://solutions.huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"Organization","@id":"https://solutions.huyawo.com/#organization","name":"Huyawo Solutions","url":"https://solutions.huyawo.com/","founder":{"@id":"https://antoniovfranco.com/#person"},"parentOrganization":{"@id":"https://huyawo.com/#organization"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#webpage","url":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/","name":"ChatGPTとIntelligent UIで数学の学習環境をどう設計したか","description":"IITマドラスのQualifierに向けた準備の中で、対話型の学習方法を組み立てる。","inLanguage":"ja","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/math-study-cover-ja.png","contentUrl":"https://antoniovfranco.com/assets/math-study-cover-ja.png","width":1220,"height":686,"caption":"ChatGPTとIntelligent UIで数学の学習環境をどう設計したか"},"mainEntity":{"@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#article"},"breadcrumb":{"@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#breadcrumb"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#article","url":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/","headline":"ChatGPTとIntelligent UIで数学の学習環境をどう設計したか","description":"IITマドラスのQualifierに向けた準備の中で、対話型の学習方法を組み立てる。","inLanguage":"ja","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/math-study-cover-ja.png","contentUrl":"https://antoniovfranco.com/assets/math-study-cover-ja.png","width":1220,"height":686,"caption":"ChatGPTとIntelligent UIで数学の学習環境をどう設計したか"},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#webpage"},"articleSection":"AIと数学","articleBody":"私の目標は、インド工科大学マドラス校のBS in Data Science and Applicationsの授業についていけるよう、数学の土台を築くことだ。身につけたい知識の目安として、大学のカリキュラムを参照している。 Qualifierに先立つ個人的な準備期間を、私はPre-Qualifierと呼んでいる。この期間に、ChatGPTを使った学習環境の設計を始めた。Intelligent UIもその方法に取り入れ、問題を解くために自分で下さなければならない判断を軸に、学習セッションを組み立てられるようにした。 チューターのルールを決める 11月には、数学の理解度を確認し、基礎を固めるための一連の学習を、ChatGPTと一緒にM1からM12まで組み立てた。分数、約分、通分、帯分数、百分率、問題文の読み取りに取り組んだ。 これらは、関数、対数、線形代数などへ進む前に身につけようとしている基礎の一部だ。 学習を進めるうちに、ChatGPTをチューターとして使うには、いくつかルールを決める必要があると感じた。最初のルールは、内容を教えることと、練習問題を解いてしまうことを区別するものだった。 問題が出されたら、自分なりの答えを組み立てる機会がほしかった。そこで、うまく解けなかった場合も含め、私が取り組む前に必要な演算や答えを示さないよう、ChatGPTに頼んだ。 ある概念がまだ理解できていなければ、数値を変えた類題で説明してもらうことにした。これなら、取り組むべき問題の解き方を先に知ることなく、その概念を学ぶための手がかりを得られる。 言葉遣いについても方針を決めた。 問題文は学術的な厳密さを保ち、解説はわかりやすい言葉で伝えるように頼んだ。ただし、私が読解につまずいたからといって、自動的に問題を易しくする必要はない。学術的な語彙を実際に増やしたいからだ。 学術的な問題文を読み解くことも、数学を学ぶ一部だ。必要な演算が一目でわかるようにチューターがすべての問いを書き換えれば、その力を伸ばす機会がなくなる。 また、私の説明は、ChatGPTと同じ言い回しを使ったかどうかではなく、数学的に何を述べたかで評価するようにした。 ある量を基準に選んだ理由を説明するとき、私に必要なのは、量同士の関係を理解していると示すことだった。チューターとまったく同じ表現にする必要はなかった。 このようにして、ChatGPTに任せる役割が明確になった。問題を出し、必要な概念を教え、私がまず自分で考える余地を残し、そのときの考え方を確認することだ。 学習セッションの流れを設計する 11月27日、私は学習方法の変更を求めた。長い説明の一部を、数学的な考え方を自分で組み立てられる対話型の演習に置き換えたかった。 苦手な点の一つは、百分率の問題で何を基準にするかだった。何が起きたかを理解し、計算もできているのに、比較の基準となる量を誤って選ぶことがあった。 そこで、計算に入る前に、どう数式にするかを考える時間をとるよう、セッションの流れを変えた。 必要に応じて、チューターはまず、具体的な場面と類題を使って概念を説明する。その後で、私が解くべき学術的な問題文を提示する。 計算する前に、何を求められているか、どの量が関わっているか、それらの間にどんな関係を立てるべきかを整理する。 百分率の問題であれば、対象となる部分、基準となる量、どのような変化があったか、答えに求められる単位を区別することになる。 演算の選択には、理由を添えるようにした。ある量をなぜ分母にするのかを説明すれば、数値としての答えを見る前に、自分の理解を確かめられる。 実際に計算し、指摘や解説を受けるのはその後だ。 学習セッションの流れ各段階を開くと、学生が何をし、チューターがいつ手助けするのかがわかります。準備必要に応じて、別の例で概念を学びます。チューターはあなたが取り組む問題の答えを教えません。読み取り何を求めているのかを自分の言葉で言い換え、関係する量を確認します。選択計算に入る前に基準となる量を選び、その基準が問いに合う理由を説明します。計算と振り返りまず自分の解答を出します。その後で解説を見て、読解、モデル化、計算のどこを見直すべきかを確かめます。 こうして、問題文に使われる言葉を学ぶことと、単語と演算の組み合わせを暗記することも、切り分けられるようになった。 数学の問題文を読む練習を、語彙だけの別講座にしたいわけではない。表現が現れる場面の中で、その意味をつかみたい。 たとえば、ポルトガル語の前置詞「de」（「〜の」）があるからといって、必ず掛け算になるわけではない。「relativamente a」（「〜に対して」）は、基準となる量を見つける手がかりにはなるが、数学的な関係を決めるのは問題文全体だ。 チューターには、特定の単語を見つければ演算が決まるかのような一覧を示すのではなく、問題を解く過程で、こうした関係がわかるように手助けしてほしかった。 Intelligent UIの役割 ChatGPTのIntelligent UIをこの学習環境に組み込んだのは、一つの問題を具体的な操作や判断に分けられるからだ。 分数を学ぶときには図を使い、量を選んで理由を説明するときには言葉の意味と数学的な関係を確かめる対話型の演習を使った。解く過程で生じた誤りは、フィードバック用のカードで振り返った。 学習方法を組み立てるうちに、インターフェースごとに、何をどの時点で表示し、どの判断を私自身に残すべきかを考えるようになった。 たとえば、基準となる量を見つけるためのカードなら、そこで扱うのはその作業だけでよい。同じタイミングで演算全体を説明してしまうと、私が練習したい判断が先に示されてしまう。 量を選ぶときには理由も説明する必要がある。単に選択肢を選べるだけでは、なぜそう選んだのかを理解しているかまで確かめられない。 量の関係を目に見える形にする 準備中に取り組んだ問題の一つが、私がこうしたインターフェースに求める役割をよく表している。 奨学金の件数が42件増え、合計210件になった。求められたのは、当初の件数に対する増加率だ。 私は42を210で割り、20%と答えた。割り算は正しかったが、それは最終的な総数に占める増加分の割合だった。 当初の件数は168件なので、問いに対応する計算は次のとおりだ。 42/168 = 25% つまずいたのは分母の選択だった。私が基準にした量にも数学的な意味はあったが、問われた比較には対応していなかった。 この問題に特化したインターフェースなら、増加分は同じままで、基準を変えると何が変わるのかを可視化できる。 まず学生が、求められた比較を読み取り、分母を選び、その理由を説明する。その後で図や結果を示せば、その選択によって何が変わったのかを確かめられる。 何を基準にする？ある講座に100件の申し込みがありました。その後60件増え、合計160件になりました。何パーセント増えたでしょうか？選ぶ前に、何を求める問題なのかを自分の言葉で説明してみましょう。何を基準に増加率を求めますか？ 当初の申し込み100件 最終的な申し込み160件自分の答えを確認する60%37.5%60 ÷ 100 = 60%の増加。60 ÷ 160 = 最終総数の37.5%。解説を見る60 ÷ 100 = 60%の増加。60 ÷ 160 = 最終総数の37.5%。 可視化すると、二つの数学的な関係を、同じ問いへの答えとして扱うことなく比べられる。 学習に役立つのは、数式だけでは見えにくいこと、つまり、どの量をどの全体に対して測っているのかがわかる点だ。 問題へのフィードバックを設計する もう一つ大切だったのは、どのように解答のフィードバックを受けるかだった。 正誤の表示で試行の結果はわかるが、どこでつまずいたかまでわかるとは限らない。 私は、考え方を読解、モデル化、計算の三つに分けてフィードバックするよう頼んだ。 読解とは、何を求められているかを理解することだ。モデル化とは、その問いを数学的な関係として表すこと。計算とは、選んだ演算を実行することだ。 状況を理解していても、適切でないモデルを立てることはある。逆に、正しいモデルを立てても、計算を間違えることはある。 この区別によって、次に学ぶべき内容が変わる。たとえば、分母の選び方につまずいているなら、割り算を繰り返すだけでは解決しないかもしれない。 どこで間違えた？増加率を求める問題で、42 ÷ 210 = 20%と答えました。三つの観点から解答を見直しましょう。読解求められたのは当初の量に対する増加率です。計算式だけでは、学生が問題文をどう読んだかはわかりません。モデル化210は最終的な総数です。増加率を計算するときの基準は168です。計算42 ÷ 210 = 20%という割り算は正しく、これは最終総数に占める増加分の割合です。 この記事の対話型モジュールは、学習方法の考え方を読者に伝えるために私が考案したものだ。ChatGPTで学習したときに使ったインターフェースとは異なる。 学習に合わせて補助を調整する ChatGPTに求めた変更の中でも特に重要だったのが、問題を解いている間に提示される情報の量を調整することだ。 いくつかのセッションでは、さまざまな表現や数学的な関係を解説する一覧表が提示された。読解を助けるための資料だったが、長いために演習中の参照が難しかった。 あるときは、補助を一部使って正解できたものの、一覧表には不満が残った。それを参照しても、なぜその量を基準に選んだのか、自信を持って説明できなかったからだ。 この経験から、解いている問題文に絞って補助を出すように頼んだ。 長い一覧表に代えて、その問題に関係する表現だけを簡潔に説明する。問題文は変えず、補助資料から答えに至るまでの演算全体がわからないようにする。 また、資料を参照せずに取り組めるようにもしたかった。 補助が用意されていても、毎回使う必要はない。数学的な関係を説明し、何も見ずに解き直せるようになったら、使える補足情報を減らせばよい。 どのくらいの助けが必要？まず自力で取り組むか、迷ったら短いヒントを開きましょう。問題文は変わりません。ヒントを表示計算方法を決める前に、どの量を基準にすべきか考えてみましょう。 学習の経過を追うには、どんな条件で問題を解いたのかも区別する必要があった。 図を見ること、表を参照すること、ヒントを受け取ること、解説を聞いてから解くことは、それぞれ異なる経験だ。どの条件で得た正解にも学習上の価値はありうるが、自力で解けた度合いは同じとは限らない。 自分の解答を評価するとき、この違いも考慮するようになった。 一連の数学の読解問題では、問題ごとに求められる関係が変わっても、補助資料を見ずに3問連続で正解できた。 その次の問題では、補助を一部使ったにもかかわらず、再びモデル化を誤った。ある量がもう一方に対してどれくらいの大きさなのかと、もう一方より何パーセント大きいのかを区別できていなかった。 この出来事から、さらに学ぶ必要のある数学的な関係がわかった。連続して正解しただけで、補助を完全になくすべきではないこともわかった。 こうした誤りを、次回以降の学習に生かしたい。読解の難しさが原因なら、問題文が表す関係を理解する活動につなげる。計算が難しければ、該当する演算に戻って学ぶ。 これまでの記録からは、補助資料を見ずに解けた課題があることまではわかる。しかし、理解が長く続くこと、時間がたっても知識が残ること、あるいは類題なら何でも自力で解けることは、まだ示されていない。 同じような学習環境を設定するには 私が作っている学習方法は、ChatGPTにいくつか指示を与えることで組み立てられる。同じようなセッションを作るなら、まず学びたい内容と伸ばしたい力を明確にする。 そのうえで、次のような方針を伝える。 問題文の学術的な厳密さは保ち、概念はわかりやすい言葉で説明する。 必要に応じて、私が解く問題とは別の例で概念を教える。 解答を見る前に、何を問われているかを特定し、演算を選び、理由を説明して、まず自分で解けるようにする。 Intelligent UIで数学的な関係を表現し、選択肢を整理して、課題を一つずつ提示する。 問題文に即した短い補助を、任意で使えるようにする。解答は先に示さない。 読解、モデル化、計算の誤りを区別し、見つかった課題を次の演習に反映させる。 こうした指示は出発点だ。私の学習環境が形になっていったのも、ChatGPTの進め方に疑問を持つことがあったからだ。 理解につながらない説明、参照しづらい表、自分に任せてほしかった判断を先に済ませてしまう課題に気づくたび、チューターへの指示を書き換えた。 何を理解し、どんな方法で一つずつ苦手を克服したいのかを見極めながら、実際の学習の中で環境を作ってきた。 これからの記録では、比較できる問題について最初の試行を追い、どの補助を利用したかを記録するつもりだ。時間をおいて知識を思い出し、初めて見る問題に応用できるかも確かめたい。 身につけたい知識の基準であり続けるのは、IITマドラスが提供する学びだ。ChatGPTで設計している学習環境は、その準備の一部にあたる。 この設計を進めるうえでの基準の一つは、伸ばしたい能力を今も練習できているかどうかだ。自分で下すべき数学的な判断をインターフェースが先に示すなら、そのインターフェースを変える必要がある。 ChatGPTには、なぜその演算が必要なのかを理解する手助けをしてほしい。演算を選ぶこと、理由を組み立てること、計算することは、学生である私自身の仕事として残しておきたい。 次の学習ノートは、英語の準備を取り上げる。 参考資料 インド工科大学マドラス校（IIT Madras）。Mathematics for Data Science I (BSMA1001). BS in Data Science and Applications. https://study.iitm.ac.in/ds/course_pages/BSMA1001.html","datePublished":"2026-12-12","dateModified":"2026-12-12","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#section-1","name":"チューターのルールを決める"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#section-2","name":"学習セッションの流れを設計する"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#section-3","name":"Intelligent UIの役割"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#section-4","name":"学習に合わせて補助を調整する"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#section-5","name":"同じような学習環境を設定するには"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#section-6","name":"参考資料"}],"citation":[{"@type":"CreativeWork","url":"https://study.iitm.ac.in/ds/course_pages/BSMA1001.html","name":"Mathematics for Data Science I (BSMA1001)"}],"translationOfWork":{"@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/pt/#article"}},{"@type":"BreadcrumbList","@id":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ブログ","item":"https://antoniovfranco.com/blog/ja/"},{"@type":"ListItem","position":2,"name":"ChatGPTとIntelligent UIで数学の学習環境をどう設計したか","item":"https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/"}]}]}</script>
+<meta property="og:image:width" content="1220">
+<meta property="og:image:height" content="686">
+<link rel="canonical" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/en/"><link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/hi/"><link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/pt/"><link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/es/"><link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/it/"><link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/fr/"><link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/de/"><link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/el/"><link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/tr/"><link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/fa/"><link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ar/"><link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ru/"><link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/uk/"><link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/zh/"><link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/"><link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ko/"><link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/en/"><link rel="alternate" type="application/rss+xml" title="Antonio V. Franco" href="../../../blog/ja/index.xml">
+<script src="../../../assets/editorial.js" defer></script>
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<script src="../../../assets/article-data.js" defer></script>
+<script src="../../../assets/analytics-config.js" defer></script>
+<script src="../../../assets/analytics.js" defer></script>
+<meta property="article:section" content="AIと数学"><meta property="article:author" content="https://antoniovfranco.com/about/ja/">
+<meta property="article:published_time" content="2026-12-12"><meta property="article:modified_time" content="2026-12-12"><link rel="preload" as="image" href="/assets/math-study-cover-ja.png"><link href="/assets/math-study.css" rel="stylesheet"><script src="/assets/math-study.js" defer></script><!-- article-search:start -->
+<!-- article-search:end -->
+</head>
+<body data-analytics="production">
+<a class="skip-link" href="#content">本文へ移動</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand" href="../../../ja/" aria-label="Antonio V. Franco">
+    <img class="brand-dark" src="../../../assets/antonio-logo-dark.png" alt="" width="1487" height="578">
+    <img class="brand-light" src="../../../assets/antonio-logo-light.png" alt="" width="1487" height="578">
+  </a>
+  <nav class="header-actions" aria-label="すべての記事を見る">
+    <a class="header-link" href="../../../blog/ja/">ブログ</a>
+    <a class="header-link" href="https://solutions.huyawo.com/" target="_blank" rel="noopener">Huyawo Solutions</a>
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="言語を選択 · 日本語"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">JA</span></summary>
+        <ul class="language-menu"><li><a href="/articles/designing-my-mathematics-study-environment/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/designing-my-mathematics-study-environment/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/designing-my-mathematics-study-environment/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/designing-my-mathematics-study-environment/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/designing-my-mathematics-study-environment/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/designing-my-mathematics-study-environment/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/designing-my-mathematics-study-environment/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/designing-my-mathematics-study-environment/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/designing-my-mathematics-study-environment/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/designing-my-mathematics-study-environment/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/designing-my-mathematics-study-environment/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/designing-my-mathematics-study-environment/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/designing-my-mathematics-study-environment/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/designing-my-mathematics-study-environment/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/designing-my-mathematics-study-environment/ja/" data-lang-choice="ja" hreflang="ja" lang="ja" aria-current="page"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/designing-my-mathematics-study-environment/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="ライトテーマを切り替え" title="ライトテーマを切り替え" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">学習ノート 01 | 数学 | Pre-Qualifier</span></div>
+  <h1>ChatGPTとIntelligent UIで数学の学習環境をどう設計したか</h1>
+  <p class="article-byline">Antonio V. Franco</p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">記事を読む</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/" data-copied="リンクをコピーしました" data-copy-label="リンクをコピー"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>共有</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/math-study-cover-ja.png" width="1220" height="686" alt="ChatGPTとIntelligent UIで数学の学習環境をどう設計したか" fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+  <p class="article-dek">IITマドラスのQualifierに向けた準備の中で、対話型の学習方法を組み立てる。</p>
+  <aside class="toc"><details><summary>この記事の目次</summary><nav aria-label="この記事の目次"><ul>
+<li><a href="#section-1">チューターのルールを決める</a></li>
+<li><a href="#section-2">学習セッションの流れを設計する</a></li>
+<li><a href="#section-3">Intelligent UIの役割</a></li>
+<li><a href="#section-4">学習に合わせて補助を調整する</a></li>
+<li><a href="#section-5">同じような学習環境を設定するには</a></li>
+<li><a href="#section-6">参考資料</a></li>
+</ul></nav></details></aside>
+  <article class="prose" id="article-text">
+<p>私の目標は、インド工科大学マドラス校のBS in Data Science and Applicationsの授業についていけるよう、数学の土台を築くことだ。身につけたい知識の目安として、大学のカリキュラムを参照している。</p>
+<p>Qualifierに先立つ個人的な準備期間を、私はPre-Qualifierと呼んでいる。この期間に、ChatGPTを使った学習環境の設計を始めた。Intelligent UIもその方法に取り入れ、問題を解くために自分で下さなければならない判断を軸に、学習セッションを組み立てられるようにした。</p>
+<section id="section-1"><h2>チューターのルールを決める</h2>
+<p>11月には、数学の理解度を確認し、基礎を固めるための一連の学習を、ChatGPTと一緒にM1からM12まで組み立てた。分数、約分、通分、帯分数、百分率、問題文の読み取りに取り組んだ。</p>
+<p>これらは、関数、対数、線形代数などへ進む前に身につけようとしている基礎の一部だ。</p>
+<p>学習を進めるうちに、ChatGPTをチューターとして使うには、いくつかルールを決める必要があると感じた。最初のルールは、内容を教えることと、練習問題を解いてしまうことを区別するものだった。</p>
+<p>問題が出されたら、自分なりの答えを組み立てる機会がほしかった。そこで、うまく解けなかった場合も含め、私が取り組む前に必要な演算や答えを示さないよう、ChatGPTに頼んだ。</p>
+<p>ある概念がまだ理解できていなければ、数値を変えた類題で説明してもらうことにした。これなら、取り組むべき問題の解き方を先に知ることなく、その概念を学ぶための手がかりを得られる。</p>
+<p>言葉遣いについても方針を決めた。</p>
+<p>問題文は学術的な厳密さを保ち、解説はわかりやすい言葉で伝えるように頼んだ。ただし、私が読解につまずいたからといって、自動的に問題を易しくする必要はない。学術的な語彙を実際に増やしたいからだ。</p>
+<p>学術的な問題文を読み解くことも、数学を学ぶ一部だ。必要な演算が一目でわかるようにチューターがすべての問いを書き換えれば、その力を伸ばす機会がなくなる。</p>
+<p>また、私の説明は、ChatGPTと同じ言い回しを使ったかどうかではなく、数学的に何を述べたかで評価するようにした。</p>
+<p>ある量を基準に選んだ理由を説明するとき、私に必要なのは、量同士の関係を理解していると示すことだった。チューターとまったく同じ表現にする必要はなかった。</p>
+<p>このようにして、ChatGPTに任せる役割が明確になった。問題を出し、必要な概念を教え、私がまず自分で考える余地を残し、そのときの考え方を確認することだ。</p>
+</section>
+<section id="section-2"><h2>学習セッションの流れを設計する</h2>
+<p>11月27日、私は学習方法の変更を求めた。長い説明の一部を、数学的な考え方を自分で組み立てられる対話型の演習に置き換えたかった。</p>
+<p>苦手な点の一つは、百分率の問題で何を基準にするかだった。何が起きたかを理解し、計算もできているのに、比較の基準となる量を誤って選ぶことがあった。</p>
+<p>そこで、計算に入る前に、どう数式にするかを考える時間をとるよう、セッションの流れを変えた。</p>
+<p>必要に応じて、チューターはまず、具体的な場面と類題を使って概念を説明する。その後で、私が解くべき学術的な問題文を提示する。</p>
+<p>計算する前に、何を求められているか、どの量が関わっているか、それらの間にどんな関係を立てるべきかを整理する。</p>
+<p>百分率の問題であれば、対象となる部分、基準となる量、どのような変化があったか、答えに求められる単位を区別することになる。</p>
+<p>演算の選択には、理由を添えるようにした。ある量をなぜ分母にするのかを説明すれば、数値としての答えを見る前に、自分の理解を確かめられる。</p>
+<p>実際に計算し、指摘や解説を受けるのはその後だ。</p>
+<section class="iui study-ui" id="mathematics-session-flow-01" aria-labelledby="mathematics-session-flow-01-title"><header class="iui-head"><h3 id="mathematics-session-flow-01-title">学習セッションの流れ</h3><p>各段階を開くと、学生が何をし、チューターがいつ手助けするのかがわかります。</p></header><div class="iui-stack"><details class="iui-panel" data-tone="blue"><summary>準備</summary><p>必要に応じて、別の例で概念を学びます。チューターはあなたが取り組む問題の答えを教えません。</p></details><details class="iui-panel" data-tone="blue"><summary>読み取り</summary><p>何を求めているのかを自分の言葉で言い換え、関係する量を確認します。</p></details><details class="iui-panel" data-tone="blue"><summary>選択</summary><p>計算に入る前に基準となる量を選び、その基準が問いに合う理由を説明します。</p></details><details class="iui-panel" data-tone="blue"><summary>計算と振り返り</summary><p>まず自分の解答を出します。その後で解説を見て、読解、モデル化、計算のどこを見直すべきかを確かめます。</p></details></div></section>
+<p>こうして、問題文に使われる言葉を学ぶことと、単語と演算の組み合わせを暗記することも、切り分けられるようになった。</p>
+<p>数学の問題文を読む練習を、語彙だけの別講座にしたいわけではない。表現が現れる場面の中で、その意味をつかみたい。</p>
+<p>たとえば、ポルトガル語の前置詞「de」（「〜の」）があるからといって、必ず掛け算になるわけではない。「relativamente a」（「〜に対して」）は、基準となる量を見つける手がかりにはなるが、数学的な関係を決めるのは問題文全体だ。</p>
+<p>チューターには、特定の単語を見つければ演算が決まるかのような一覧を示すのではなく、問題を解く過程で、こうした関係がわかるように手助けしてほしかった。</p>
+</section>
+<section id="section-3"><h2>Intelligent UIの役割</h2>
+<p>ChatGPTのIntelligent UIをこの学習環境に組み込んだのは、一つの問題を具体的な操作や判断に分けられるからだ。</p>
+<p>分数を学ぶときには図を使い、量を選んで理由を説明するときには言葉の意味と数学的な関係を確かめる対話型の演習を使った。解く過程で生じた誤りは、フィードバック用のカードで振り返った。</p>
+<p>学習方法を組み立てるうちに、インターフェースごとに、何をどの時点で表示し、どの判断を私自身に残すべきかを考えるようになった。</p>
+<p>たとえば、基準となる量を見つけるためのカードなら、そこで扱うのはその作業だけでよい。同じタイミングで演算全体を説明してしまうと、私が練習したい判断が先に示されてしまう。</p>
+<p>量を選ぶときには理由も説明する必要がある。単に選択肢を選べるだけでは、なぜそう選んだのかを理解しているかまで確かめられない。</p>
+<h3>量の関係を目に見える形にする</h3>
+<p>準備中に取り組んだ問題の一つが、私がこうしたインターフェースに求める役割をよく表している。</p>
+<p>奨学金の件数が42件増え、合計210件になった。求められたのは、当初の件数に対する増加率だ。</p>
+<p>私は42を210で割り、20%と答えた。割り算は正しかったが、それは最終的な総数に占める増加分の割合だった。</p>
+<p>当初の件数は168件なので、問いに対応する計算は次のとおりだ。</p>
+<p>42/168 = 25%</p>
+<p>つまずいたのは分母の選択だった。私が基準にした量にも数学的な意味はあったが、問われた比較には対応していなかった。</p>
+<p>この問題に特化したインターフェースなら、増加分は同じままで、基準を変えると何が変わるのかを可視化できる。</p>
+<p>まず学生が、求められた比較を読み取り、分母を選び、その理由を説明する。その後で図や結果を示せば、その選択によって何が変わったのかを確かめられる。</p>
+<section class="iui study-ui" id="mathematics-reference-base-02" aria-labelledby="mathematics-reference-base-02-title"><header class="iui-head"><h3 id="mathematics-reference-base-02-title">何を基準にする？</h3><p>ある講座に100件の申し込みがありました。その後60件増え、合計160件になりました。何パーセント増えたでしょうか？</p></header><form data-study-quiz hidden><p>選ぶ前に、何を求める問題なのかを自分の言葉で説明してみましょう。</p><fieldset class="iui-options"><legend>何を基準に増加率を求めますか？</legend><label class="iui-option"><input type="radio" name="study-base" value="initial" required> 当初の申し込み100件</label><label class="iui-option"><input type="radio" name="study-base" value="final"> 最終的な申し込み160件</label></fieldset><button type="submit">自分の答えを確認する</button></form><div class="study-feedback" role="status" aria-live="polite" aria-atomic="true"><div hidden data-study-result><p data-study-outcome data-correct="当初の件数を基準にすれば、増加率を求められます。" data-incorrect="最終的な件数を基準にすると、「最終総数のうち何割が増加分か」という別の問いに答えることになります。"></p><div class="study-bars" aria-hidden="true"><div><span>60%</span><i style="--fraction:60%"></i></div><div><span>37.5%</span><i style="--fraction:37.5%"></i></div></div><p>60 ÷ 100 = 60%の増加。60 ÷ 160 = 最終総数の37.5%。</p></div></div><details class="iui-panel" data-study-fallback><summary>解説を見る</summary><p>60 ÷ 100 = 60%の増加。60 ÷ 160 = 最終総数の37.5%。</p></details></section>
+<p>可視化すると、二つの数学的な関係を、同じ問いへの答えとして扱うことなく比べられる。</p>
+<p>学習に役立つのは、数式だけでは見えにくいこと、つまり、どの量をどの全体に対して測っているのかがわかる点だ。</p>
+<h3>問題へのフィードバックを設計する</h3>
+<p>もう一つ大切だったのは、どのように解答のフィードバックを受けるかだった。</p>
+<p>正誤の表示で試行の結果はわかるが、どこでつまずいたかまでわかるとは限らない。</p>
+<p>私は、考え方を読解、モデル化、計算の三つに分けてフィードバックするよう頼んだ。</p>
+<p>読解とは、何を求められているかを理解することだ。モデル化とは、その問いを数学的な関係として表すこと。計算とは、選んだ演算を実行することだ。</p>
+<p>状況を理解していても、適切でないモデルを立てることはある。逆に、正しいモデルを立てても、計算を間違えることはある。</p>
+<p>この区別によって、次に学ぶべき内容が変わる。たとえば、分母の選び方につまずいているなら、割り算を繰り返すだけでは解決しないかもしれない。</p>
+<section class="iui study-ui" id="mathematics-correction-panel-03" aria-labelledby="mathematics-correction-panel-03-title"><header class="iui-head"><h3 id="mathematics-correction-panel-03-title">どこで間違えた？</h3><p>増加率を求める問題で、42 ÷ 210 = 20%と答えました。三つの観点から解答を見直しましょう。</p></header><div class="iui-stack"><details class="iui-panel" data-tone="neutral"><summary>読解</summary><p>求められたのは当初の量に対する増加率です。計算式だけでは、学生が問題文をどう読んだかはわかりません。</p></details><details class="iui-panel" data-tone="negative"><summary>モデル化</summary><p>210は最終的な総数です。増加率を計算するときの基準は168です。</p></details><details class="iui-panel" data-tone="blue"><summary>計算</summary><p>42 ÷ 210 = 20%という割り算は正しく、これは最終総数に占める増加分の割合です。</p></details></div></section>
+<p>この記事の対話型モジュールは、学習方法の考え方を読者に伝えるために私が考案したものだ。ChatGPTで学習したときに使ったインターフェースとは異なる。</p>
+</section>
+<section id="section-4"><h2>学習に合わせて補助を調整する</h2>
+<p>ChatGPTに求めた変更の中でも特に重要だったのが、問題を解いている間に提示される情報の量を調整することだ。</p>
+<p>いくつかのセッションでは、さまざまな表現や数学的な関係を解説する一覧表が提示された。読解を助けるための資料だったが、長いために演習中の参照が難しかった。</p>
+<p>あるときは、補助を一部使って正解できたものの、一覧表には不満が残った。それを参照しても、なぜその量を基準に選んだのか、自信を持って説明できなかったからだ。</p>
+<p>この経験から、解いている問題文に絞って補助を出すように頼んだ。</p>
+<p>長い一覧表に代えて、その問題に関係する表現だけを簡潔に説明する。問題文は変えず、補助資料から答えに至るまでの演算全体がわからないようにする。</p>
+<p>また、資料を参照せずに取り組めるようにもしたかった。</p>
+<p>補助が用意されていても、毎回使う必要はない。数学的な関係を説明し、何も見ずに解き直せるようになったら、使える補足情報を減らせばよい。</p>
+<section class="iui study-ui" id="mathematics-progressive-support-04" aria-labelledby="mathematics-progressive-support-04-title"><header class="iui-head"><h3 id="mathematics-progressive-support-04-title">どのくらいの助けが必要？</h3><p>まず自力で取り組むか、迷ったら短いヒントを開きましょう。問題文は変わりません。</p></header><details class="iui-panel" data-tone="neutral"><summary>ヒントを表示</summary><p>計算方法を決める前に、どの量を基準にすべきか考えてみましょう。</p></details></section>
+<p>学習の経過を追うには、どんな条件で問題を解いたのかも区別する必要があった。</p>
+<p>図を見ること、表を参照すること、ヒントを受け取ること、解説を聞いてから解くことは、それぞれ異なる経験だ。どの条件で得た正解にも学習上の価値はありうるが、自力で解けた度合いは同じとは限らない。</p>
+<p>自分の解答を評価するとき、この違いも考慮するようになった。</p>
+<p>一連の数学の読解問題では、問題ごとに求められる関係が変わっても、補助資料を見ずに3問連続で正解できた。</p>
+<p>その次の問題では、補助を一部使ったにもかかわらず、再びモデル化を誤った。ある量がもう一方に対してどれくらいの大きさなのかと、もう一方より何パーセント大きいのかを区別できていなかった。</p>
+<p>この出来事から、さらに学ぶ必要のある数学的な関係がわかった。連続して正解しただけで、補助を完全になくすべきではないこともわかった。</p>
+<p>こうした誤りを、次回以降の学習に生かしたい。読解の難しさが原因なら、問題文が表す関係を理解する活動につなげる。計算が難しければ、該当する演算に戻って学ぶ。</p>
+<p>これまでの記録からは、補助資料を見ずに解けた課題があることまではわかる。しかし、理解が長く続くこと、時間がたっても知識が残ること、あるいは類題なら何でも自力で解けることは、まだ示されていない。</p>
+</section>
+<section id="section-5"><h2>同じような学習環境を設定するには</h2>
+<p>私が作っている学習方法は、ChatGPTにいくつか指示を与えることで組み立てられる。同じようなセッションを作るなら、まず学びたい内容と伸ばしたい力を明確にする。</p>
+<p>そのうえで、次のような方針を伝える。</p>
+<ol>
+<li>問題文の学術的な厳密さは保ち、概念はわかりやすい言葉で説明する。</li>
+<li>必要に応じて、私が解く問題とは別の例で概念を教える。</li>
+<li>解答を見る前に、何を問われているかを特定し、演算を選び、理由を説明して、まず自分で解けるようにする。</li>
+<li>Intelligent UIで数学的な関係を表現し、選択肢を整理して、課題を一つずつ提示する。</li>
+<li>問題文に即した短い補助を、任意で使えるようにする。解答は先に示さない。</li>
+<li>読解、モデル化、計算の誤りを区別し、見つかった課題を次の演習に反映させる。</li>
+</ol>
+<p>こうした指示は出発点だ。私の学習環境が形になっていったのも、ChatGPTの進め方に疑問を持つことがあったからだ。</p>
+<p>理解につながらない説明、参照しづらい表、自分に任せてほしかった判断を先に済ませてしまう課題に気づくたび、チューターへの指示を書き換えた。</p>
+<p>何を理解し、どんな方法で一つずつ苦手を克服したいのかを見極めながら、実際の学習の中で環境を作ってきた。</p>
+<p>これからの記録では、比較できる問題について最初の試行を追い、どの補助を利用したかを記録するつもりだ。時間をおいて知識を思い出し、初めて見る問題に応用できるかも確かめたい。</p>
+<p>身につけたい知識の基準であり続けるのは、IITマドラスが提供する学びだ。ChatGPTで設計している学習環境は、その準備の一部にあたる。</p>
+<p>この設計を進めるうえでの基準の一つは、伸ばしたい能力を今も練習できているかどうかだ。自分で下すべき数学的な判断をインターフェースが先に示すなら、そのインターフェースを変える必要がある。</p>
+<p>ChatGPTには、なぜその演算が必要なのかを理解する手助けをしてほしい。演算を選ぶこと、理由を組み立てること、計算することは、学生である私自身の仕事として残しておきたい。</p>
+<p>次の学習ノートは、英語の準備を取り上げる。</p>
+</section>
+<section id="section-6"><h2>参考資料</h2>
+<p>インド工科大学マドラス校（IIT Madras）。<em>Mathematics for Data Science I (BSMA1001).</em> BS in Data Science and Applications.</p>
+<p><a href="https://study.iitm.ac.in/ds/course_pages/BSMA1001.html">https://study.iitm.ac.in/ds/course_pages/BSMA1001.html</a></p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small>© Antonio V. Franco</small>
+  <div class="footer-links"><a href="https://solutions.huyawo.com/">Huyawo Solutions</a><a href="../../../privacy/ja/">プライバシー</a></div>
+</div></footer>
+</body>
+</html>
