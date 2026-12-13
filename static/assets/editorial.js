@@ -27,10 +27,15 @@
       document.cookie = 'hw-language=' + code + '; Max-Age=31536000; Path=/; SameSite=Lax; Secure';
     }
   }
-  function targetFor(link) {
+  function targetFor(link, { userSwitch = false } = {}) {
     const target = new URL(link.href);
     const query = new URLSearchParams(location.search);
     query.delete('lang');
+    const currentLanguage = root.lang.toLowerCase().split('-')[0];
+    const differentLanguage = currentLanguage !== link.dataset.langChoice;
+    if (userSwitch && differentLanguage && document.querySelector('.home-feed #article-search')) {
+      query.delete('search');
+    }
     target.search = query.toString();
     target.hash = location.hash;
     return target;
@@ -49,7 +54,7 @@
   for (const link of choices) {
     link.addEventListener('click', () => {
       saveLanguage(link.dataset.langChoice);
-      link.href = targetFor(link);
+      link.href = targetFor(link, { userSwitch: true });
     });
   }
   document.addEventListener('click', event => {

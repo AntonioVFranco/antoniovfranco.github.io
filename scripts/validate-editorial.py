@@ -97,6 +97,13 @@ for path in sorted(args.root.rglob('index.html')):
     graph = json.loads(doc.xpath('string(//script[@id="hw-seo-graph"])'))['@graph']
     item = next(entry for entry in graph if entry['@type'] == 'BlogPosting')
     require(item['headline'] == text(doc.xpath('//h1')[0]), rel, 'article metadata headline mismatch')
+    og = doc.xpath('string(//meta[@property="og:image"]/@content)')
+    social_image = doc.xpath('string(//meta[@name="twitter:image"]/@content)')
+    hero_image = doc.xpath('//figure[contains(concat(" ",normalize-space(@class)," ")," article-art ")]/img/@src')
+    require(len(hero_image) == 1 and local_target(path.parent, hero_image[0]).resolve() == local_target(path.parent, og).resolve()
+            and og == social_image and item.get('image',{}).get('url') == og,
+            rel, 'visible and social cover must match')
+
     require(re.sub(r'\s+', ' ', item['articleBody']).strip() == text(article), rel, 'article metadata text mismatch')
     if args.baseline:
         original = parse(args.baseline / rel).xpath('//article')[0]
@@ -118,7 +125,9 @@ for lang in LANGUAGES:
     require(all(item.findtext('link') in canonical_pages for item in items), lang, 'invalid RSS link')
     home = parse(args.root / lang / 'index.html')
     public_urls = {item.findtext('link') for item in items}
-    home_urls = [DOMAIN + path for path in home.xpath('//section[contains(@class,"home-feed")]//article/h2/a/@href | //section[contains(@class,"home-feed")]//article/div/h2/a/@href')]
+    home_urls = [DOMAIN + path for path in home.xpath('//section[contains(@class,"home-feed")]//article/a[contains(@class,"home-story-link")]/@href')]
+    lead = home.xpath('//section[contains(@class,"home-spotlight")]//h2/a/@href')
+    require(len(lead) == 1 and DOMAIN + lead[0] in public_urls, lang, 'home feature must point to a published article')
     require(set(home_urls) == public_urls and len(home_urls) == len(public_urls), lang, 'home must list every published article exactly once')
     old_home = parse(args.root / 'blog' / lang / 'index.html')
     require(old_home.xpath('string(//a[@data-home-destination]/@href)') == '/' + lang + '/', lang, 'legacy blog must point at localized home')

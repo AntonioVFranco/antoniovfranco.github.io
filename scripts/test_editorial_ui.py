@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""Chromium regression suite for the localized editorial home and article interactions.
+
+Install scripts/requirements-editorial-ui.txt and run
+`python -m playwright install chromium` (or set EDITORIAL_CHROMIUM).
+No production requests, account, credentials or published analytics are used.
+"""
+import argparse
+import mimetypes
+import os
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+import xml.etree.ElementTree as ET
+
+from playwright.sync_api import expect, sync_playwright
+
+LANGUAGES = 'ar de el en es fa fr hi it ja ko pt ru tr uk zh'.split()
+WIDTHS = (320, 390, 600, 768, 1024, 1440)
+HOST = 'http://editorial-preview.test'
+PALETTE = {'light': ('rgb(255, 255, 255)', 'rgb(20, 91, 185)', 'rgb(255, 255, 255)'),
+           'dark': ('rgb(0, 0, 0)', 'rgb(255, 255, 255)', 'rgb(0, 0, 0)')}
+
+def main():
+    arg = argparse.ArgumentParser(description=__doc__)
+    arg.add_argument('--root', type=Path, default=Path('static'))
+    root = arg.parse_args().root.resolve()
+
+    def route_local(route):
+        u = urlsplit(route.request.url)
+        if u.netloc != 'editorial-preview.test':
+            return route.abort()
+        path = (root / unquote(u.path).lstrip('/')).resolve()
+        if not path.is_relative_to(root):
+            return route.abort()
+        if path.is_dir():
+            path /= 'index.html'
+        if not path.is_file():
+            return route.fulfill(status=404, body='Not found')
+        return route.fulfill(path=path, content_type=mimetypes.guess_type(path)[0] or 'application/octet-stream')
+
+    def browser_context(browser, width, theme, js=True, reduced='no-preference'):
+        context = browser.new_context(viewport={'width':width, 'height':860}, java_script_enabled=js,
+                                      is_mobile=width < 600, has_touch=width < 600, reduced_motion=reduced)
+        context.route('**/*', route_local)
+        context.add_init_script(f"localStorage.setItem('hw-editorial-theme', '{theme}');localStorage.setItem('hw-ga4-consent-v1','no')")
+        return context
+
+    snapshots = 0
+    with sync_playwright() as p:
+        executable = os.environ.get('EDITORIAL_CHROMIUM')
+        browser = p.chromium.launch(executable_path=executable, args=['--no-sandbox'])
+        for width in WIDTHS:
+            for theme in PALETTE:
+                bg, active_bg, active_text = PALETTE[theme]
+                with browser_context(browser, width, theme) as context:
+                    page = context.new_page()
+                    errors = []
+                    page.on('pageerror', lambda error: errors.append(str(error)))
+                    for lang in LANGUAGES:
+                        errors.clear()
+                        feed = ET.parse(root / 'blog' / lang / 'index.xml')
+                        targets = {urlsplit(x.findtext('link')).path for x in feed.findall('channel/item')}
+                        page.goto(f'{HOST}/{lang}/', wait_until='load')
+                        page.evaluate('document.fonts.ready')
+                        data = page.evaluate("""() => {
+                            const c = s => getComputedStyle(document.querySelector(s));
+                            const active = c('.home-feed [aria-pressed="true"]');
+                            const brand = document.querySelector('.site-header .brand-wordmark');
+                            return {
+                                theme:document.documentElement.dataset.theme, dir:document.documentElement.dir,
+                                pageBg:c('body').backgroundColor, heroBg:c('.home-spotlight').backgroundColor,
+                                heroTexture:c('.home-spotlight').backgroundImage, cardBg:c('.home-story-link').backgroundColor,
+                                navBg: active.backgroundColor, navText: active.color,
+                                bounds:document.documentElement.scrollWidth, client:document.documentElement.clientWidth,
+                                brand:brand.textContent, brandChildren:brand.children.length,
+                                font:getComputedStyle(brand).fontFamily, fontLoaded:document.fonts.check('600 20px "Google Sans"'),
+                                menuLinks:document.querySelectorAll('.site-header .header-link').length,
+                                heroTitle:document.querySelector('#home-feature-title a').getAttribute('href'),
+                                searchHeight:document.querySelector('.home-feed .search').getBoundingClientRect().height,
+                                filters:[...document.querySelectorAll('.home-feed .category')].map(x=>x.getBoundingClientRect().height),
+                                cards:[...document.querySelectorAll('.home-stories .story')].map(x=>{
+                                  const img=x.querySelector('.home-story-visual'), r=img.getBoundingClientRect(), m=getComputedStyle(img);
+                                  const card=x.getBoundingClientRect();
+                                  return {href:x.querySelector('.home-story-link').getAttribute('href'),
+                                    radius:[m.borderTopLeftRadius,m.borderTopRightRadius,m.borderBottomLeftRadius,m.borderBottomRightRadius],
+                                    width:r.width,height:r.height,top:card.top,cardWidth:card.width,cardHeight:card.height};
+                                })
+                            };
+                        }""")
+                        label = f'{lang} {width}px {theme}'
+                        assert data['theme'] == theme and data['dir'] == ('rtl' if lang in ('ar','fa') else 'ltr'), label
+                        assert data['pageBg'] == data['heroBg'] == data['cardBg'] == bg and data['heroTexture'] == 'none', (label,data)
+                        assert (data['navBg'],data['navText']) == (active_bg,active_text), (label,data)
+                        assert data['bounds'] <= data['client'] == width, (label,data['bounds'],data['client'])
+                        assert data['brand'].strip() == 'Antonio V. Franco' and data['brandChildren'] == data['menuLinks'] == 0, label
+                        assert 'Google Sans' in data['font'] and data['fontLoaded'], label
+                        cards=data['cards']; assert len(cards) == len(targets) and {e['href'] for e in cards} == targets, label
+                        assert data['heroTitle'] in targets, label
+                        assert data['searchHeight'] >= 44 and all(h >= 44 for h in data['filters']), (label,data['filters'])
+                        assert all(abs(e['width'] - e['height']) <= 1 and e['radius'] == ['25%']*4 for e in cards), (label,cards)
+                        if width >= 1024:
+                            assert all(e['cardHeight'] > e['cardWidth'] for e in cards), (label,cards)
+                            assert len({round(e['top']) for e in cards[:3]}) == 1, (label,cards)
+                        if width <= 390:
+                            assert len({round(e['top']) for e in cards}) == len(cards), (label,cards)
+                        assert not errors, (label,errors)
+                        snapshots += 1
+
+        with browser_context(browser,390,'dark',reduced='reduce') as context:
+            page=context.new_page()
+            page.goto(f'{HOST}/pt/?topic=mathematics&search=quadrados')
+            assert page.locator('.home-stories .story:visible').count() == 1
+            link=page.locator('.home-stories .story:visible .home-story-link')
+            link.focus(); assert link.evaluate("(a)=>a.matches(':focus-visible') && getComputedStyle(a).outlineStyle==='solid'")
+            assert link.evaluate("(a)=>getComputedStyle(a).transitionDuration")== '0s'
+            page.locator('.language summary').click()
+            page.keyboard.press('Escape'); assert page.locator('details.language[open]').count() == 0
+            page.locator('.language summary').click(); page.locator('a[data-lang-choice="en"]').click()
+            assert 'topic=mathematics' in page.url and 'search=' not in page.url
+            expect(page.locator('.home-stories .story:visible')).to_have_count(2)
+            search=page.locator('#article-search')
+            search.fill('term-that-does-not-exist'); assert page.locator('.empty-state').is_visible()
+            search.fill('squares'); assert page.locator('.home-stories .story:visible').count() == 1
+            page.goto(f'{HOST}/blog/pt/?topic=astronomy');page.wait_for_url('**/pt/?topic=astronomy')
+            assert page.locator('.home-stories .story:visible').count() == 1
+            page.goto(f'{HOST}/articles/designing-my-mathematics-study-environment/pt/')
+            button=page.locator('[data-study-quiz] button')
+            assert button.is_disabled()
+            page.locator('[data-study-quiz] input[value="final"]').check(); button.press('Enter')
+            feedback=page.locator('[data-study-result]')
+            assert feedback.is_visible() and feedback.get_attribute('data-tone') == 'negative'
+            page.locator('[data-study-quiz] input[value="initial"]').check(); assert not feedback.is_visible()
+            button.click(); assert feedback.get_attribute('data-tone') == 'blue'
+            assert button.evaluate('(b)=>getComputedStyle(b).backgroundColor') == 'rgb(255, 255, 255)'
+            page.locator('.theme-switch').click()
+            assert button.evaluate('(b)=>getComputedStyle(b).backgroundColor') == 'rgb(0, 0, 0)'
+
+        with browser_context(browser,390,'dark',js=False) as context:
+            page=context.new_page();page.goto(f'{HOST}/pt/')
+            assert page.locator('.home-stories .story:visible').count() >= 3
+            assert page.locator('.home-feed .archive-controls').is_hidden()
+            page.goto(f'{HOST}/articles/designing-my-mathematics-study-environment/pt/')
+            assert page.locator('[data-study-quiz]').is_hidden()
+            assert page.locator('[data-study-fallback]').is_visible()
+    print(f'PASS: {snapshots} locale–width–theme combinations; keyboard, filters, redirects, quiz and no-JS fallback.')
+
+if __name__ == '__main__':
+    main()

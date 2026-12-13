@@ -37,7 +37,7 @@ def build_story(root, item, order):
     if not category:
         # The existing Squares article has localized slugs. Its shared subject and source asset
         # bind the same filter across locales; new subjects use their published label.
-        category = 'mathematics' if image.path.endswith('/ai-mathematics-001.webp') else (topic or 'other').casefold()
+        category = 'mathematics' if image.path.endswith(('/ai-mathematics-001.webp', '/square-overlap-editorial-cover.jpg')) else (topic or 'other').casefold()
     published = art.get('datePublished') or meta('article:published_time')
     day = date.fromisoformat(published[:10]) if published else date.min
     return dict(path=url.path, title=item.findtext('title'), summary=item.findtext('description') or '',
@@ -49,16 +49,29 @@ def markup(entries, copy):
     ordered = [k for k in ORDER if k in titles] + [k for k in tags if k not in ORDER]
     filter_buttons = [f'<button type="button" class="category" data-category-filter="all" aria-pressed="true">{esc(copy["all"])}</button>']
     filter_buttons += [f'<button type="button" class="category" data-category-filter="{esc(k)}" aria-pressed="false">{esc(titles[k])}</button>' for k in ordered]
+    lead = entries[0]
+    lead_url, lead_img = esc(lead['path']), esc(lead['image'])
+    arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     cards = []
-    for i, e in enumerate(entries):
+    for e in entries:
         target = esc(e['path'])
-        speed = 'fetchpriority="high"' if i == 0 else 'loading="lazy" decoding="async"'
         topic = f'<div class="meta"><span class="meta-topic">{esc(e["topic"])}</span></div>' if e['topic'] else ''
         cards.append(f'<article class="story" data-category="{esc(e["category"])}">'
-          f'<a class="story-media" href="{target}" aria-hidden="true" tabindex="-1"><img src="{esc(e["image"])}" width="{e["width"]}" height="{e["height"]}" alt="" {speed}></a>'
-          f'<div class="story-copy">{topic}<h2><a href="{target}">{esc(e["title"])}</a></h2>'
-          f'<p>{esc(e["summary"])}</p></div></article>')
-    return ('<!-- home-feed:start -->\n<section class="shell home-feed" aria-labelledby="home-title">\n'
+          f'<a class="home-story-link" href="{target}">'
+          f'<div class="home-story-visual"><img src="{esc(e["image"])}" width="{e["width"]}" height="{e["height"]}" alt="" loading="lazy" decoding="async"></div>'
+          f'<div class="story-copy">{topic}<h3>{esc(e["title"])}</h3>'
+          f'<p>{esc(e["summary"])}</p><div class="home-story-meta"><span>Antonio V. Franco</span>{arrow}</div></div></a></article>')
+    return ('<!-- home-feed:start -->\n'
+      '<section class="home-spotlight" aria-labelledby="home-feature-title">'
+      '<div class="shell home-spotlight-inner"><div class="home-spotlight-copy">'
+      f'<p class="home-spotlight-topic">{esc(lead["topic"] or copy["all"])}</p>'
+      f'<h2 id="home-feature-title"><a href="{lead_url}">{esc(lead["title"])}</a></h2>'
+      f'<p class="home-spotlight-deck">{esc(lead["summary"])}</p>'
+      f'<div class="home-spotlight-meta"><span>Antonio V. Franco</span>'
+      f'<a href="{lead_url}" aria-labelledby="home-feature-title">{arrow}</a></div></div>'
+      f'<a class="home-spotlight-art" href="{lead_url}" aria-hidden="true" tabindex="-1"><img src="{lead_img}" width="{lead["width"]}" height="{lead["height"]}" alt="" fetchpriority="high"></a></div></section>\n'
+      '<section class="shell home-feed" aria-labelledby="home-list-title">\n'
+      f'<h2 id="home-list-title">{esc(copy["all"])}</h2>'
       '<div class="archive-controls"><div class="categories" role="group" aria-label="'+esc(copy['all'])+'">'+''.join(filter_buttons)+'</div>'
       '<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10.7" cy="10.7" r="6.2"></circle><path d="m15.2 15.2 4.7 4.7"></path></svg>'
       f'<input type="search" id="article-search" aria-label="{esc(copy["search"])}" placeholder="{esc(copy["search"])}"></label></div>\n'

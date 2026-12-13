@@ -1,0 +1,26 @@
+name: Editorial UI regression
+
+on:
+  pull_request:
+    paths: ['static/**', 'scripts/**', '.github/workflows/editorial-ui.yml']
+  push:
+    branches: ['main']
+    paths: ['static/**', 'scripts/**', '.github/workflows/editorial-ui.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r scripts/requirements-seo.txt -r scripts/requirements-editorial-ui.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/prepare-article-data.py && python scripts/validate-editorial.py
+      - run: python scripts/test_editorial_ui.py
