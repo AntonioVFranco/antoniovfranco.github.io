@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Load the shared data components on every localized article at publication."""
+"""Prepare shared editorial site assets and localized article components for publication."""
 import argparse
 from pathlib import Path
 import posixpath
@@ -7,6 +7,7 @@ import posixpath
 from lxml import html
 
 from article_search import prepare_search
+from prepare_site_brand import prepare_site_brand
 
 
 ASSETS = (('link', 'href', 'article-data.css'), ('script', 'src', 'article-data.js'))
@@ -41,6 +42,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path('static'))
     root = parser.parse_args().root
+    prepare_site_brand(root)
     articles = sorted((root / 'articles').glob('*/*/index.html'))
     changed = sum(prepare_page(page, root) for page in articles)
     prepare_search(root)

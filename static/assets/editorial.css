@@ -218,6 +218,7 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 .privacy-page h1 { font-size: clamp(2rem, 4.8vw, 3.45rem); font-weight: 650; letter-spacing: -.045em; line-height: 1.1; }
 .footer-row, .footer-links { display: flex; flex-wrap: wrap; align-items: center; }
 .footer-row { justify-content: space-between; padding-block: 1.4rem; gap: .55rem 2rem; color: var(--muted); }
+.footer-brand { inline-size: clamp(7.55rem, 12vw, 9.5rem); }
 .footer-row small, .footer-links a { font-size: .87rem; }
 .footer-links { gap: .6rem 1.25rem; }
 .footer-links a { text-decoration: none; }
