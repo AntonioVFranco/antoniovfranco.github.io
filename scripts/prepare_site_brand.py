@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Keep the text wordmark and editorial navigation consistent across localized pages."""
 import argparse
+import hashlib
 from pathlib import Path
 import re
+from urllib.parse import urljoin, urlsplit
 
 HEADER = re.compile(r'<header class="site-header">.*?</header>', re.S)
 BRAND = re.compile(r'<a class="brand(?: brand-wordmark)?"([^>]*)>.*?</a>', re.S)
@@ -13,7 +15,11 @@ HEADER_LINK = re.compile(r'\s*<a class="header-link"[^>]*>.*?</a>', re.S)
 SOLUTIONS_LINK = re.compile(r'<a\b[^>]*href="https://solutions\.huyawo\.com(?:/[^"]*)?"[^>]*>.*?</a>', re.S|re.I)
 CSS = re.compile(r'(href="(?:\.\./)*assets/editorial\.css)(?:\?[^"]*)?(")')
 
-def prepare_page(path):
+LANG_LINK = re.compile(r'(<a href=")([^"]+)(" data-lang-choice="[a-z]{2}"[^>]*>)')
+SCRIPT = re.compile(r'(src="(?:\.\./)*assets/editorial\.js)(?:\?[^"]*)?(")')
+DOMAIN = 'https://antoniovfranco.com'
+
+def prepare_page(path, root, script_version):
     original = path.read_text()
     header = HEADER.search(original)
     if not header:
@@ -21,6 +27,16 @@ def prepare_page(path):
     refined,n = BRAND.subn(lambda m: '<a class="brand brand-wordmark"'+m[1]+'>Antonio V. Franco</a>', header[0], count=1)
     if n != 1: raise ValueError(f'{path}: missing editorial wordmark')
     refined = HEADER_LINK.sub('',refined)
+    directory = path.relative_to(root).parent.as_posix()
+    source = DOMAIN + ('/' if directory == '.' else '/' + directory + '/')
+    def absolute_switch(match):
+        target = urlsplit(urljoin(source, match[2]))
+        if target.scheme != 'https' or target.netloc != 'antoniovfranco.com' or target.query or target.fragment:
+            raise ValueError(f'{path}: invalid language switch target {match[2]}')
+        return match[1] + target.path + match[3]
+    refined, count = LANG_LINK.subn(absolute_switch, refined)
+    if count != 16:
+        raise ValueError(f'{path}: expected 16 language links, found {count}')
     updated = original[:header.start()] + refined + original[header.end():]
     updated,n = FOOTER.subn(r'\g<1><small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>',updated,count=1)
     if n != 1: raise ValueError(f'{path}: missing editorial footer')
@@ -28,6 +44,8 @@ def prepare_page(path):
     version = 'editorial-home-ddd18d57fb0d' if '<!-- home-feed:start -->' in original else 'editorial-home-1'
     updated,n = CSS.subn(lambda m:m[1]+'?v='+version+m[2],updated,count=1)
     if n != 1: raise ValueError(f'{path}: missing editorial styles')
+    updated,n = SCRIPT.subn(lambda m:m[1]+'?v='+script_version+m[2],updated,count=1)
+    if n != 1: raise ValueError(f'{path}: missing editorial script')
     if updated != original: path.write_text(updated)
     return True
 
@@ -35,7 +53,8 @@ def prepare_site_brand(root):
     for file in ('google-sans-latin-600.woff2','Google-Sans-OFL.txt'):
         if not (root / 'assets' / 'fonts' / file).is_file():
             raise FileNotFoundError(file)
-    count=sum(prepare_page(path) for path in sorted(root.rglob('index.html')))
+    script_digest = hashlib.sha256((root / 'assets' / 'editorial.js').read_bytes()).hexdigest()[:12]
+    count=sum(prepare_page(path,root,'language-'+script_digest) for path in sorted(root.rglob('index.html')))
     if not count: raise ValueError('No editorial pages found')
     print(f'Google Sans wordmark and shared navigation checked on {count} editorial pages.')
     return count

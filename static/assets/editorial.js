@@ -2,8 +2,9 @@
   'use strict';
   const root = document.documentElement;
   const params = new URLSearchParams(location.search);
-  const picker = document.querySelector('.language');
-  const choices = [...document.querySelectorAll('[data-lang-choice]')];
+  const picker = document.querySelector('details.language');
+  const choices = [...(picker?.querySelectorAll('a[data-lang-choice]') || [])];
+  const languagePaths = new Map(choices.map(link => [link, link.href]));
   const theme = document.querySelector('.theme-switch');
 
   function selectTheme(value) {
@@ -24,11 +25,13 @@
   function saveLanguage(code) {
     try { localStorage.setItem('hw-language', code); } catch (_) {}
     if (location.protocol === 'https:') {
-      document.cookie = 'hw-language=' + code + '; Max-Age=31536000; Path=/; SameSite=Lax; Secure';
+      try {
+        document.cookie = 'hw-language=' + code + '; Max-Age=31536000; Path=/; SameSite=Lax; Secure';
+      } catch (_) {} // A blocked preference must never interfere with navigation.
     }
   }
   function targetFor(link, { userSwitch = false } = {}) {
-    const target = new URL(link.href);
+    const target = new URL(languagePaths.get(link));
     const query = new URLSearchParams(location.search);
     query.delete('lang');
     const currentLanguage = root.lang.toLowerCase().split('-')[0];
@@ -51,10 +54,18 @@
       return;
     }
   }
+  // Prepare native link destinations before activation (touch, keyboard or new tab).
+  function refreshLanguageLinks() {
+    for (const link of choices) link.href = targetFor(link, { userSwitch: true });
+  }
+  refreshLanguageLinks();
+  window.addEventListener('hashchange', refreshLanguageLinks);
+  window.addEventListener('popstate', refreshLanguageLinks);
   for (const link of choices) {
-    link.addEventListener('click', () => {
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 ||
+          event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       saveLanguage(link.dataset.langChoice);
-      link.href = targetFor(link, { userSwitch: true });
     });
   }
   document.addEventListener('click', event => {
@@ -92,6 +103,7 @@
         if (category !== 'all') current.searchParams.set('topic', category);
         else current.searchParams.delete('topic');
         history.replaceState(null, '', current);
+        refreshLanguageLinks();
       }
     }
     search.value = params.get('search') || '';

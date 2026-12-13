@@ -24,3 +24,4 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - run: python scripts/prepare-article-data.py && python scripts/validate-editorial.py
       - run: python scripts/test_editorial_ui.py
+      - run: python scripts/test_language_navigation.py
