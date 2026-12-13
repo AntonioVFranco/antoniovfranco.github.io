@@ -25,7 +25,7 @@ def prepare_page(path):
     updated,n = FOOTER.subn(r'\g<1><small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>',updated,count=1)
     if n != 1: raise ValueError(f'{path}: missing editorial footer')
     updated = SOLUTIONS_LINK.sub('',updated)
-    version = 'editorial-home-3' if '<!-- home-feed:start -->' in original else 'editorial-home-1'
+    version = 'editorial-home-4' if '<!-- home-feed:start -->' in original else 'editorial-home-1'
     updated,n = CSS.subn(lambda m:m[1]+'?v='+version+m[2],updated,count=1)
     if n != 1: raise ValueError(f'{path}: missing editorial styles')
     if updated != original: path.write_text(updated)

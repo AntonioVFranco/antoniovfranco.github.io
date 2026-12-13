@@ -96,6 +96,9 @@ def main():
                         assert 'Google Sans' in data['font'] and data['fontLoaded'], label
                         cards=data['cards']; assert len(cards) == len(targets) and {e['href'] for e in cards} == targets, label
                         assert data['heroTitle'] in targets, label
+                        topic=page.locator('.home-spotlight-topic')
+                        assert topic.is_visible() and topic.inner_text().strip(), label
+                        assert topic.evaluate("(e)=>getComputedStyle(e, '::before').content") == 'none', label
                         assert data['searchHeight'] >= 44 and all(h >= 44 for h in data['filters']), (label,data['filters'])
                         assert all(abs(e['width'] - e['height']) <= 1 and e['radius'] == ['25%']*4 for e in cards), (label,cards)
                         if width >= 1024:
