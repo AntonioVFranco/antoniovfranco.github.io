@@ -1,0 +1,146 @@
+{
+  "ar": {
+    "all": "كل المقالات",
+    "search": "ابحث في المقالات",
+    "empty": "لا توجد مقالات تطابق بحثك.",
+    "categories": {
+      "mathematics": "الذكاء الاصطناعي والرياضيات",
+      "astronomy": "الفلك والهندسة"
+    }
+  },
+  "de": {
+    "all": "Alle Artikel",
+    "search": "Artikel suchen",
+    "empty": "Keine Artikel entsprechen deiner Suche.",
+    "categories": {
+      "mathematics": "KI und Mathematik",
+      "astronomy": "Astronomie und Technik"
+    }
+  },
+  "el": {
+    "all": "Όλα τα άρθρα",
+    "search": "Αναζήτηση άρθρων",
+    "empty": "Κανένα άρθρο δεν ταιριάζει με την αναζήτησή σας.",
+    "categories": {
+      "mathematics": "Τεχνητή νοημοσύνη και μαθηματικά",
+      "astronomy": "Αστρονομία και μηχανική"
+    }
+  },
+  "en": {
+    "all": "All articles",
+    "search": "Search articles",
+    "empty": "No articles match your search.",
+    "categories": {
+      "mathematics": "AI & Mathematics",
+      "astronomy": "Astronomy and engineering"
+    }
+  },
+  "es": {
+    "all": "Todos los artículos",
+    "search": "Buscar artículos",
+    "empty": "No hay artículos que coincidan con tu búsqueda.",
+    "categories": {
+      "mathematics": "IA y matemáticas",
+      "astronomy": "Astronomía e ingeniería"
+    }
+  },
+  "fa": {
+    "all": "همه مقاله‌ها",
+    "search": "جست‌وجوی مقاله‌ها",
+    "empty": "هیچ مقاله‌ای با جست‌وجوی شما مطابقت ندارد.",
+    "categories": {
+      "mathematics": "هوش مصنوعی و ریاضیات",
+      "astronomy": "نجوم و مهندسی"
+    }
+  },
+  "fr": {
+    "all": "Tous les articles",
+    "search": "Rechercher des articles",
+    "empty": "Aucun article ne correspond à votre recherche.",
+    "categories": {
+      "mathematics": "IA et mathématiques",
+      "astronomy": "Astronomie et ingénierie"
+    }
+  },
+  "hi": {
+    "all": "सभी लेख",
+    "search": "लेख खोजें",
+    "empty": "आपकी खोज से कोई लेख मेल नहीं खाता।",
+    "categories": {
+      "mathematics": "एआई और गणित",
+      "astronomy": "खगोल विज्ञान और इंजीनियरिंग"
+    }
+  },
+  "it": {
+    "all": "Tutti gli articoli",
+    "search": "Cerca articoli",
+    "empty": "Nessun articolo corrisponde alla ricerca.",
+    "categories": {
+      "mathematics": "IA e matematica",
+      "astronomy": "Astronomia e ingegneria"
+    }
+  },
+  "ja": {
+    "all": "すべての記事",
+    "search": "記事を検索",
+    "empty": "検索条件に一致する記事がありません。",
+    "categories": {
+      "mathematics": "AIと数学",
+      "astronomy": "天文学と工学"
+    }
+  },
+  "ko": {
+    "all": "모든 글",
+    "search": "글 검색",
+    "empty": "검색 조건에 맞는 글이 없습니다.",
+    "categories": {
+      "mathematics": "AI와 수학",
+      "astronomy": "천문학과 공학"
+    }
+  },
+  "pt": {
+    "all": "Todos os artigos",
+    "search": "Buscar artigos",
+    "empty": "Nenhum artigo corresponde à busca.",
+    "categories": {
+      "mathematics": "IA e Matemática",
+      "astronomy": "Astronomia e engenharia"
+    }
+  },
+  "ru": {
+    "all": "Все статьи",
+    "search": "Поиск статей",
+    "empty": "По вашему запросу ничего не найдено.",
+    "categories": {
+      "mathematics": "ИИ и математика",
+      "astronomy": "Астрономия и инженерия"
+    }
+  },
+  "tr": {
+    "all": "Tüm yazılar",
+    "search": "Yazılarda ara",
+    "empty": "Aramanızla eşleşen yazı bulunamadı.",
+    "categories": {
+      "mathematics": "Yapay zekâ ve matematik",
+      "astronomy": "Astronomi ve mühendislik"
+    }
+  },
+  "uk": {
+    "all": "Усі статті",
+    "search": "Пошук статей",
+    "empty": "За вашим запитом статей не знайдено.",
+    "categories": {
+      "mathematics": "ШІ й математика",
+      "astronomy": "Астрономія та інженерія"
+    }
+  },
+  "zh": {
+    "all": "所有文章",
+    "search": "搜索文章",
+    "empty": "未找到符合条件的文章。",
+    "categories": {
+      "mathematics": "人工智能与数学",
+      "astronomy": "天文学与工程"
+    }
+  }
+}

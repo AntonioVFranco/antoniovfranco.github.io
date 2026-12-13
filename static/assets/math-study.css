@@ -182,6 +182,15 @@
 @media (hover: hover) {
   .study-ui [data-study-quiz] button[type="submit"]:enabled:hover { background: #262626; }
 }
+[data-theme="dark"] .study-ui [data-study-quiz] button[type="submit"] {
+  color: #111; background: #fff; border-color: #fff;
+}
+[data-theme="dark"] .study-ui [data-study-quiz] button[type="submit"]:disabled {
+  color: #595959;
+}
+@media (hover: hover) {
+  [data-theme="dark"] .study-ui [data-study-quiz] button[type="submit"]:enabled:hover { background: #efefef; }
+}
 .study-ui [data-study-quiz] button[type="submit"]:focus-visible {
   outline: 2px solid var(--iu-blue-ink); outline-offset: 3px;
 }

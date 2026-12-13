@@ -116,6 +116,19 @@ for lang in LANGUAGES:
     items = ET.parse(args.root / 'blog' / lang / 'index.xml').findall('channel/item')
     require(len(items) == articles[lang], lang, 'article count differs from RSS feed')
     require(all(item.findtext('link') in canonical_pages for item in items), lang, 'invalid RSS link')
+    home = parse(args.root / lang / 'index.html')
+    public_urls = {item.findtext('link') for item in items}
+    home_urls = [DOMAIN + path for path in home.xpath('//section[contains(@class,"home-feed")]//article/h2/a/@href | //section[contains(@class,"home-feed")]//article/div/h2/a/@href')]
+    require(set(home_urls) == public_urls and len(home_urls) == len(public_urls), lang, 'home must list every published article exactly once')
+    old_home = parse(args.root / 'blog' / lang / 'index.html')
+    require(old_home.xpath('string(//a[@data-home-destination]/@href)') == '/' + lang + '/', lang, 'legacy blog must point at localized home')
+for source in sorted(args.root.rglob('index.html')):
+    raw = source.read_text()
+    require(not re.search(r'solutions\.huyawo\.com|Huyawo Solutions', raw, re.I), source.relative_to(args.root), 'obsolete Solutions reference')
+    if 'class="site-header"' in raw:
+        doc = parse(source)
+        require(doc.xpath('string(//header[@class="site-header"]//a[contains(@class,"brand-wordmark")])') == 'Antonio V. Franco', source.relative_to(args.root), 'missing text wordmark')
+        require(not doc.xpath('//header[@class="site-header"]//a[contains(@class,"header-link") or contains(@href,"/blog/")]'), source.relative_to(args.root), 'unexpected editorial menu link')
 require(set(articles) == LANGUAGES and len(set(articles.values())) == 1, 'articles', 'incomplete language coverage')
 require(bool(re.search(r"measurementId:\s*'G-[A-Z0-9]+'", (args.root / 'assets' / 'analytics-config.js').read_text())), 'analytics', 'GA4 measurement ID missing')
 if not args.preview:

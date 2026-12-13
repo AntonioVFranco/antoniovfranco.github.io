@@ -211,7 +211,7 @@ def citations(article):
     values = {}
     for a in article.xpath('.//a[starts-with(@href,"https://")]'):
         url = a.get('href')
-        if urlsplit(url).hostname not in {'antoniovfranco.com', 'solutions.huyawo.com'}:
+        if urlsplit(url).hostname not in {'antoniovfranco.com'}:
             values.setdefault(url, {'@type': 'CreativeWork', 'url': url, 'name': text(a) or url})
     return list(values.values())
 
@@ -309,21 +309,17 @@ for path in sorted(STATIC.rglob('index.html')):
     person = {'@type': 'Person', '@id': BASE + '/#person', 'name': 'Antonio V. Franco',
               'url': BASE + '/about/' + lang + '/',
               'sameAs': ['https://github.com/AntonioVFranco', 'https://x.com/AntonioVFranco'],
-              'affiliation': {'@id': 'https://huyawo.com/#organization'},
-              'worksFor': {'@id': 'https://solutions.huyawo.com/#organization'}}
+              'affiliation': {'@id': 'https://huyawo.com/#organization'}}
     huyawo = {'@type': 'Organization', '@id': 'https://huyawo.com/#organization',
               'name': 'Huyawo', 'url': 'https://huyawo.com/',
               'sameAs': ['https://github.com/OnHuyawo'], 'founder': {'@id': person['@id']}}
-    solutions = {'@type': 'Organization', '@id': 'https://solutions.huyawo.com/#organization',
-                 'name': 'Huyawo Solutions', 'url': 'https://solutions.huyawo.com/',
-                 'founder': {'@id': person['@id']}, 'parentOrganization': {'@id': huyawo['@id']}}
     website = {'@type': 'WebSite', '@id': BASE + '/#website', 'url': BASE + '/',
                'name': 'Antonio V. Franco', 'inLanguage': [LANG_TAG.get(l,l) for l in LANGS],
                'publisher': {'@id': person['@id']}}
     webpage = {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': headline,
                'description': description, 'inLanguage': LANG_TAG.get(lang, lang),
                'isPartOf': {'@id': website['@id']}, 'primaryImageOfPage': image}
-    graph = [person, huyawo, solutions, website, webpage]
+    graph = [person, huyawo, website, webpage]
     if pid:
         article = clean_article(doc.xpath('//article')[0])
         pub = head.xpath('./meta[@property="article:published_time"]/@content')
@@ -354,7 +350,7 @@ for path in sorted(STATIC.rglob('index.html')):
         crumb_nodes = doc.xpath(f'//*[{cls("hw-article-breadcrumb")}]/a')
         crumb_name = text(crumb_nodes[0]) if crumb_nodes else 'Blog'
         breadcrumb = {'@type': 'BreadcrumbList', '@id': url + '#breadcrumb', 'itemListElement': [
-            {'@type': 'ListItem', 'position': 1, 'name': crumb_name, 'item': BASE + route('blog', lang)},
+            {'@type': 'ListItem', 'position': 1, 'name': crumb_name, 'item': BASE + '/' + lang + '/'},
             {'@type': 'ListItem', 'position': 2, 'name': headline, 'item': url}]}
         webpage['breadcrumb'] = {'@id': breadcrumb['@id']}
         graph += [posting, breadcrumb]
@@ -412,7 +408,7 @@ for lang in LANGS:
     feed_url = BASE + '/blog/' + lang + '/index.xml'
     rss = ET.Element('rss', version='2.0')
     channel = ET.SubElement(rss, 'channel')
-    for key, val in [('title','Antonio V. Franco'), ('link',BASE+route('blog',lang)),
+    for key, val in [('title','Antonio V. Franco'), ('link',BASE+'/'+lang+'/'),
                      ('description',HOME_TITLES[lang]), ('language',LANG_TAG.get(lang,lang))]:
         ET.SubElement(channel,key).text = val
     ET.SubElement(channel,'{'+ATOM+'}link',href=feed_url,rel='self',type='application/rss+xml')
@@ -435,7 +431,7 @@ for lang in LANGS:
 lines = ['# Antonio V. Franco', '', '> AI engineering articles by Antonio V. Franco.',
          '> Public research and engineering within the Huyawo ecosystem.', '', '## Website',
          '- [English homepage]('+BASE+'/en/)', '- [Author]('+BASE+'/about/en/)',
-         '- [Huyawo Solutions](https://solutions.huyawo.com/)', '', '## Articles by language']
+         '', '## Articles by language']
 for lang in LANGS:
     lines += ['', '### '+LANG_TAG.get(lang,lang)]
     lines += ['- ['+p['titles'][lang]+']('+absolute(article_route(p['id'],lang))+'): '+p['excerpts'][lang] for p in C['posts']]

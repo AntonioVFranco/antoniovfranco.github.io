@@ -8,6 +8,7 @@ from lxml import html
 
 from article_search import prepare_search
 from prepare_site_brand import prepare_site_brand
+from prepare_home_feed import prepare_home_feed
 
 
 ASSETS = (('link', 'href', 'article-data.css'), ('script', 'src', 'article-data.js'))
@@ -46,6 +47,7 @@ def main():
     articles = sorted((root / 'articles').glob('*/*/index.html'))
     changed = sum(prepare_page(page, root) for page in articles)
     prepare_search(root)
+    prepare_home_feed(root)
     print(f'Article data components available on {len(articles)} pages ({changed} newly prepared).')
 
 

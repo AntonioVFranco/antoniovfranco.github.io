@@ -297,3 +297,45 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 @media (max-width: 360px) {
   .site-header .brand:has(> img[src*="antonio-logo-lockup-"]) { inline-size: 7.8rem; }
 }
+
+@font-face {
+  font-family: "Google Sans";
+  src: url("fonts/google-sans-latin-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+.site-header .brand.brand-wordmark, .site-footer .brand.brand-wordmark {
+  inline-size: auto; max-inline-size: 100%; color: var(--text);
+  font-family: "Google Sans", Manrope, system-ui, sans-serif;
+  font-weight: 600; font-size: clamp(1.15rem, 2.5vw, 1.57rem);
+  line-height: 1.18; letter-spacing: -.025em; white-space: nowrap;
+  text-decoration: none; direction: ltr; unicode-bidi: isolate;
+}
+.site-footer .brand.brand-wordmark { font-size: 1rem; }
+.home-feed { padding-block-end: clamp(3.5rem, 7vw, 6rem); }
+.home-feed .archive-controls { padding-block: .85rem; margin-block-end: clamp(1.25rem, 3vw, 2.1rem); border-block: 1px solid var(--line); }
+.home-stories { align-items: start; }
+.home-stories .story[hidden] { display: none; }
+.home-stories .story h2 {
+  margin-block: .48rem .42rem; font-size: clamp(1.13rem, 2.2vw, 1.55rem);
+  line-height: 1.2; font-weight: 670; letter-spacing: -.025em; text-wrap: pretty;
+}
+.home-stories .story h2 a:hover { color: var(--link); }
+.home-stories .story-media { border-radius: 1.12rem; }
+.home-stories .story:first-child img { object-fit: contain; }
+@media (min-width: 60rem) {
+  .home-stories:not(:has(.story[hidden])) { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 1.6rem 2.5rem; }
+  .home-stories:not(:has(.story[hidden])) > .story:first-child { grid-row: span 2; }
+  .home-stories:not(:has(.story[hidden])) > .story:first-child h2 { font-size: clamp(1.9rem, 3.2vw, 2.8rem); line-height: 1.12; }
+  .home-stories:not(:has(.story[hidden])) > .story:is(:nth-child(2),:nth-child(3)) {
+    display: grid; grid-template-columns: minmax(0,1fr) minmax(6rem,.82fr); align-items: start; gap: 1rem;
+  }
+  .home-stories:not(:has(.story[hidden])) > .story:is(:nth-child(2),:nth-child(3)) > .story-copy { grid-row: 1; grid-column: 1; padding-block-start: 0; }
+  .home-stories:not(:has(.story[hidden])) > .story:is(:nth-child(2),:nth-child(3)) > .story-media { grid-row: 1; grid-column: 2; }
+}
+@media (max-width: 35rem) {
+  .home-stories { grid-template-columns: minmax(0,1fr); }
+  .home-feed .archive-controls { align-items: stretch; }
+  .home-feed .archive-controls .search { inline-size: 100%; }
+}
