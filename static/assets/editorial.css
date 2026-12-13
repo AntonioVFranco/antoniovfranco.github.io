@@ -268,3 +268,32 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
   .article-dek, .prose h2, .privacy-page h1),
 :lang(hi) :is(.masthead h1, .archive-title, .article-header h1, .feature-copy h2, .story h3,
   .article-dek, .prose h2, .privacy-page h1) { letter-spacing: normal; }
+
+/* Size the visible artwork, not the unequal transparent canvases. */
+.brand:has(> img[src*="antonio-logo-lockup-"]) {
+  position: relative; overflow: hidden;
+  inline-size: clamp(8.5rem, 15.2vw, 11.5rem);
+  aspect-ratio: 4; min-block-size: 2.5rem;
+}
+.footer-brand:has(> img[src*="antonio-logo-lockup-"]) {
+  inline-size: clamp(7.95rem, 13vw, 10rem);
+}
+.brand > img[src*="antonio-logo-lockup-"] {
+  position: absolute; inset: 50% auto auto 50%; max-inline-size: none;
+  inline-size: var(--lockup-image-width);
+  transform: translate(var(--lockup-x, -50%), var(--lockup-y))
+    scaleY(var(--lockup-y-scale, 1));
+}
+.brand > img[src*="antonio-logo-lockup-light"] {
+  --lockup-image-width: 109.285%;
+  --lockup-y: -51.1%;
+}
+.brand > img[src*="antonio-logo-lockup-dark"] {
+  --lockup-image-width: 117.566%;
+  --lockup-x: -50.34%;
+  --lockup-y: -51.03%;
+  --lockup-y-scale: 1.0668;
+}
+@media (max-width: 360px) {
+  .site-header .brand:has(> img[src*="antonio-logo-lockup-"]) { inline-size: 7.8rem; }
+}

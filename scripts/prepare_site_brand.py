@@ -40,6 +40,10 @@ def prepare_page(path, root):
                         + logo('dark', base, lazy=True) + logo('light', base, lazy=True) + '</div>')
     refreshed = (original[:header.start()] + refreshed_header + original[header.end():footer.start()]
                  + refreshed_footer + original[footer.end():])
+    refreshed = re.sub(
+        r'(href="(?:\.\./)*assets/editorial\.css)(?:\?v=lockup-\d+)?(")',
+        r'\g<1>?v=lockup-2\2', refreshed, count=1,
+    )
     if refreshed != original:
         path.write_bytes(refreshed.encode("utf-8"))
     return True
