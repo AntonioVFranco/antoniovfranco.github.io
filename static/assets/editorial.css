@@ -192,6 +192,15 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 .prose { min-inline-size: 0; font: 500 clamp(1rem, 1.35vw, 1.13rem)/1.77 var(--font); overflow-wrap: anywhere; }
 .prose > * + *, .prose section > * + *, .prose .hw-article-intro > * + * { margin-block-start: 1.05em; }
 .prose section + section { margin-block-start: 2.2em; }
+.reading-column > .article-contact {
+  margin-block-start: 2em;
+  padding: .86rem clamp(.85rem, 3vw, 1.25rem);
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: transparent;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
 .prose h2 { font-size: clamp(1.38rem, 2.45vw, 1.94rem); font-weight: 720; line-height: 1.23; letter-spacing: -.031em; text-wrap: pretty; }
 .prose h3 { font-size: 1.24em; line-height: 1.26; }
 .prose a {
