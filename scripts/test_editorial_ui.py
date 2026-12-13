@@ -109,6 +109,31 @@ def main():
                         assert not errors, (label,errors)
                         snapshots += 1
 
+        for theme, accent in [('light','rgb(0, 0, 0)'), ('dark','rgb(255, 255, 255)')]:
+            with browser_context(browser,390,theme) as context:
+                page=context.new_page()
+                for lang in LANGUAGES:
+                    page.goto(f'{HOST}/articles/designing-my-mathematics-study-environment/{lang}/')
+                    panels=page.locator('.study-ui details.iui-panel')
+                    assert panels.count() >= 8, lang
+                    decorations=panels.evaluate_all("""items=>items.map(p=>{
+                        const s=p.querySelector('summary');
+                        return [getComputedStyle(p).borderInlineStartColor,getComputedStyle(s).color,
+                                getComputedStyle(s,'::marker').color];
+                    })""")
+                    assert all(x == [accent]*3 for x in decorations), (lang, theme, decorations)
+                    summary=panels.first.locator('summary')
+                    summary.press('Enter')
+                    assert panels.first.get_attribute('open') is not None
+                    assert panels.first.locator('p').first.is_visible()
+                    summary.press('Enter')
+                    assert panels.first.get_attribute('open') is None
+                    bars=page.locator('.study-ui .study-bars i')
+                    assert bars.count() > 0, lang
+                    assert all(x == 'rgb(71, 133, 218)' for x in bars.evaluate_all(
+                        "(items)=>items.map(i=>getComputedStyle(i,'::before').backgroundColor)")), (lang,theme)
+        print('PASS: white/black disclosures and preserved blue graphs in all 16 languages and both themes.')
+
         with browser_context(browser,390,'dark',reduced='reduce') as context:
             page=context.new_page()
             page.goto(f'{HOST}/pt/?topic=mathematics&search=quadrados')
