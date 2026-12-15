@@ -32,7 +32,12 @@ def build_story(root, item, order):
     if isinstance(topic, list):
         topic = topic[0]
     first = url.path.split('/')[2]
-    known = {'universeamplun-beta-01': 'astronomy','designing-my-mathematics-study-environment': 'mathematics'}
+    known = {
+        'universeamplun-beta-01': 'astronomy',
+        'designing-my-mathematics-study-environment': 'mathematics',
+        'ai-quantum-computing-fourth-dimension': 'ai-consciousness',
+        'what-looking-around-can-reveal-about-a-signal': 'ai-consciousness',
+    }
     category = known.get(first)
     if not category:
         # The existing Squares article has localized slugs. Its shared subject and source asset
