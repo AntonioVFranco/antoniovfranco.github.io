@@ -13,7 +13,7 @@ LANGS='ar de el en es fa fr hi it ja ko pt ru tr uk zh'.split()
 HOST='https://q4d-followup.test'
 OPENING='ai-quantum-computing-fourth-dimension'
 TAGS={'ar': 'الذكاء الاصطناعي والوعي',
- 'de': 'KI & Bewusstsein',
+ 'de': 'KI und Bewusstsein',
  'el': 'Τεχνητή νοημοσύνη και συνείδηση',
  'en': 'AI & Consciousness',
  'es': 'IA y conciencia',
@@ -23,7 +23,7 @@ TAGS={'ar': 'الذكاء الاصطناعي والوعي',
  'it': 'IA e coscienza',
  'ja': 'AIと意識',
  'ko': '인공지능과 의식',
- 'pt': 'IA & Consciência',
+ 'pt': 'IA e Consciência',
  'ru': 'ИИ и сознание',
  'tr': 'Yapay Zekâ ve Bilinç',
  'uk': 'ШІ та свідомість',
