@@ -46,7 +46,7 @@ def validate_routes():
         if route[0] == 'articles':
             en = urlsplit(alts['en']).path
             groups[en][doc.get('lang').split('-')[0]] = '/' + '/'.join(route[:-1]) + '/'
-    assert len(groups) == 3 and all(sorted(a) == LOCALES for a in groups.values())
+    assert len(groups) == 4 and all(sorted(a) == LOCALES for a in groups.values())
     return count, groups
 
 

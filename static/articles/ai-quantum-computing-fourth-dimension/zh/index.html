@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>人工智能、量子计算与第四维度：我们可以检验什么？ | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-home-1">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/quantum-4d-article-widgets.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" as="image" href="/assets/opening-fourth-dimension-cover.jpg">
+<link rel="canonical" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/zh/index.xml">
+<meta name="description" content="这是一项研究提案：利用人工智能和量子电路模拟，研究如何区分信号与噪声。文章提出的是假设与验证计划，不是实验结果。">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="Huyawo Research">
+<meta property="og:type" content="article">
+<meta property="og:title" content="人工智能、量子计算与第四维度：我们可以检验什么？">
+<meta property="og:description" content="这是一项研究提案：利用人工智能和量子电路模拟，研究如何区分信号与噪声。文章提出的是假设与验证计划，不是实验结果。">
+<meta property="og:url" content="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="深色背景上发着蓝光的对称花形几何图案。">
+<meta property="og:image:width" content="1220">
+<meta property="og:image:height" content="686">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="人工智能、量子计算与第四维度：我们可以检验什么？">
+<meta name="twitter:description" content="这是一项研究提案：利用人工智能和量子电路模拟，研究如何区分信号与噪声。文章提出的是假设与验证计划，不是实验结果。">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta name="twitter:image:alt" content="深色背景上发着蓝光的对称花形几何图案。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/about/zh/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/#webpage","url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/","name":"人工智能、量子计算与第四维度：我们可以检验什么？","inLanguage":"zh","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"深色背景上发着蓝光的对称花形几何图案。","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntity":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/#article","datePublished":"2026-12-10","citation":["https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html","https://arxiv.org/abs/1611.02427","https://arxiv.org/abs/2112.00778"],"url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/","headline":"人工智能、量子计算与第四维度：我们可以检验什么？","description":"这是一项研究提案：利用人工智能和量子电路模拟，研究如何区分信号与噪声。文章提出的是假设与验证计划，不是实验结果。","inLanguage":"zh","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"深色背景上发着蓝光的对称花形几何图案。","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/#webpage"},"isBasedOn":"https://research.huyawo.com/posts/ai-quantum-computing-fourth-dimension/zh/","articleBody":"我设想这样一个未来：人类或许能够超越现有生物躯体的局限，转而栖居于技术化程度更高的身体中。在我看来，这种转变可能深刻改变我们与物质存在、知识、宇宙，尤其是灵性之间的关系。 在这一长远图景中，我感兴趣的一个问题是：能否开发出识别来自第四维度（也可称为星光层）的信息的技术？如果这类信息可以在物质世界产生某种可测量的效应，我们又如何把它与测量中出现的干扰区分开来？ 作为 Huyawo Research 这一系列研究的开篇，本文介绍我的长远构想，并提出一项结合人工智能与模拟量子计算的研究，首先从噪声环境中的信号检测问题入手。 对人类未来的一种展望 之所以关注向技术化身体的转变，一个原因是我们或许能够克服伴随生物性生存而来的种种状况，例如疾病、衰老、死亡以及不同形式的身体失调。 我甚至设想，一个人人都有机会拥有美好外表的未来。外表并不决定一个人的尊严；但若社会在这方面的不平等和压力有所减轻，我们也许就能用更多心思体察和珍视生命中更崇高的事物。 我并不认为技术进步必然带来这种社会转变。它只是我在设想一种受现有生物局限约束较少的物质存在方式时，所看到的可能性之一。 另一个对我尤其重要的原因，是我们或许能加深与灵性的联系。 在这个系列中，我将第四维度、星光层和灵性层面作为同义词使用。这是我出发时采用的概念定义。 我也想探讨，技术化身体如何拓展人类在地球之外探索和生存的可能性。 降低对食物、水和空气的生物性依赖，可能改变太空旅行所需的条件，不过这类身体仍需要能源和物质。 把眼光放得更远，我设想人类或许可以用接近光速的速度旅行。尽管现有物理学和计算技术尚未提供经过验证的实现途径，我仍把这种可能性视为激发这项研究的未来图景的一部分。 面对长远风险，人类的安全也可能因此有新的含义。太阳的演化，以及我们最终或许需要在其他行星上立足，都让我更想了解受地球环境约束较少的物质存在方式。 还有一种我特别重视的可能性：借助与灵性躯体更相容的物质身体，提高我们的学习能力。 在我的设想中，技术化身体可以把我所理解的、与灵性躯体相关的意识，同其物质结构中嵌入的人工智能结合起来。 我说的是意识本身在另一种物质存在形式中延续的可能性。人工再现一个人的行为，或构建其人格的副本，本身并不能证明这种延续。 这些可能性促成了这系列研究。随着我们加深对相关技术的理解，也可能看到其他益处。 人工智能和量子计算是本研究的两个核心领域。我尤其想了解，两者结合是否能带来单独使用任何一种技术时所不具备的能力。 从第四维度到检测问题 要研究能否用技术手段与星光层建立联系，我认为有必要区分三个过程：生成一条消息、识别信道中的信息，以及确定该信息的来源。 人工智能可能生成一段看似包含灵性讯息的文字。但是，即使文字听来可信或出现了令人印象深刻的巧合，也无法凭其内容判断是否有系统之外的来源参与其中。 要研究这种可能性，就需要找出一种可测量的效应，并能够将其出现与其他可能解释区分开来。 这个问题可以用四个组成部分来描述： 从假设来源到判定 1. 假设来源 第一个是信息的假定来源。在本研究中，这一来源被设想为位于第四维度。 2. 通道 第二个是信道，也就是该信息可能在物质世界产生效应的机制。 3. 测量 第三个是测量，即对某个能够记录这种效应的可观测量进行测量。 4. 判定 第四个是判定过程，用以确定测量结果中是否含有能够与噪声区分的信号。 第一个是信息的假定来源。在本研究中，这一来源被设想为位于第四维度。 第二个是信道，也就是该信息可能在物质世界产生效应的机制。 第三个是测量，即对某个能够记录这种效应的可观测量进行测量。 第四个是判定过程，用以确定测量结果中是否含有能够与噪声区分的信号。 目前，我还没有已确立的相互作用机制，也没有能够把这一假定来源的可能表现与其他现象区分开来的物理特征。 不过，在具备这样的物理机制之前，我仍然可以研究作为计算问题的检测。 首轮研究将围绕以下问题展开： 如果来自第四维度的某个来源能够留下可测量的信号，人工智能和模拟量子电路相结合，在什么条件下能够区分信号与噪声，又在什么时候能比经典方法做得更好？ 设想通过一个信道传输四个选项中的某一项。接收者得到一串数值，但这些数值也会受到与所传信息无关的波动影响。 视信号强度和噪声特性而定，判断发送的是哪一个选项，甚至判断有没有发送信息，都可能很困难。 下面的演示可以帮助读者理解这种困难。 探索信号与噪声的关系 使用合成数据的示意演示，不包含实验结果。 目标A B C D 有信号 信号强度 25% 噪声强度 55% 类似信号的干扰 生成新样本 探索信号与噪声的关系教学参考模式（虚线）. 观测序列（实线）. 使用合成数据的示意演示，不包含实验结果。教学参考模式（虚线） 观测序列（实线） 与信号相似的模式并不意味着信息一定已传输。 在模拟中，我们可以预先确定信号何时存在、信号包含什么信息，以及噪声如何影响识别。 因此，我们可以客观评估：某种方法是恢复了正确的信息，把干扰误判成信号，还是在证据不足时选择不作答。 我打算从这个问题着手开展第一批实验。 研究的三个阶段 在这一系列研究中，我只在 CPU 上进行计算机模拟，并使用 Codex Cloud 开发和验证实验。 量子电路模拟将采用小型电路，并用 Qiskit Aer 或同类工具实现。Qiskit Aer 可以定义噪声模型，在电路模拟中描述不同类型的误差 [1]。 研究将分三个阶段进行。 第一阶段：从噪声环境中恢复信息 第一阶段，我将从四个选项中随机抽取一个保密目标，将其编码进低强度的合成信号，再与噪声混合。 我还会生成只有噪声、不含任何编码信息的对照样本。 我将比较一种经典统计方法与一种人工智能方法，使用与开发、调参数据相互独立的测试数据。 每种方法都须识别四个选项中的一个，或在证据不足时放弃作答。 我将分别评估目标恢复的正确性与误报的发生，例如在没有写入任何信息的样本上仍给出答案。我也会记录不作答的情况。 在查看测试数据的正确答案之前，我会确定指标、判定标准、实验条件和用作对照的经典方法。 这一阶段的目标是弄清，人工智能在什么条件下能改善信息识别，又在什么条件下使用统计方法就已足够。 第二阶段：模拟量子电路中的测量 第二阶段，我将加入量子电路模拟。 相位是这项研究可以利用的一种性质。在量子系统中，施加适当的操作后，相位差可以影响测量结果。 利用量子系统和量子现象测量物理量的领域称为量子传感。Degen、Reinhard 和 Cappellaro 在 Quantum sensing 一文中介绍了其原理 [2]。 实验中，我将在小型电路中引入已知的相移，并在参数化的噪声条件下模拟测量。 我计划比较多种测量策略，确保各策略可用的测量次数相当。我还会用相同的读数，比较简单的经典处理与人工智能处理。 这样便可探查潜在的改善是来自测量策略、数据处理方法，还是二者的结合，同时避免无意中给某种方法更多信息。 Huang 等人在 Quantum advantage in learning from experiments 中表明，量子方法在某些关于物理系统的学习任务中具有优势 [3]。这项工作可作为研究这些系统如何获取和处理信息的参考，不构成与灵性层面发生相互作用的证据。 由于电路将在经典计算机上模拟，发现的任何优势都只相对于所使用的模型和比较方法。这不能证明量子硬件上的优势。 第三阶段：稳健性及开展物理研究的条件 第三阶段，我会锁定此前确定的方法与判定标准。 我将让这些方法面对不同水平和类型的噪声、新的随机种子、可模仿信号特征的干扰，以及完全没有信号的条件。 我想了解，当条件变化并出现可能引起误判的干扰时，这些方法能在多大程度上保持检测能力。 以结果为基础，我计划考察将来要提出一个物理可观测量，必须满足哪些要求。 其中包括所需的环境和实验控制、可能污染测量的因素，以及表明暂不具备推进条件的标准。 某种方法如果不能把信号与某些干扰区分开来，也是一项值得报告的结果。这可能暴露该方法的局限，也可能说明未来研究需要修改实验条件。 这些实验能够说明什么？ 我在初期考察的所有效应都将由模拟本身引入。 例如，如果电路中出现相位变化，这一变化是通过代码设定的。成功识别它可以说明检测方法在该模型中的表现，却不能据此确立灵性相互作用的存在。 同样，无法恢复某个模拟信号，也不构成反对与第四维度接触之可能性的证据。 未来即使用真实的量子计算机开展研究，这个区别也仍有必要。更先进的设备本身不能解决信息究竟来自哪里的疑问。 研究者还需要建立可测量的相互作用机制，找到能够区分目标效应的物理特征，控制干扰和实验偏差，并由独立团队重复验证结果。 我想让这条研究路线保留扩展空间，供拥有更先进设备和实验资源的大学与企业进一步探索。 在每个阶段结束时，我计划公开： 一篇文章，介绍所用方法、所得结果及其局限。 一本可全程用 CPU 运行的 Google Colab 笔记本，内含固定的依赖版本、记录在案的随机种子、合成数据或数据生成器、对照、指标和由代码生成的图表。 一条研究变更日志，记录版本、改动、哪些证据发生了变化、哪些没有，以及尚未解决的问题。 本文为这一系列开篇，并确立研究方向。相关实验完成后，将在各阶段对应的文章中发布结果。 我计划提供的第一项具体成果，是评估如何从微弱信号中恢复信息：区分正确恢复与误报，并在已知条件下比较人工智能和统计方法。 有了这一步，我就可以继续探究，加入模拟量子电路后检测问题有哪些变化，以及哪些疑问依然没有答案。 参考文献 [1] QISKIT AER. Noise Models (qiskit_aer.noise). 技术文档。 https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html [2] DEGEN, C. L.; REINHARD, F.; CAPPELLARO, P. Quantum sensing. Reviews of Modern Physics, v. 89, 035002, 2017. https://arxiv.org/abs/1611.02427 [3] HUANG, H. Y. et al. Quantum advantage in learning from experiments. Science, v. 376, p. 1182–1186, 2022. https://arxiv.org/abs/2112.00778","articleSection":"Huyawo Research","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/#section-1","name":"对人类未来的一种展望"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/#section-2","name":"从第四维度到检测问题"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/#section-3","name":"研究的三个阶段"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/#section-4","name":"这些实验能够说明什么？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/#section-5","name":"参考文献"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/opening-article.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+<!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/about/zh/">
+<meta property="article:published_time" content="2026-12-10">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../zh/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="浏览所有文章">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="选择语言 · 简体中文"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">ZH</span></summary>
+        <ul class="language-menu"><li><a href="/articles/ai-quantum-computing-fourth-dimension/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/zh/" data-lang-choice="zh" hreflang="zh" lang="zh" aria-current="page"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="切换浅色主题" title="切换浅色主题" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">Huyawo Research</span></div>
+  <h1>人工智能、量子计算与第四维度：我们可以检验什么？</h1>
+  <p class="article-byline">作者：Antonio V. Franco</p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">Read the article</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/" data-ui-chrome data-copied="Link copied" data-copy-label="Copy link"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>Share</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/opening-fourth-dimension-cover.jpg" width="1220" height="686" alt="深色背景上发着蓝光的对称花形几何图案。" fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+  <p class="article-dek">一项研究构想：探讨如何检测信息、如何结合不同的计算技术，以及这些方法在研究灵性问题时可能发挥的作用。</p>
+
+  <aside class="toc"><details><summary>本文内容</summary><nav aria-label="本文内容"><ul><li><a href="#section-1">对人类未来的一种展望</a>
+</li>
+<li><a href="#section-2">从第四维度到检测问题</a>
+</li>
+<li><a href="#section-3">研究的三个阶段</a>
+</li>
+<li><a href="#section-4">这些实验能够说明什么？</a>
+</li>
+<li><a href="#section-5">参考文献</a>
+</li>
+</ul></nav></details></aside>
+  <article class="prose" id="article-text" data-article-original="zh" lang="zh" dir="ltr">
+<p>我设想这样一个未来：人类或许能够超越现有生物躯体的局限，转而栖居于技术化程度更高的身体中。在我看来，这种转变可能深刻改变我们与物质存在、知识、宇宙，尤其是灵性之间的关系。</p>
+<p>在这一长远图景中，我感兴趣的一个问题是：能否开发出识别来自第四维度（也可称为星光层）的信息的技术？如果这类信息可以在物质世界产生某种可测量的效应，我们又如何把它与测量中出现的干扰区分开来？</p>
+<p>作为 Huyawo Research
+这一系列研究的开篇，本文介绍我的长远构想，并提出一项结合人工智能与模拟量子计算的研究，首先从噪声环境中的信号检测问题入手。</p>
+<section id="section-1"><h2>对人类未来的一种展望</h2>
+<p>之所以关注向技术化身体的转变，一个原因是我们或许能够克服伴随生物性生存而来的种种状况，例如疾病、衰老、死亡以及不同形式的身体失调。</p>
+<p>我甚至设想，一个人人都有机会拥有美好外表的未来。外表并不决定一个人的尊严；但若社会在这方面的不平等和压力有所减轻，我们也许就能用更多心思体察和珍视生命中更崇高的事物。</p>
+<p>我并不认为技术进步必然带来这种社会转变。它只是我在设想一种受现有生物局限约束较少的物质存在方式时，所看到的可能性之一。</p>
+<p>另一个对我尤其重要的原因，是我们或许能加深与灵性的联系。</p>
+<p>在这个系列中，我将第四维度、星光层和灵性层面作为同义词使用。这是我出发时采用的概念定义。</p>
+<p>我也想探讨，技术化身体如何拓展人类在地球之外探索和生存的可能性。</p>
+<p>降低对食物、水和空气的生物性依赖，可能改变太空旅行所需的条件，不过这类身体仍需要能源和物质。</p>
+<p>把眼光放得更远，我设想人类或许可以用接近光速的速度旅行。尽管现有物理学和计算技术尚未提供经过验证的实现途径，我仍把这种可能性视为激发这项研究的未来图景的一部分。</p>
+<p>面对长远风险，人类的安全也可能因此有新的含义。太阳的演化，以及我们最终或许需要在其他行星上立足，都让我更想了解受地球环境约束较少的物质存在方式。</p>
+<p>还有一种我特别重视的可能性：借助与灵性躯体更相容的物质身体，提高我们的学习能力。</p>
+<p>在我的设想中，技术化身体可以把我所理解的、与灵性躯体相关的意识，同其物质结构中嵌入的人工智能结合起来。</p>
+<p>我说的是意识本身在另一种物质存在形式中延续的可能性。人工再现一个人的行为，或构建其人格的副本，本身并不能证明这种延续。</p>
+<p>这些可能性促成了这系列研究。随着我们加深对相关技术的理解，也可能看到其他益处。</p>
+<p>人工智能和量子计算是本研究的两个核心领域。我尤其想了解，两者结合是否能带来单独使用任何一种技术时所不具备的能力。</p>
+</section>
+<section id="section-2"><h2>从第四维度到检测问题</h2>
+<p>要研究能否用技术手段与星光层建立联系，我认为有必要区分三个过程：生成一条消息、识别信道中的信息，以及确定该信息的来源。</p>
+<p>人工智能可能生成一段看似包含灵性讯息的文字。但是，即使文字听来可信或出现了令人印象深刻的巧合，也无法凭其内容判断是否有系统之外的来源参与其中。</p>
+<p>要研究这种可能性，就需要找出一种可测量的效应，并能够将其出现与其他可能解释区分开来。</p>
+<p>这个问题可以用四个组成部分来描述：</p>
+<section class="hr-opening-ui" aria-labelledby="opening-flow-title"><h3 id="opening-flow-title">从假设来源到判定</h3>
+<ol class="hr-opening-flow"><li><details><summary>1. 假设来源</summary>
+<p>第一个是信息的假定来源。在本研究中，这一来源被设想为位于第四维度。</p>
+</details>
+</li>
+<li><details><summary>2. 通道</summary>
+<p>第二个是信道，也就是该信息可能在物质世界产生效应的机制。</p>
+</details>
+</li>
+<li><details><summary>3. 测量</summary>
+<p>第三个是测量，即对某个能够记录这种效应的可观测量进行测量。</p>
+</details>
+</li>
+<li><details><summary>4. 判定</summary>
+<p>第四个是判定过程，用以确定测量结果中是否含有能够与噪声区分的信号。</p>
+</details>
+</li>
+</ol>
+</section>
+<p>第一个是信息的假定来源。在本研究中，这一来源被设想为位于第四维度。</p>
+<p>第二个是信道，也就是该信息可能在物质世界产生效应的机制。</p>
+<p>第三个是测量，即对某个能够记录这种效应的可观测量进行测量。</p>
+<p>第四个是判定过程，用以确定测量结果中是否含有能够与噪声区分的信号。</p>
+<p>目前，我还没有已确立的相互作用机制，也没有能够把这一假定来源的可能表现与其他现象区分开来的物理特征。</p>
+<p>不过，在具备这样的物理机制之前，我仍然可以研究作为计算问题的检测。</p>
+<p>首轮研究将围绕以下问题展开：</p>
+<p><strong>如果来自第四维度的某个来源能够留下可测量的信号，人工智能和模拟量子电路相结合，在什么条件下能够区分信号与噪声，又在什么时候能比经典方法做得更好？</strong></p>
+<p>设想通过一个信道传输四个选项中的某一项。接收者得到一串数值，但这些数值也会受到与所传信息无关的波动影响。</p>
+<p>视信号强度和噪声特性而定，判断发送的是哪一个选项，甚至判断有没有发送信息，都可能很困难。</p>
+<p>下面的演示可以帮助读者理解这种困难。</p>
+<section class="hr-opening-ui" aria-labelledby="opening-signal-title" data-opening-signal="" data-target-label="目标" data-signal-on="有信号" data-signal-off="无信号" data-amplitude-label="信号强度" data-noise-label="噪声强度" data-interference-on="类似信号的干扰" data-interference-off="没有类似信号的干扰" data-sample-label="样本"><h3 id="opening-signal-title">探索信号与噪声的关系</h3>
+<p id="opening-signal-note">使用合成数据的示意演示，不包含实验结果。</p>
+<form hidden="" aria-describedby="opening-signal-note"><div class="hr-opening-controls"><label>目标<select name="target"><option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select>
+</label>
+<label>有信号<input type="checkbox" name="signal" checked>
+</label>
+<label>信号强度<input id="opening-amplitude" type="range" name="amplitude" min="0" max="100" value="25" step="1">
+<output data-output="amplitude" for="opening-amplitude">25%</output>
+</label>
+<label>噪声强度<input id="opening-noise" type="range" name="noise" min="0" max="100" value="55" step="1">
+<output data-output="noise" for="opening-noise">55%</output>
+</label>
+<label>类似信号的干扰<input type="checkbox" name="interference">
+</label>
+<button type="submit">生成新样本</button>
+</div>
+<p data-status="" role="status" aria-live="polite" aria-atomic="true" class="hr-opening-status"></p>
+</form>
+<svg class="hr-opening-chart" viewbox="0 0 640 190" role="img" aria-labelledby="opening-chart-title opening-chart-desc" hidden><title id="opening-chart-title">探索信号与噪声的关系</title><desc id="opening-chart-desc">教学参考模式（虚线）. 观测序列（实线）. 使用合成数据的示意演示，不包含实验结果。</desc><path class="axis"></path><path class="reference"></path><path class="observation"></path></svg><ul class="hr-opening-legend"><li>教学参考模式（虚线）</li>
+<li>观测序列（实线）</li>
+</ul>
+<p>与信号相似的模式并不意味着信息一定已传输。</p>
+</section>
+<p>在模拟中，我们可以预先确定信号何时存在、信号包含什么信息，以及噪声如何影响识别。</p>
+<p>因此，我们可以客观评估：某种方法是恢复了正确的信息，把干扰误判成信号，还是在证据不足时选择不作答。</p>
+<p>我打算从这个问题着手开展第一批实验。</p>
+</section>
+<section id="section-3"><h2>研究的三个阶段</h2>
+<p>在这一系列研究中，我只在 CPU 上进行计算机模拟，并使用 Codex Cloud
+开发和验证实验。</p>
+<p>量子电路模拟将采用小型电路，并用 Qiskit Aer 或同类工具实现。Qiskit
+Aer 可以定义噪声模型，在电路模拟中描述不同类型的误差 [1]。</p>
+<p>研究将分三个阶段进行。</p>
+<h3 id="第一阶段从噪声环境中恢复信息">第一阶段：从噪声环境中恢复信息</h3>
+<p>第一阶段，我将从四个选项中随机抽取一个保密目标，将其编码进低强度的合成信号，再与噪声混合。</p>
+<p>我还会生成只有噪声、不含任何编码信息的对照样本。</p>
+<p>我将比较一种经典统计方法与一种人工智能方法，使用与开发、调参数据相互独立的测试数据。</p>
+<p>每种方法都须识别四个选项中的一个，或在证据不足时放弃作答。</p>
+<p>我将分别评估目标恢复的正确性与误报的发生，例如在没有写入任何信息的样本上仍给出答案。我也会记录不作答的情况。</p>
+<p>在查看测试数据的正确答案之前，我会确定指标、判定标准、实验条件和用作对照的经典方法。</p>
+<p>这一阶段的目标是弄清，人工智能在什么条件下能改善信息识别，又在什么条件下使用统计方法就已足够。</p>
+<h3 id="第二阶段模拟量子电路中的测量">第二阶段：模拟量子电路中的测量</h3>
+<p>第二阶段，我将加入量子电路模拟。</p>
+<p>相位是这项研究可以利用的一种性质。在量子系统中，施加适当的操作后，相位差可以影响测量结果。</p>
+<p>利用量子系统和量子现象测量物理量的领域称为量子传感。Degen、Reinhard
+和 Cappellaro 在 <em>Quantum sensing</em> 一文中介绍了其原理 [2]。</p>
+<p>实验中，我将在小型电路中引入已知的相移，并在参数化的噪声条件下模拟测量。</p>
+<p>我计划比较多种测量策略，确保各策略可用的测量次数相当。我还会用相同的读数，比较简单的经典处理与人工智能处理。</p>
+<p>这样便可探查潜在的改善是来自测量策略、数据处理方法，还是二者的结合，同时避免无意中给某种方法更多信息。</p>
+<p>Huang 等人在 <em>Quantum advantage in learning from experiments</em>
+中表明，量子方法在某些关于物理系统的学习任务中具有优势
+[3]。这项工作可作为研究这些系统如何获取和处理信息的参考，不构成与灵性层面发生相互作用的证据。</p>
+<p>由于电路将在经典计算机上模拟，发现的任何优势都只相对于所使用的模型和比较方法。这不能证明量子硬件上的优势。</p>
+<h3 id="第三阶段稳健性及开展物理研究的条件">第三阶段：稳健性及开展物理研究的条件</h3>
+<p>第三阶段，我会锁定此前确定的方法与判定标准。</p>
+<p>我将让这些方法面对不同水平和类型的噪声、新的随机种子、可模仿信号特征的干扰，以及完全没有信号的条件。</p>
+<p>我想了解，当条件变化并出现可能引起误判的干扰时，这些方法能在多大程度上保持检测能力。</p>
+<p>以结果为基础，我计划考察将来要提出一个物理可观测量，必须满足哪些要求。</p>
+<p>其中包括所需的环境和实验控制、可能污染测量的因素，以及表明暂不具备推进条件的标准。</p>
+<p>某种方法如果不能把信号与某些干扰区分开来，也是一项值得报告的结果。这可能暴露该方法的局限，也可能说明未来研究需要修改实验条件。</p>
+</section>
+<section id="section-4"><h2>这些实验能够说明什么？</h2>
+<p>我在初期考察的所有效应都将由模拟本身引入。</p>
+<p>例如，如果电路中出现相位变化，这一变化是通过代码设定的。成功识别它可以说明检测方法在该模型中的表现，却不能据此确立灵性相互作用的存在。</p>
+<p>同样，无法恢复某个模拟信号，也不构成反对与第四维度接触之可能性的证据。</p>
+<p>未来即使用真实的量子计算机开展研究，这个区别也仍有必要。更先进的设备本身不能解决信息究竟来自哪里的疑问。</p>
+<p>研究者还需要建立可测量的相互作用机制，找到能够区分目标效应的物理特征，控制干扰和实验偏差，并由独立团队重复验证结果。</p>
+<p>我想让这条研究路线保留扩展空间，供拥有更先进设备和实验资源的大学与企业进一步探索。</p>
+<p>在每个阶段结束时，我计划公开：</p>
+<ul>
+<li>一篇文章，介绍所用方法、所得结果及其局限。</li>
+<li>一本可全程用 CPU 运行的 Google Colab
+笔记本，内含固定的依赖版本、记录在案的随机种子、合成数据或数据生成器、对照、指标和由代码生成的图表。</li>
+<li>一条研究变更日志，记录版本、改动、哪些证据发生了变化、哪些没有，以及尚未解决的问题。</li>
+</ul>
+<p>本文为这一系列开篇，并确立研究方向。相关实验完成后，将在各阶段对应的文章中发布结果。</p>
+<p>我计划提供的第一项具体成果，是评估如何从微弱信号中恢复信息：区分正确恢复与误报，并在已知条件下比较人工智能和统计方法。</p>
+<p>有了这一步，我就可以继续探究，加入模拟量子电路后检测问题有哪些变化，以及哪些疑问依然没有答案。</p>
+</section>
+<section id="section-5"><h2>参考文献</h2>
+<p>[1] QISKIT AER. <em>Noise Models (qiskit_aer.noise).</em> 技术文档。
+<a href="https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html">https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html</a></p>
+<p>[2] DEGEN, C. L.; REINHARD, F.; CAPPELLARO, P. <em>Quantum
+sensing.</em> Reviews of Modern Physics, v. 89, 035002, 2017. <a href="https://arxiv.org/abs/1611.02427">https://arxiv.org/abs/1611.02427</a></p>
+<p>[3] HUANG, H. Y. et al. <em>Quantum advantage in learning from
+experiments.</em> Science, v. 376, p. 1182–1186, 2022. <a href="https://arxiv.org/abs/2112.00778">https://arxiv.org/abs/2112.00778</a></p>
+</section>
+</article>
+
+</div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/zh/">隐私</a></div>
+</div></footer>
+</body></html>

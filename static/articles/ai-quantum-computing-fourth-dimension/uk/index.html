@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="uk" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>ШІ, квантові обчислення і четвертий вимір: що ми можемо перевірити? | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-home-1">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/quantum-4d-article-widgets.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" as="image" href="/assets/opening-fourth-dimension-cover.jpg">
+<link rel="canonical" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/uk/index.xml">
+<meta name="description" content="Пропозиція дослідити, як відрізняти сигнал від шуму за допомогою ШІ та моделювання квантових схем. У статті викладено гіпотезу, а не результати експериментів.">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="Huyawo Research">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ШІ, квантові обчислення і четвертий вимір: що ми можемо перевірити?">
+<meta property="og:description" content="Пропозиція дослідити, як відрізняти сигнал від шуму за допомогою ШІ та моделювання квантових схем. У статті викладено гіпотезу, а не результати експериментів.">
+<meta property="og:url" content="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Сяйливий синій симетричний квітковий геометричний візерунок на темному тлі.">
+<meta property="og:image:width" content="1220">
+<meta property="og:image:height" content="686">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ШІ, квантові обчислення і четвертий вимір: що ми можемо перевірити?">
+<meta name="twitter:description" content="Пропозиція дослідити, як відрізняти сигнал від шуму за допомогою ШІ та моделювання квантових схем. У статті викладено гіпотезу, а не результати експериментів.">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta name="twitter:image:alt" content="Сяйливий синій симетричний квітковий геометричний візерунок на темному тлі.">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/en/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/#webpage","url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/","name":"ШІ, квантові обчислення і четвертий вимір: що ми можемо перевірити?","inLanguage":"uk","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"Сяйливий синій симетричний квітковий геометричний візерунок на темному тлі.","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntity":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/#article","datePublished":"2026-12-10","citation":["https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html","https://arxiv.org/abs/1611.02427","https://arxiv.org/abs/2112.00778"],"url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/","headline":"ШІ, квантові обчислення і четвертий вимір: що ми можемо перевірити?","description":"Пропозиція дослідити, як відрізняти сигнал від шуму за допомогою ШІ та моделювання квантових схем. У статті викладено гіпотезу, а не результати експериментів.","inLanguage":"uk","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"Сяйливий синій симетричний квітковий геометричний візерунок на темному тлі.","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/#webpage"},"isBasedOn":"https://research.huyawo.com/posts/ai-quantum-computing-fourth-dimension/uk/","articleBody":"Я уявляю майбутнє, у якому людство зможе подолати обмеження нинішніх біологічних тіл і перейти до тіл технологічнішої природи. На мою думку, таке перетворення могло б докорінно змінити наше ставлення до фізичного існування, знань, Всесвіту і передусім до духовності. Одне з питань, які мене цікавлять у цій перспективі, стосується можливості створити технології, здатні розпізнавати інформацію з четвертого виміру або, інакше кажучи, з астрального плану. Якби така інформація могла спричиняти вимірюваний ефект у фізичному світі, як би ми відрізнили його від перешкод під час вимірювання? У першій статті дослідницької серії Huyawo Research я викладаю своє бачення майбутнього і пропоную дослідження, яке поєднує штучний інтелект і моделювання квантових обчислень. Почну із завдання виявлення сигналів у зашумленому середовищі. Один погляд на майбутнє людства Одна з причин, чому мене цікавить перехід до технологічних тіл, полягає в можливості подолати явища, що супроводжують біологічне існування: хвороби, старіння, смерть і різні форми фізичної дисгармонії. Я також уявляю майбутнє, у якому фізична краса доступна кожному. Не тому, що зовнішність визначає гідність істоти, а тому, що в суспільстві з меншою нерівністю в цьому аспекті й меншим тиском щодо зовнішності ми, можливо, змогли б більше уваги приділяти спогляданню та осмисленню благородніших сторін життя. Я не вважаю таку суспільну зміну гарантованим наслідком технологічного розвитку. Це одна з можливостей, які я бачу, коли думаю про фізичне існування, менш обмежене нинішніми біологічними умовами. Інша, особливо важлива для мене причина, полягає в можливості поглибити наш зв'язок із духовним світом. У цій серії я вживатиму терміни «четвертий вимір», «астральний план» і «духовний план» як синоніми. Саме з такого концептуального визначення я виходжу. Мені також цікаво, як технологічні тіла могли б розширити наші можливості досліджувати космос і виживати поза Землею. Менша біологічна залежність від їжі, води та повітря могла б змінити умови космічних подорожей, хоча такі тіла й надалі потребували б енергії та матеріалів. У ще віддаленішій перспективі я уявляю можливість подорожувати зі швидкостями, сумірними зі швидкістю світла. Хоча сучасна фізика й обчислювальні технології не пропонують перевіреного способу здійснювати такі подорожі, для мене це можливість із того бачення майбутнього, яке спонукає мене до досліджень. Питання безпеки людства перед довгостроковими ризиками могло б набути іншого виміру. Еволюція Сонця і можлива потреба облаштувати життя на інших планетах посилюють мій інтерес до форм фізичного існування, менш залежних від земних умов. Є й інша можливість, яку я вважаю особливо важливою: розширити нашу здатність навчатися завдяки фізичному тілу, суміснішому з духовним. На мою думку, технологічне тіло могло б поєднувати Свідомість, яку я пов'язую з духовним тілом, і Штучний Інтелект, інтегрований у його фізичну структуру. Йдеться про можливе продовження існування самої свідомості в іншій фізичній формі. Штучне відтворення поведінки людини або створення копії її особистості саме собою не доводило б такої тяглості. Це лише деякі з можливостей, що надихають мою серію досліджень. У міру того як ми краще розумітимемо ці технології, можуть з'явитися й інші переваги. Центральне місце в дослідженні посідають дві галузі: штучний інтелект і квантові обчислення. Зокрема, мені цікаво, чи може їх поєднання дати можливості, яких немає в кожної з цих технологій окремо. Від четвертого виміру до завдання виявлення Щоб дослідити можливість технологічного контакту з астральним планом, я вважаю за необхідне розрізняти три процеси: створення повідомлення, виявлення інформації в каналі та встановлення її походження. Штучний інтелект може створювати тексти, схожі на духовні послання. Проте навіть переконливий зміст або значущі збіги не дають змоги визначити, чи долучилося до появи тексту джерело за межами системи. Щоб вивчати цю можливість, потрібно виявити ефект, який можна виміряти й відрізнити від наслідків інших причин. Це завдання можна описати за допомогою чотирьох складників: Від гіпотетичного джерела до рішення 1. Гіпотетичне джерело Перший складник — гіпотетичне джерело інформації, яке в межах цього дослідження перебувало б у четвертому вимірі. 2. Канал Другий — канал, тобто механізм, завдяки якому така інформація могла б мати ефект у фізичному світі. 3. Вимірювання Третій — вимірювання спостережуваної величини, за допомогою якого можна було б зафіксувати цей ефект. 4. Рішення Четвертий — процес ухвалення рішення про те, чи містять виміряні дані сигнал, який можна відрізнити від шуму. Перший складник — гіпотетичне джерело інформації, яке в межах цього дослідження перебувало б у четвертому вимірі. Другий — канал, тобто механізм, завдяки якому така інформація могла б мати ефект у фізичному світі. Третій — вимірювання спостережуваної величини, за допомогою якого можна було б зафіксувати цей ефект. Четвертий — процес ухвалення рішення про те, чи містять виміряні дані сигнал, який можна відрізнити від шуму. Я поки що не маю ні встановленого механізму взаємодії, ні фізичної ознаки, за якою можна було б відрізнити можливий прояв джерела такого типу від інших явищ. Однак обчислювальне завдання виявлення можна досліджувати й до того, як стане відомий такий фізичний механізм. Перша серія досліджень буде присвячена такому питанню: Якби джерело в четвертому вимірі могло залишати вимірюваний сигнал, за яких умов поєднання ШІ та симульованих квантових схем розрізняло б сигнал і шум та коли справлялося б із цим краще за класичні методи? Уявімо, що каналом передають інформацію, яка відповідає одному з чотирьох варіантів. Одержувач отримує послідовність значень, але ці значення також змінюються з причин, не пов'язаних із переданою інформацією. Залежно від сили сигналу та властивостей шуму важко буває встановити, який із чотирьох варіантів надіслали й чи передали взагалі якусь інформацію. Наступна демонстрація допоможе розглянути цю складність на прикладі. Як пов’язані сигнал і шум Наочна демонстрація на синтетичних даних, без результатів експериментів. ЦільA B C D Сигнал присутній Інтенсивність сигналу 25% Інтенсивність шуму 55% Завада, подібна до сигналу Створити нову вибірку Як пов’язані сигнал і шумНавчальний еталон (штрихова лінія). Спостережувана послідовність (суцільна лінія). Наочна демонстрація на синтетичних даних, без результатів експериментів.Навчальний еталон (штрихова лінія) Спостережувана послідовність (суцільна лінія) Подібність до сигналу не гарантує, що інформацію було передано. У симуляції можна заздалегідь визначити, коли сигнал присутній, яку інформацію він містить і як шум заважає його виявленню. Це дає змогу об'єктивно оцінити, чи метод відновив правильну інформацію, прийняв перешкоду за сигнал або розпізнав, що даних недостатньо для відповіді. З цього завдання я планую почати розроблення перших експериментів. Три етапи дослідження У цій серії я працюватиму виключно з комп'ютерними симуляціями на CPU. Для розроблення і перевірки експериментів використовуватиму Codex Cloud. Для моделювання квантових схем маю намір використовувати невеликі схеми, реалізовані в Qiskit Aer або аналогічному інструменті. Qiskit Aer дає змогу задавати моделі шуму й відтворювати різні типи похибок під час симуляції схем [1]. Дослідження складатиметься з трьох етапів. Етап 1: відновлення інформації в зашумленому середовищі На першому етапі я працюватиму з прихованою ціллю, випадково вибраною з чотирьох варіантів. Її буде закодовано в слабкому синтетичному сигналі, змішаному із шумом. Я також створю контрольні приклади, які міститимуть лише шум, без закодованої інформації. Порівняю класичний статистичний метод із методом на основі ШІ на тестових даних, відокремлених від даних розроблення й налаштування. Кожен метод має визначити один із чотирьох варіантів чи утриматися від відповіді, якщо бракує підстав. Правильне відновлення цілей і хибні спрацювання оцінюватиму окремо. Наприклад, відповідь у випадку, коли інформацію не було закодовано, буде хибним спрацюванням. Відмови від відповіді також фіксуватиму. Перш ніж переглянути правильні відповіді для тестових даних, я визначу метрики, критерії ухвалення рішень, умови експерименту та класичний метод для порівняння. Мета полягає в тому, щоб зрозуміти, за яких умов ШІ покращує виявлення інформації, а за яких достатньо статистичного методу. Етап 2: вимірювання в симульованих квантових схемах На другому етапі я додам симуляцію квантової схеми. Одна з властивостей, яку можна тут використати, — фаза. У квантовій системі різниці фаз можуть впливати на результати вимірювання, якщо виконувати відповідні операції. Використання квантових систем і явищ для вимірювання фізичних величин належить до квантового сенсингу. Його принципи викладено в праці Дегена, Райнгарда та Каппелларо Quantum sensing [2]. В експерименті я введу відомий зсув фази в невелику схему і змоделюю її вимірювання за заданих параметрів шуму. Планую порівняти різні стратегії вимірювання за зіставної кількості вимірювань для кожної з них. Також порівняю просту класичну обробку й обробку за допомогою ШІ на тих самих показаннях. Такий поділ допоможе з'ясувати, чи пов'язане можливе поліпшення зі стратегією вимірювання, методом обробки або з їхнім поєднанням, не надаючи ненавмисно одному з методів більше інформації. У статті Quantum advantage in learning from experiments Хуан зі співавторами продемонстрували переваги квантових підходів у певних завданнях навчання на даних про фізичні системи [3]. Ця робота слугує орієнтиром для вивчення отримання й обробки інформації в таких системах, а не доказом взаємодії з духовним планом. Оскільки я моделюватиму схеми на класичних комп'ютерах, будь-яка виявлена перевага стосуватиметься лише порівнюваних моделей і методів. Вона не буде демонстрацією квантової переваги на фізичному обладнанні. Етап 3: стійкість і умови для фізичного дослідження На третьому етапі я зафіксую встановлені раніше методи та критерії ухвалення рішень. Я перевірю методи за різних рівнів і типів шуму, з новими початковими станами генератора випадкових чисел, із перешкодами, які імітують властивості сигналу, та за відсутності сигналу. Хочу зрозуміти, наскільки методи зберігають здатність виявляти сигнал за зміни умов і появи перешкод, здатних спричинити хибне тлумачення. На основі результатів я планую розглянути вимоги, яким потрібно відповідати, перш ніж пропонувати конкретну спостережувану фізичну величину для майбутнього дослідження. Важливо буде продумати контроль умов довкілля й експерименту, можливі джерела забруднення вимірювань і критерії, які свідчитимуть, що умов для наступного кроку ще немає. Можлива нездатність відрізнити сигнал від окремих перешкод теж буде важливим результатом. Це може вказувати на межі методу або на необхідність змінити умови майбутнього дослідження. Що зможуть показати експерименти? Усі ефекти, які спочатку планую досліджувати, створюватимуть самі симуляції. Якщо, наприклад, у схемі зміниться фаза, цю зміну буде задано в коді для експерименту. Її виявлення покаже, як метод працює за цієї моделі, але не встановить існування духовної взаємодії. Так само нездатність відновити симульований сигнал не свідчитиме проти можливості контакту з четвертим виміром. Ця відмінність залишиться важливою і для майбутніх досліджень на фізичних квантових комп'ютерах. Досконаліше обладнання саме собою не відповість на запитання про походження інформації. Потрібно буде встановити вимірюваний механізм взаємодії, визначити фізичну ознаку, що дасть змогу розпізнати досліджуваний ефект, контролювати перешкоди й експериментальні зміщення та забезпечити незалежне відтворення результатів. Планую залишити цей напрям відкритим для подальших досліджень університетів і компаній, які мають доступ до досконалішого обладнання й експериментальних ресурсів. Наприкінці кожного з трьох етапів планую оприлюднити: Статтю з описом застосованих методів, отриманих результатів і їхніх обмежень. Блокнот Google Colab, який повністю запускається на CPU: із зафіксованими версіями залежностей, записаними початковими станами генератора випадкових чисел, синтетичними даними або їхнім генератором, контролями, метриками й графіками, створеними кодом. Запис у журналі змін дослідження з версією, внесеними змінами, відомостями про те, які докази змінилися або лишилися незмінними, та переліком відкритих питань. Ця стаття відкриває серію і визначає її напрям. Результати я представлю в статтях про відповідні етапи після проведення експериментів. Першим конкретним внеском стане оцінка відновлення інформації зі слабкого сигналу: я відрізню правильне відновлення від хибних спрацювань і зіставлю ШІ зі статистичними методами за відомих умов. На цій основі я зможу далі досліджувати, як додавання симульованих квантових схем змінює завдання виявлення і які запитання лишаються без відповіді. Джерела [1] QISKIT AER. Noise Models (qiskit_aer.noise). Технічна документація. https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html [2] DEGEN, C. L.; REINHARD, F.; CAPPELLARO, P. Quantum sensing. Reviews of Modern Physics, т. 89, 035002, 2017. https://arxiv.org/abs/1611.02427 [3] HUANG, H. Y. та ін. Quantum advantage in learning from experiments. Science, т. 376, с. 1182–1186, 2022. https://arxiv.org/abs/2112.00778","articleSection":"Huyawo Research","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/#section-1","name":"Один погляд на майбутнє людства"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/#section-2","name":"Від четвертого виміру до завдання виявлення"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/#section-3","name":"Три етапи дослідження"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/#section-4","name":"Що зможуть показати експерименти?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/#section-5","name":"Джерела"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/opening-article.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+<!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/en/">
+<meta property="article:published_time" content="2026-12-10">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../uk/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="Переглянути всі статті">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="Вибрати мову · Українська"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">UK</span></summary>
+        <ul class="language-menu"><li><a href="/articles/ai-quantum-computing-fourth-dimension/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/uk/" data-lang-choice="uk" hreflang="uk" lang="uk" aria-current="page"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="Увімкнути або вимкнути світлу тему" title="Увімкнути або вимкнути світлу тему" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">Huyawo Research</span></div>
+  <h1>ШІ,
+квантові обчислення і четвертий вимір: що ми можемо перевірити?</h1>
+  <p class="article-byline">Автор: Antonio V. Franco</p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">Read the article</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/" data-ui-chrome data-copied="Link copied" data-copy-label="Copy link"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>Share</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/opening-fourth-dimension-cover.jpg" width="1220" height="686" alt="Сяйливий синій симетричний квітковий геометричний візерунок на темному тлі." fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+  <p class="article-dek">Дослідницька пропозиція про виявлення інформації, поєднання
+обчислювальних технологій і їхнє можливе застосування у вивченні
+духовності.</p>
+
+  <aside class="toc"><details><summary>У цій статті</summary><nav aria-label="У цій статті"><ul><li><a href="#section-1">Один погляд на майбутнє
+людства</a>
+</li>
+<li><a href="#section-2">Від четвертого
+виміру до завдання виявлення</a>
+</li>
+<li><a href="#section-3">Три етапи дослідження</a>
+</li>
+<li><a href="#section-4">Що зможуть показати
+експерименти?</a>
+</li>
+<li><a href="#section-5">Джерела</a>
+</li>
+</ul></nav></details></aside>
+  <article class="prose" id="article-text" data-article-original="uk" lang="uk" dir="ltr">
+<p>Я уявляю майбутнє, у якому людство зможе подолати обмеження нинішніх
+біологічних тіл і перейти до тіл технологічнішої природи. На мою думку,
+таке перетворення могло б докорінно змінити наше ставлення до фізичного
+існування, знань, Всесвіту і передусім до духовності.</p>
+<p>Одне з питань, які мене цікавлять у цій перспективі, стосується
+можливості створити технології, здатні розпізнавати інформацію з
+четвертого виміру або, інакше кажучи, з астрального плану. Якби така
+інформація могла спричиняти вимірюваний ефект у фізичному світі, як би
+ми відрізнили його від перешкод під час вимірювання?</p>
+<p>У першій статті дослідницької серії Huyawo Research я викладаю своє
+бачення майбутнього і пропоную дослідження, яке поєднує штучний інтелект
+і моделювання квантових обчислень. Почну із завдання виявлення сигналів
+у зашумленому середовищі.</p>
+<section id="section-1"><h2>Один погляд на майбутнє
+людства</h2>
+<p>Одна з причин, чому мене цікавить перехід до технологічних тіл,
+полягає в можливості подолати явища, що супроводжують біологічне
+існування: хвороби, старіння, смерть і різні форми фізичної
+дисгармонії.</p>
+<p>Я також уявляю майбутнє, у якому фізична краса доступна кожному. Не
+тому, що зовнішність визначає гідність істоти, а тому, що в суспільстві
+з меншою нерівністю в цьому аспекті й меншим тиском щодо зовнішності ми,
+можливо, змогли б більше уваги приділяти спогляданню та осмисленню
+благородніших сторін життя.</p>
+<p>Я не вважаю таку суспільну зміну гарантованим наслідком
+технологічного розвитку. Це одна з можливостей, які я бачу, коли думаю
+про фізичне існування, менш обмежене нинішніми біологічними умовами.</p>
+<p>Інша, особливо важлива для мене причина, полягає в можливості
+поглибити наш зв'язок із духовним світом.</p>
+<p>У цій серії я вживатиму терміни «четвертий вимір», «астральний план»
+і «духовний план» як синоніми. Саме з такого концептуального визначення
+я виходжу.</p>
+<p>Мені також цікаво, як технологічні тіла могли б розширити наші
+можливості досліджувати космос і виживати поза Землею.</p>
+<p>Менша біологічна залежність від їжі, води та повітря могла б змінити
+умови космічних подорожей, хоча такі тіла й надалі потребували б енергії
+та матеріалів.</p>
+<p>У ще віддаленішій перспективі я уявляю можливість подорожувати зі
+швидкостями, сумірними зі швидкістю світла. Хоча сучасна фізика й
+обчислювальні технології не пропонують перевіреного способу здійснювати
+такі подорожі, для мене це можливість із того бачення майбутнього, яке
+спонукає мене до досліджень.</p>
+<p>Питання безпеки людства перед довгостроковими ризиками могло б набути
+іншого виміру. Еволюція Сонця і можлива потреба облаштувати життя на
+інших планетах посилюють мій інтерес до форм фізичного існування, менш
+залежних від земних умов.</p>
+<p>Є й інша можливість, яку я вважаю особливо важливою: розширити нашу
+здатність навчатися завдяки фізичному тілу, суміснішому з духовним.</p>
+<p>На мою думку, технологічне тіло могло б поєднувати Свідомість, яку я
+пов'язую з духовним тілом, і Штучний Інтелект, інтегрований у його
+фізичну структуру.</p>
+<p>Йдеться про можливе продовження існування самої свідомості в іншій
+фізичній формі. Штучне відтворення поведінки людини або створення копії
+її особистості саме собою не доводило б такої тяглості.</p>
+<p>Це лише деякі з можливостей, що надихають мою серію досліджень. У
+міру того як ми краще розумітимемо ці технології, можуть з'явитися й
+інші переваги.</p>
+<p>Центральне місце в дослідженні посідають дві галузі: штучний інтелект
+і квантові обчислення. Зокрема, мені цікаво, чи може їх поєднання дати
+можливості, яких немає в кожної з цих технологій окремо.</p>
+</section>
+<section id="section-2"><h2>Від четвертого
+виміру до завдання виявлення</h2>
+<p>Щоб дослідити можливість технологічного контакту з астральним планом,
+я вважаю за необхідне розрізняти три процеси: створення повідомлення,
+виявлення інформації в каналі та встановлення її походження.</p>
+<p>Штучний інтелект може створювати тексти, схожі на духовні послання.
+Проте навіть переконливий зміст або значущі збіги не дають змоги
+визначити, чи долучилося до появи тексту джерело за межами системи.</p>
+<p>Щоб вивчати цю можливість, потрібно виявити ефект, який можна
+виміряти й відрізнити від наслідків інших причин.</p>
+<p>Це завдання можна описати за допомогою чотирьох складників:</p>
+<section class="hr-opening-ui" aria-labelledby="opening-flow-title"><h3 id="opening-flow-title">Від гіпотетичного джерела до рішення</h3>
+<ol class="hr-opening-flow"><li><details><summary>1. Гіпотетичне джерело</summary>
+<p>Перший складник — гіпотетичне джерело інформації, яке в межах цього дослідження перебувало б у четвертому вимірі.</p>
+</details>
+</li>
+<li><details><summary>2. Канал</summary>
+<p>Другий — канал, тобто механізм, завдяки якому така інформація могла б мати ефект у фізичному світі.</p>
+</details>
+</li>
+<li><details><summary>3. Вимірювання</summary>
+<p>Третій — вимірювання спостережуваної величини, за допомогою якого можна було б зафіксувати цей ефект.</p>
+</details>
+</li>
+<li><details><summary>4. Рішення</summary>
+<p>Четвертий — процес ухвалення рішення про те, чи містять виміряні дані сигнал, який можна відрізнити від шуму.</p>
+</details>
+</li>
+</ol>
+</section>
+<p>Перший складник — гіпотетичне джерело інформації, яке в межах цього
+дослідження перебувало б у четвертому вимірі.</p>
+<p>Другий — канал, тобто механізм, завдяки якому така інформація могла б
+мати ефект у фізичному світі.</p>
+<p>Третій — вимірювання спостережуваної величини, за допомогою якого
+можна було б зафіксувати цей ефект.</p>
+<p>Четвертий — процес ухвалення рішення про те, чи містять виміряні дані
+сигнал, який можна відрізнити від шуму.</p>
+<p>Я поки що не маю ні встановленого механізму взаємодії, ні фізичної
+ознаки, за якою можна було б відрізнити можливий прояв джерела такого
+типу від інших явищ.</p>
+<p>Однак обчислювальне завдання виявлення можна досліджувати й до того,
+як стане відомий такий фізичний механізм.</p>
+<p>Перша серія досліджень буде присвячена такому питанню:</p>
+<p><strong>Якби джерело в четвертому вимірі могло залишати вимірюваний
+сигнал, за яких умов поєднання ШІ та симульованих квантових схем
+розрізняло б сигнал і шум та коли справлялося б із цим краще за класичні
+методи?</strong></p>
+<p>Уявімо, що каналом передають інформацію, яка відповідає одному з
+чотирьох варіантів. Одержувач отримує послідовність значень, але ці
+значення також змінюються з причин, не пов'язаних із переданою
+інформацією.</p>
+<p>Залежно від сили сигналу та властивостей шуму важко буває встановити,
+який із чотирьох варіантів надіслали й чи передали взагалі якусь
+інформацію.</p>
+<p>Наступна демонстрація допоможе розглянути цю складність на
+прикладі.</p>
+<section class="hr-opening-ui" aria-labelledby="opening-signal-title" data-opening-signal="" data-target-label="Ціль" data-signal-on="Сигнал присутній" data-signal-off="Сигнал відсутній" data-amplitude-label="Інтенсивність сигналу" data-noise-label="Інтенсивність шуму" data-interference-on="Завада, подібна до сигналу" data-interference-off="Без подібної завади" data-sample-label="Вибірка"><h3 id="opening-signal-title">Як пов’язані сигнал і шум</h3>
+<p id="opening-signal-note">Наочна демонстрація на синтетичних даних, без результатів експериментів.</p>
+<form hidden="" aria-describedby="opening-signal-note"><div class="hr-opening-controls"><label>Ціль<select name="target"><option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select>
+</label>
+<label>Сигнал присутній<input type="checkbox" name="signal" checked>
+</label>
+<label>Інтенсивність сигналу<input id="opening-amplitude" type="range" name="amplitude" min="0" max="100" value="25" step="1">
+<output data-output="amplitude" for="opening-amplitude">25%</output>
+</label>
+<label>Інтенсивність шуму<input id="opening-noise" type="range" name="noise" min="0" max="100" value="55" step="1">
+<output data-output="noise" for="opening-noise">55%</output>
+</label>
+<label>Завада, подібна до сигналу<input type="checkbox" name="interference">
+</label>
+<button type="submit">Створити нову вибірку</button>
+</div>
+<p data-status="" role="status" aria-live="polite" aria-atomic="true" class="hr-opening-status"></p>
+</form>
+<svg class="hr-opening-chart" viewbox="0 0 640 190" role="img" aria-labelledby="opening-chart-title opening-chart-desc" hidden><title id="opening-chart-title">Як пов’язані сигнал і шум</title><desc id="opening-chart-desc">Навчальний еталон (штрихова лінія). Спостережувана послідовність (суцільна лінія). Наочна демонстрація на синтетичних даних, без результатів експериментів.</desc><path class="axis"></path><path class="reference"></path><path class="observation"></path></svg><ul class="hr-opening-legend"><li>Навчальний еталон (штрихова лінія)</li>
+<li>Спостережувана послідовність (суцільна лінія)</li>
+</ul>
+<p>Подібність до сигналу не гарантує, що інформацію було передано.</p>
+</section>
+<p>У симуляції можна заздалегідь визначити, коли сигнал присутній, яку
+інформацію він містить і як шум заважає його виявленню.</p>
+<p>Це дає змогу об'єктивно оцінити, чи метод відновив правильну
+інформацію, прийняв перешкоду за сигнал або розпізнав, що даних
+недостатньо для відповіді.</p>
+<p>З цього завдання я планую почати розроблення перших
+експериментів.</p>
+</section>
+<section id="section-3"><h2>Три етапи дослідження</h2>
+<p>У цій серії я працюватиму виключно з комп'ютерними симуляціями на
+CPU. Для розроблення і перевірки експериментів використовуватиму Codex
+Cloud.</p>
+<p>Для моделювання квантових схем маю намір використовувати невеликі
+схеми, реалізовані в Qiskit Aer або аналогічному інструменті. Qiskit Aer
+дає змогу задавати моделі шуму й відтворювати різні типи похибок під час
+симуляції схем [1].</p>
+<p>Дослідження складатиметься з трьох етапів.</p>
+<h3 id="етап-1-відновлення-інформації-в-зашумленому-середовищі">Етап 1:
+відновлення інформації в зашумленому середовищі</h3>
+<p>На першому етапі я працюватиму з прихованою ціллю, випадково вибраною
+з чотирьох варіантів. Її буде закодовано в слабкому синтетичному
+сигналі, змішаному із шумом.</p>
+<p>Я також створю контрольні приклади, які міститимуть лише шум, без
+закодованої інформації.</p>
+<p>Порівняю класичний статистичний метод із методом на основі ШІ на
+тестових даних, відокремлених від даних розроблення й налаштування.</p>
+<p>Кожен метод має визначити один із чотирьох варіантів чи утриматися
+від відповіді, якщо бракує підстав.</p>
+<p>Правильне відновлення цілей і хибні спрацювання оцінюватиму окремо.
+Наприклад, відповідь у випадку, коли інформацію не було закодовано, буде
+хибним спрацюванням. Відмови від відповіді також фіксуватиму.</p>
+<p>Перш ніж переглянути правильні відповіді для тестових даних, я
+визначу метрики, критерії ухвалення рішень, умови експерименту та
+класичний метод для порівняння.</p>
+<p>Мета полягає в тому, щоб зрозуміти, за яких умов ШІ покращує
+виявлення інформації, а за яких достатньо статистичного методу.</p>
+<h3 id="етап-2-вимірювання-в-симульованих-квантових-схемах">Етап 2:
+вимірювання в симульованих квантових схемах</h3>
+<p>На другому етапі я додам симуляцію квантової схеми.</p>
+<p>Одна з властивостей, яку можна тут використати, — фаза. У квантовій
+системі різниці фаз можуть впливати на результати вимірювання, якщо
+виконувати відповідні операції.</p>
+<p>Використання квантових систем і явищ для вимірювання фізичних величин
+належить до квантового сенсингу. Його принципи викладено в праці Дегена,
+Райнгарда та Каппелларо <em>Quantum sensing</em> [2].</p>
+<p>В експерименті я введу відомий зсув фази в невелику схему і змоделюю
+її вимірювання за заданих параметрів шуму.</p>
+<p>Планую порівняти різні стратегії вимірювання за зіставної кількості
+вимірювань для кожної з них. Також порівняю просту класичну обробку й
+обробку за допомогою ШІ на тих самих показаннях.</p>
+<p>Такий поділ допоможе з'ясувати, чи пов'язане можливе поліпшення зі
+стратегією вимірювання, методом обробки або з їхнім поєднанням, не
+надаючи ненавмисно одному з методів більше інформації.</p>
+<p>У статті <em>Quantum advantage in learning from experiments</em> Хуан
+зі співавторами продемонстрували переваги квантових підходів у певних
+завданнях навчання на даних про фізичні системи [3]. Ця робота слугує
+орієнтиром для вивчення отримання й обробки інформації в таких системах,
+а не доказом взаємодії з духовним планом.</p>
+<p>Оскільки я моделюватиму схеми на класичних комп'ютерах, будь-яка
+виявлена перевага стосуватиметься лише порівнюваних моделей і методів.
+Вона не буде демонстрацією квантової переваги на фізичному
+обладнанні.</p>
+<h3 id="етап-3-стійкість-і-умови-для-фізичного-дослідження">Етап 3:
+стійкість і умови для фізичного дослідження</h3>
+<p>На третьому етапі я зафіксую встановлені раніше методи та критерії
+ухвалення рішень.</p>
+<p>Я перевірю методи за різних рівнів і типів шуму, з новими початковими
+станами генератора випадкових чисел, із перешкодами, які імітують
+властивості сигналу, та за відсутності сигналу.</p>
+<p>Хочу зрозуміти, наскільки методи зберігають здатність виявляти сигнал
+за зміни умов і появи перешкод, здатних спричинити хибне тлумачення.</p>
+<p>На основі результатів я планую розглянути вимоги, яким потрібно
+відповідати, перш ніж пропонувати конкретну спостережувану фізичну
+величину для майбутнього дослідження.</p>
+<p>Важливо буде продумати контроль умов довкілля й експерименту, можливі
+джерела забруднення вимірювань і критерії, які свідчитимуть, що умов для
+наступного кроку ще немає.</p>
+<p>Можлива нездатність відрізнити сигнал від окремих перешкод теж буде
+важливим результатом. Це може вказувати на межі методу або на
+необхідність змінити умови майбутнього дослідження.</p>
+</section>
+<section id="section-4"><h2>Що зможуть показати
+експерименти?</h2>
+<p>Усі ефекти, які спочатку планую досліджувати, створюватимуть самі
+симуляції.</p>
+<p>Якщо, наприклад, у схемі зміниться фаза, цю зміну буде задано в коді
+для експерименту. Її виявлення покаже, як метод працює за цієї моделі,
+але не встановить існування духовної взаємодії.</p>
+<p>Так само нездатність відновити симульований сигнал не свідчитиме
+проти можливості контакту з четвертим виміром.</p>
+<p>Ця відмінність залишиться важливою і для майбутніх досліджень на
+фізичних квантових комп'ютерах. Досконаліше обладнання саме собою не
+відповість на запитання про походження інформації.</p>
+<p>Потрібно буде встановити вимірюваний механізм взаємодії, визначити
+фізичну ознаку, що дасть змогу розпізнати досліджуваний ефект,
+контролювати перешкоди й експериментальні зміщення та забезпечити
+незалежне відтворення результатів.</p>
+<p>Планую залишити цей напрям відкритим для подальших досліджень
+університетів і компаній, які мають доступ до досконалішого обладнання й
+експериментальних ресурсів.</p>
+<p>Наприкінці кожного з трьох етапів планую оприлюднити:</p>
+<ul>
+<li>Статтю з описом застосованих методів, отриманих результатів і їхніх
+обмежень.</li>
+<li>Блокнот Google Colab, який повністю запускається на CPU: із
+зафіксованими версіями залежностей, записаними початковими станами
+генератора випадкових чисел, синтетичними даними або їхнім генератором,
+контролями, метриками й графіками, створеними кодом.</li>
+<li>Запис у журналі змін дослідження з версією, внесеними змінами,
+відомостями про те, які докази змінилися або лишилися незмінними, та
+переліком відкритих питань.</li>
+</ul>
+<p>Ця стаття відкриває серію і визначає її напрям. Результати я
+представлю в статтях про відповідні етапи після проведення
+експериментів.</p>
+<p>Першим конкретним внеском стане оцінка відновлення інформації зі
+слабкого сигналу: я відрізню правильне відновлення від хибних спрацювань
+і зіставлю ШІ зі статистичними методами за відомих умов.</p>
+<p>На цій основі я зможу далі досліджувати, як додавання симульованих
+квантових схем змінює завдання виявлення і які запитання лишаються без
+відповіді.</p>
+</section>
+<section id="section-5"><h2>Джерела</h2>
+<p>[1] QISKIT AER. <em>Noise Models (qiskit_aer.noise).</em> Технічна
+документація. <a href="https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html">https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html</a></p>
+<p>[2] DEGEN, C. L.; REINHARD, F.; CAPPELLARO, P. <em>Quantum
+sensing.</em> Reviews of Modern Physics, т. 89, 035002, 2017. <a href="https://arxiv.org/abs/1611.02427">https://arxiv.org/abs/1611.02427</a></p>
+<p>[3] HUANG, H. Y. та ін. <em>Quantum advantage in learning from
+experiments.</em> Science, т. 376, с. 1182–1186, 2022. <a href="https://arxiv.org/abs/2112.00778">https://arxiv.org/abs/2112.00778</a></p>
+</section>
+</article>
+
+</div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/uk/">Конфіденційність</a></div>
+</div></footer>
+</body></html>

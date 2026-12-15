@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="el" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Τεχνητή νοημοσύνη, κβαντική υπολογιστική και η τέταρτη διάσταση: τι μπορούμε να ελέγξουμε; | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-home-1">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/quantum-4d-article-widgets.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" as="image" href="/assets/opening-fourth-dimension-cover.jpg">
+<link rel="canonical" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/el/index.xml">
+<meta name="description" content="Ερευνητική πρόταση για τη διάκριση σήματος από θόρυβο με τεχνητή νοημοσύνη και προσομοίωση κβαντικών κυκλωμάτων. Δεν παρουσιάζονται πειραματικά αποτελέσματα.">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="Huyawo Research">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Τεχνητή νοημοσύνη, κβαντική υπολογιστική και η τέταρτη διάσταση: τι μπορούμε να ελέγξουμε;">
+<meta property="og:description" content="Ερευνητική πρόταση για τη διάκριση σήματος από θόρυβο με τεχνητή νοημοσύνη και προσομοίωση κβαντικών κυκλωμάτων. Δεν παρουσιάζονται πειραματικά αποτελέσματα.">
+<meta property="og:url" content="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Φωτεινό μπλε συμμετρικό γεωμετρικό μοτίβο λουλουδιού σε σκούρο φόντο.">
+<meta property="og:image:width" content="1220">
+<meta property="og:image:height" content="686">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Τεχνητή νοημοσύνη, κβαντική υπολογιστική και η τέταρτη διάσταση: τι μπορούμε να ελέγξουμε;">
+<meta name="twitter:description" content="Ερευνητική πρόταση για τη διάκριση σήματος από θόρυβο με τεχνητή νοημοσύνη και προσομοίωση κβαντικών κυκλωμάτων. Δεν παρουσιάζονται πειραματικά αποτελέσματα.">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta name="twitter:image:alt" content="Φωτεινό μπλε συμμετρικό γεωμετρικό μοτίβο λουλουδιού σε σκούρο φόντο.">
+<meta property="og:locale" content="el_GR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/en/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/#webpage","url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/","name":"Τεχνητή νοημοσύνη, κβαντική υπολογιστική και η τέταρτη διάσταση: τι μπορούμε να ελέγξουμε;","inLanguage":"el","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"Φωτεινό μπλε συμμετρικό γεωμετρικό μοτίβο λουλουδιού σε σκούρο φόντο.","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntity":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/#article","datePublished":"2026-12-10","citation":["https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html","https://arxiv.org/abs/1611.02427","https://arxiv.org/abs/2112.00778"],"url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/","headline":"Τεχνητή νοημοσύνη, κβαντική υπολογιστική και η τέταρτη διάσταση: τι μπορούμε να ελέγξουμε;","description":"Ερευνητική πρόταση για τη διάκριση σήματος από θόρυβο με τεχνητή νοημοσύνη και προσομοίωση κβαντικών κυκλωμάτων. Δεν παρουσιάζονται πειραματικά αποτελέσματα.","inLanguage":"el","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"Φωτεινό μπλε συμμετρικό γεωμετρικό μοτίβο λουλουδιού σε σκούρο φόντο.","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/#webpage"},"isBasedOn":"https://research.huyawo.com/posts/ai-quantum-computing-fourth-dimension/el/","articleBody":"Φαντάζομαι ένα μέλλον στο οποίο η ανθρωπότητα θα μπορούσε να υπερβεί τα όρια των βιολογικών σωμάτων που κατοικούμε σήμερα και να αποκτήσει σώματα πιο τεχνολογικής φύσης. Κατά τη γνώμη μου, ένας τέτοιος μετασχηματισμός θα μπορούσε να αλλάξει ριζικά τη σχέση μας με τη φυσική ύπαρξη, τη γνώση, το σύμπαν και, πάνω απ’ όλα, την πνευματικότητα. Ένα από τα ερωτήματα που με ενδιαφέρουν σε αυτόν τον ορίζοντα είναι αν θα μπορούσαν να αναπτυχθούν τεχνολογίες ικανές να αναγνωρίζουν πληροφορίες προερχόμενες από την τέταρτη διάσταση (ή, αν προτιμά κανείς, από το αστρικό πεδίο). Αν μια τέτοια πληροφορία μπορούσε να προκαλέσει μετρήσιμο αποτέλεσμα στον φυσικό κόσμο, πώς θα το διακρίναμε από τις παρεμβολές μιας μέτρησης; Στο πρώτο αυτό άρθρο μιας ερευνητικής σειράς της Huyawo Research, παρουσιάζω το μακροπρόθεσμο όραμά μου και προτείνω μια έρευνα που συνδυάζει την τεχνητή νοημοσύνη με την προσομοιωμένη κβαντική υπολογιστική, αρχίζοντας από την ανίχνευση σημάτων σε συνθήκες θορύβου. Μια οπτική για το μέλλον της ανθρωπότητας Ένας λόγος που με ενδιαφέρει η μετάβαση σε τεχνολογικά σώματα είναι η δυνατότητα να υπερβούμε καταστάσεις που συνοδεύουν τη βιολογική ύπαρξη, όπως οι ασθένειες, η γήρανση, ο θάνατος και οι διάφορες μορφές σωματικής δυσαρμονίας. Φαντάζομαι μάλιστα ένα μέλλον στο οποίο η σωματική ομορφιά θα ήταν προσιτή σε όλους. Όχι επειδή η εμφάνιση καθορίζει την αξιοπρέπεια ενός όντος, αλλά επειδή σε μια κοινωνία με λιγότερες ανισότητες ως προς την εμφάνιση και λιγότερη σχετική πίεση, ίσως θα μπορούσαμε να αφιερώσουμε περισσότερη προσοχή στον στοχασμό και στην εκτίμηση ευγενέστερων πλευρών της ζωής. Δεν θεωρώ αυτόν τον κοινωνικό μετασχηματισμό βέβαιη συνέπεια της τεχνολογικής ανάπτυξης. Είναι μία από τις δυνατότητες που διακρίνω όταν σκέφτομαι μια φυσική ύπαρξη λιγότερο εξαρτημένη από τους σημερινούς βιολογικούς περιορισμούς. Ένας άλλος λόγος, ιδιαίτερα σημαντικός για μένα, είναι η δυνατότητα να εμβαθύνουμε την επαφή μας με την πνευματικότητα. Σε όλη τη σειρά θα χρησιμοποιώ ως συνώνυμα τους όρους τέταρτη διάσταση, αστρικό πεδίο και πνευματικό πεδίο. Αυτός είναι ο εννοιολογικός ορισμός από τον οποίο ξεκινώ. Με ενδιαφέρει επίσης πώς τα τεχνολογικά σώματα θα μπορούσαν να διευρύνουν τις δυνατότητες εξερεύνησης και επιβίωσής μας πέρα από τη Γη. Μια μικρότερη βιολογική εξάρτηση από τροφή, νερό και αέρα θα μπορούσε να αλλάξει τις προϋποθέσεις για διαστημικά ταξίδια, παρότι τέτοια σώματα θα εξακολουθούσαν να έχουν ενεργειακές και υλικές ανάγκες. Σε ακόμη πιο μακρινό ορίζοντα, φαντάζομαι τη δυνατότητα ταξιδιών με ταχύτητες συγκρίσιμες με εκείνη του φωτός. Παρότι η σημερινή φυσική και οι σημερινές υπολογιστικές τεχνολογίες δεν προσφέρουν αποδεδειγμένο τρόπο πραγματοποίησης τέτοιων ταξιδιών, θεωρώ αυτή τη δυνατότητα μέρος του οράματος που δίνει ώθηση στις έρευνές μου. Η ίδια η ασφάλεια της ανθρωπότητας έναντι μακροπρόθεσμων κινδύνων θα μπορούσε να αποκτήσει άλλη διάσταση. Η εξέλιξη του Ήλιου και η ενδεχόμενη ανάγκη να εγκατασταθούμε σε άλλους πλανήτες ενισχύουν το ενδιαφέρον μου για μορφές φυσικής ύπαρξης λιγότερο εξαρτημένες από τις συνθήκες στη Γη. Υπάρχει και μια δυνατότητα που θεωρώ ιδιαίτερα σημαντική: να βελτιώσουμε την ικανότητά μας να μαθαίνουμε μέσω ενός φυσικού σώματος πιο συμβατού με το πνευματικό σώμα. Στη δική μου αντίληψη, ένα τεχνολογικό σώμα θα μπορούσε να συνδυάζει τη Συνείδηση, την οποία συνδέω με το πνευματικό σώμα, με την Τεχνητή Νοημοσύνη που είναι ενσωματωμένη στη φυσική δομή του. Αναφέρομαι στη δυνατότητα να συνεχίζεται η ίδια η συνείδηση σε μια άλλη μορφή φυσικής ύπαρξης. Η τεχνητή αναπαραγωγή της συμπεριφοράς ενός ανθρώπου ή η δημιουργία αντιγράφου της προσωπικότητάς του δεν θα αποδείκνυαν από μόνες τους αυτή τη συνέχεια. Αυτές είναι μερικές από τις δυνατότητες που δίνουν ώθηση στη σειρά μελετών μου. Δεν αποκλείω να προκύψουν και άλλα οφέλη όσο κατανοούμε καλύτερα αυτές τις τεχνολογίες. Δύο πεδία βρίσκονται στο επίκεντρο της έρευνας: η τεχνητή νοημοσύνη και η κβαντική υπολογιστική. Με ενδιαφέρει ιδίως αν ο συνδυασμός τους μπορεί να προσφέρει δυνατότητες που δεν θα είχαμε χρησιμοποιώντας καθεμία χωριστά. Από την τέταρτη διάσταση σε ένα πρόβλημα ανίχνευσης Για να διερευνήσω τη δυνατότητα επαφής με το αστρικό πεδίο με τεχνολογικά μέσα, θεωρώ αναγκαίο να διακρίνω τρεις διαδικασίες: την παραγωγή μηνύματος, την αναγνώριση πληροφορίας που υπάρχει σε έναν δίαυλο και τον προσδιορισμό της προέλευσής της. Ένα σύστημα τεχνητής νοημοσύνης μπορεί να παράγει κείμενο που μοιάζει να περιέχει πνευματικό μήνυμα. Ωστόσο, όσο πειστικό κι αν είναι το περιεχόμενο ή όσο σημαντικές κι αν φαίνονται οι συμπτώσεις του, δεν μπορούμε να προσδιορίσουμε από αυτό αν συνέβαλε κάποια εξωτερική πηγή. Για να εξετάσουμε αυτή τη δυνατότητα, θα έπρεπε να εντοπίσουμε ένα μετρήσιμο αποτέλεσμα και να διακρίνουμε την εμφάνισή του από άλλες εξηγήσεις. Μπορούμε να αναπαραστήσουμε το πρόβλημα με τέσσερα στοιχεία: Από την υποθετική πηγή στην απόφαση 1. Υποθετική πηγή Το πρώτο είναι η υποθετική πηγή της πληροφορίας, η οποία, στο πλαίσιο αυτής της έρευνας, θα βρισκόταν στην τέταρτη διάσταση. 2. Κανάλι Το δεύτερο είναι ο δίαυλος, δηλαδή ο μηχανισμός μέσω του οποίου αυτή η πληροφορία θα μπορούσε να προκαλέσει ένα αποτέλεσμα στον φυσικό κόσμο. 3. Μέτρηση Το τρίτο είναι η μέτρηση ενός παρατηρήσιμου μεγέθους που θα μπορούσε να καταγράψει το αποτέλεσμα. 4. Απόφαση Το τέταρτο είναι η διαδικασία απόφασης, που προσδιορίζει αν η μέτρηση περιέχει σήμα διακριτό από τον θόρυβο. Το πρώτο είναι η υποθετική πηγή της πληροφορίας, η οποία, στο πλαίσιο αυτής της έρευνας, θα βρισκόταν στην τέταρτη διάσταση. Το δεύτερο είναι ο δίαυλος, δηλαδή ο μηχανισμός μέσω του οποίου αυτή η πληροφορία θα μπορούσε να προκαλέσει ένα αποτέλεσμα στον φυσικό κόσμο. Το τρίτο είναι η μέτρηση ενός παρατηρήσιμου μεγέθους που θα μπορούσε να καταγράψει το αποτέλεσμα. Το τέταρτο είναι η διαδικασία απόφασης, που προσδιορίζει αν η μέτρηση περιέχει σήμα διακριτό από τον θόρυβο. Δεν διαθέτω ακόμη καθιερωμένο μηχανισμό αλληλεπίδρασης ούτε φυσική υπογραφή που θα επέτρεπε να διακρίνουμε μια ενδεχόμενη εκδήλωση αυτής της προέλευσης από άλλα φαινόμενα. Μπορώ, όμως, να μελετήσω το υπολογιστικό πρόβλημα της ανίχνευσης προτού έχω στη διάθεσή μου έναν τέτοιο φυσικό μηχανισμό. Το ερώτημα που θα καθοδηγήσει την πρώτη ερευνητική σειρά είναι το εξής: Αν μια πηγή στην τέταρτη διάσταση μπορούσε να αφήσει μετρήσιμο σήμα, υπό ποιες συνθήκες θα το διέκρινε από τον θόρυβο ο συνδυασμός τεχνητής νοημοσύνης και προσομοιωμένων κβαντικών κυκλωμάτων, και πότε θα το έκανε καλύτερα από τις κλασικές μεθόδους; Ας υποθέσουμε ότι μέσω ενός διαύλου μεταδίδεται μια πληροφορία που αντιστοιχεί σε μία από τέσσερις επιλογές. Ο δέκτης λαμβάνει μια ακολουθία τιμών που παρουσιάζει επίσης διακυμάνσεις άσχετες με τη μεταδιδόμενη πληροφορία. Ανάλογα με την ένταση του σήματος και τα χαρακτηριστικά του θορύβου, μπορεί να είναι δύσκολο να μάθουμε ποια από τις τέσσερις επιλογές στάλθηκε ή ακόμη κι αν μεταδόθηκε καθόλου πληροφορία. Η παρακάτω επίδειξη επιτρέπει να εξερευνήσουμε αυτή τη δυσκολία. Εξερευνήστε τη σχέση σήματος και θορύβου Ενδεικτική επίδειξη με συνθετικά δεδομένα, όχι πειραματικά αποτελέσματα. ΣτόχοςA B C D Σήμα παρόν Ένταση σήματος 25% Ένταση θορύβου 55% Παρεμβολή παρόμοια με το σήμα Δημιουργία νέου δείγματος Εξερευνήστε τη σχέση σήματος και θορύβουΕκπαιδευτικό πρότυπο αναφοράς (διακεκομμένη γραμμή). Παρατηρούμενη ακολουθία (συνεχής γραμμή). Ενδεικτική επίδειξη με συνθετικά δεδομένα, όχι πειραματικά αποτελέσματα.Εκπαιδευτικό πρότυπο αναφοράς (διακεκομμένη γραμμή) Παρατηρούμενη ακολουθία (συνεχής γραμμή) Ένα μοτίβο που μοιάζει με το σήμα δεν εγγυάται ότι μεταδόθηκε πληροφορία. Σε μια προσομοίωση μπορούμε να ορίσουμε εκ των προτέρων πότε υπάρχει σήμα, ποια πληροφορία περιέχει και με ποιον τρόπο ο θόρυβος δυσχεραίνει την αναγνώρισή του. Έτσι μπορούμε να αξιολογήσουμε αντικειμενικά αν μια μέθοδος ανέκτησε τη σωστή πληροφορία, αν μπέρδεψε μια παρεμβολή με σήμα ή αν αναγνώρισε ότι δεν είχε επαρκή στοιχεία για να απαντήσει. Από αυτό το πρόβλημα σκοπεύω να ξεκινήσω τα πρώτα πειράματα. Τρία στάδια έρευνας Σε αυτή τη σειρά θα εργαστώ αποκλειστικά με υπολογιστικές προσομοιώσεις σε CPU. Θα χρησιμοποιήσω το Codex Cloud για την ανάπτυξη και την επικύρωση των πειραμάτων. Για την προσομοίωση κβαντικών κυκλωμάτων σκοπεύω να χρησιμοποιήσω μικρά κυκλώματα, υλοποιημένα με το Qiskit Aer ή ισοδύναμο εργαλείο. Το Qiskit Aer επιτρέπει να ορίζουμε μοντέλα θορύβου και να αναπαριστούμε διάφορους τύπους σφαλμάτων κατά την προσομοίωση των κυκλωμάτων [1]. Η έρευνα θα οργανωθεί σε τρία στάδια. Στάδιο 1: ανάκτηση πληροφορίας σε συνθήκες θορύβου Στο πρώτο στάδιο θα εργαστώ με έναν κρυφό στόχο που θα επιλέγεται τυχαία μεταξύ τεσσάρων επιλογών. Ο στόχος θα κωδικοποιείται σε ένα ασθενές συνθετικό σήμα, στο οποίο θα προστίθεται θόρυβος. Θα δημιουργηθούν επίσης περιπτώσεις ελέγχου που θα περιέχουν μόνο θόρυβο, χωρίς κωδικοποιημένη πληροφορία. Θα συγκρίνω μια κλασική στατιστική μέθοδο με μια μέθοδο που βασίζεται στην τεχνητή νοημοσύνη. Τα δεδομένα δοκιμής θα είναι χωριστά από εκείνα που χρησιμοποιούνται για την ανάπτυξη και τη ρύθμιση των μεθόδων. Κάθε μέθοδος θα πρέπει να αναγνωρίσει μία από τις τέσσερις επιλογές ή να απέχει από την απάντηση όταν δεν βρίσκει επαρκή στοιχεία. Θα αξιολογήσω χωριστά τη σωστή ανάκτηση των στόχων και τους ψευδείς συναγερμούς, όπως όταν μια μέθοδος απαντά παρότι δεν είχε εισαχθεί πληροφορία. Θα καταγράφω επίσης τις περιπτώσεις αποχής. Προτού συμβουλευτώ τις σωστές απαντήσεις για τα δεδομένα δοκιμής, θα ορίσω τις μετρικές, τα κριτήρια απόφασης, τις πειραματικές συνθήκες και την κλασική μέθοδο αναφοράς για τη σύγκριση. Στόχος είναι να κατανοήσω σε ποιες συνθήκες η τεχνητή νοημοσύνη βελτιώνει την αναγνώριση της πληροφορίας και σε ποιες αρκεί η στατιστική μέθοδος. Στάδιο 2: μετρήσεις σε προσομοιωμένα κβαντικά κυκλώματα Στο δεύτερο στάδιο θα εισαγάγω την προσομοίωση ενός κβαντικού κυκλώματος. Μια ιδιότητα που μπορούμε να αξιοποιήσουμε είναι η φάση. Σε ένα κβαντικό σύστημα, οι διαφορές φάσης μπορούν να επηρεάσουν τα αποτελέσματα των μετρήσεων όταν χρησιμοποιούμε κατάλληλες πράξεις. Η χρήση κβαντικών συστημάτων και φαινομένων για τη μέτρηση φυσικών μεγεθών αποτελεί το πεδίο της κβαντικής ανίχνευσης. Οι Degen, Reinhard και Cappellaro παρουσιάζουν τις αρχές του στο Quantum sensing [2]. Στο πείραμα θα εισαγάγω μια γνωστή μετατόπιση φάσης σε ένα μικρό κύκλωμα και θα προσομοιώσω τις μετρήσεις του με παραμετροποιημένες συνθήκες θορύβου. Σκοπεύω να συγκρίνω διαφορετικές στρατηγικές μέτρησης, με συγκρίσιμο αριθμό μετρήσεων για καθεμία. Στις ίδιες μετρήσεις θα εφαρμόσω τόσο απλή κλασική επεξεργασία όσο και επεξεργασία μέσω τεχνητής νοημοσύνης. Ο διαχωρισμός αυτός θα επιτρέψει να διερευνήσω αν μια πιθανή βελτίωση σχετίζεται με τη στρατηγική μέτρησης, τη μέθοδο επεξεργασίας ή τον συνδυασμό τους, χωρίς να δώσω κατά λάθος περισσότερη πληροφορία σε μία από τις μεθόδους. Στο Quantum advantage in learning from experiments, ο Huang και οι συνεργάτες του έδειξαν πλεονεκτήματα κβαντικών προσεγγίσεων σε συγκεκριμένες εργασίες μάθησης σχετικά με φυσικά συστήματα [3]. Η μελέτη αποτελεί σημείο αναφοράς για την απόκτηση και επεξεργασία πληροφοριών σε αυτά τα συστήματα, όχι απόδειξη αλληλεπίδρασης με το πνευματικό πεδίο. Καθώς θα χρησιμοποιήσω προσομοιωμένα κυκλώματα σε κλασικούς υπολογιστές, τυχόν πλεονέκτημα θα αφορά τα μοντέλα και τις μεθόδους που συγκρίθηκαν. Δεν θα αποτελεί επίδειξη κβαντικού πλεονεκτήματος σε πραγματικό υλικό. Στάδιο 3: ανθεκτικότητα και προϋποθέσεις μιας έρευνας στον φυσικό κόσμο Στο τρίτο στάδιο θα διατηρήσω αμετάβλητες τις μεθόδους και τα κριτήρια απόφασης που όρισα νωρίτερα. Θα δοκιμάσω τις μεθόδους με διαφορετικά επίπεδα και είδη θορύβου, νέες αρχικές τιμές για τις γεννήτριες τυχαίων αριθμών, παρεμβολές που μιμούνται χαρακτηριστικά του σήματος και συνθήκες στις οποίες δεν υπάρχει καθόλου σήμα. Θέλω να κατανοήσω σε ποιον βαθμό οι μέθοδοι διατηρούν την ικανότητα ανίχνευσης όταν οι συνθήκες αλλάζουν και εμφανίζονται παρεμβολές που μπορεί να οδηγήσουν σε εσφαλμένες ερμηνείες. Με βάση τα αποτελέσματα, θα εξετάσω ποιες προϋποθέσεις θα έπρεπε να πληρούνται για να προταθεί μελλοντικά ένα παρατηρήσιμο φυσικό μέγεθος. Θα πρέπει να ληφθούν υπόψη οι αναγκαίοι περιβαλλοντικοί και πειραματικοί έλεγχοι, οι πιθανές πηγές επιμόλυνσης των μετρήσεων και τα κριτήρια που θα έδειχναν ότι δεν έχουν ακόμη δημιουργηθεί οι κατάλληλες συνθήκες για να προχωρήσει η έρευνα. Το να μην μπορούμε να διακρίνουμε το σήμα από ορισμένες παρεμβολές θα ήταν επίσης σημαντικό αποτέλεσμα. Θα μπορούσε να δείχνει ένα όριο της μεθόδου ή την ανάγκη αλλαγής των συνθηκών μιας μελλοντικής έρευνας. Τι θα μπορούν να δείξουν τα πειράματα; Όλα τα αποτελέσματα που σκοπεύω να διερευνήσω αρχικά θα εισάγονται στις ίδιες τις προσομοιώσεις. Αν ένα κύκλωμα παρουσιάσει, για παράδειγμα, μεταβολή φάσης, αυτή θα έχει οριστεί στον κώδικα για τις ανάγκες του πειράματος. Η αναγνώρισή της θα δείξει την απόδοση μιας μεθόδου ανίχνευσης σε αυτό το μοντέλο, χωρίς να τεκμηριώνει πνευματική αλληλεπίδραση. Ομοίως, η αδυναμία ανάκτησης ενός προσομοιωμένου σήματος δεν θα συνιστούσε στοιχείο κατά της δυνατότητας επαφής με την τέταρτη διάσταση. Η διάκριση αυτή θα παρέμενε αναγκαία και σε μελλοντική έρευνα με πραγματικούς κβαντικούς υπολογιστές. Ο πιο εξελιγμένος εξοπλισμός δεν θα απαντούσε από μόνος του στο ερώτημα της προέλευσης της πληροφορίας. Θα έπρεπε να τεκμηριωθεί μετρήσιμος μηχανισμός αλληλεπίδρασης, να προσδιοριστεί μια φυσική υπογραφή διακριτή για το υπό μελέτη αποτέλεσμα, να ελεγχθούν οι παρεμβολές και οι πειραματικές μεροληψίες και να επαναληφθούν ανεξάρτητα τα πειράματα. Σκοπεύω να αφήσω αυτή την κατεύθυνση έρευνας ανοιχτή σε επεκτάσεις από πανεπιστήμια και επιχειρήσεις με πρόσβαση σε πιο προηγμένο εξοπλισμό και καλύτερους πειραματικούς πόρους. Στο τέλος καθενός από τα τρία στάδια σκοπεύω να διαθέσω: Ένα άρθρο που παρουσιάζει τις μεθόδους, τα αποτελέσματα και τους περιορισμούς τους. Ένα notebook στο Google Colab, εκτελέσιμο εξ ολοκλήρου σε CPU, με σταθερές εκδόσεις εξαρτήσεων, καταγεγραμμένες αρχικές τιμές τυχαιότητας, συνθετικά δεδομένα ή τη γεννήτριά τους, ελέγχους, μετρικές και γραφήματα που παράγονται από τον κώδικα. Μια καταχώριση στο αρχείο αλλαγών της έρευνας, με την έκδοση, τις αλλαγές, ποια αποδεικτικά στοιχεία μεταβλήθηκαν ή παρέμειναν αμετάβλητα και ποια ερωτήματα παραμένουν ανοιχτά. Το άρθρο αυτό εγκαινιάζει τη σειρά και καθορίζει την κατεύθυνσή της. Τα αποτελέσματα θα παρουσιαστούν στα άρθρα που αντιστοιχούν σε κάθε στάδιο, αφού ολοκληρωθούν τα πειράματα. Η πρώτη συγκεκριμένη συμβολή που σκοπεύω να προσφέρω είναι μια αξιολόγηση της ικανότητας ανάκτησης πληροφοριών από ένα ασθενές σήμα, διακρίνοντας τις σωστές ανακτήσεις από τους ψευδείς συναγερμούς και συγκρίνοντας την τεχνητή νοημοσύνη με τις στατιστικές μεθόδους σε γνωστές συνθήκες. Με αυτή τη βάση θα μπορέσω αργότερα να εξετάσω τι αλλάζει στο πρόβλημα της ανίχνευσης όταν εισάγονται προσομοιωμένα κβαντικά κυκλώματα και ποια ερωτήματα μένουν αναπάντητα. Βιβλιογραφία [1] QISKIT AER. Noise Models (qiskit_aer.noise). Τεχνική τεκμηρίωση. https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html [2] DEGEN, C. L.· REINHARD, F.· CAPPELLARO, P. Quantum sensing. Reviews of Modern Physics, τ. 89, 035002, 2017. https://arxiv.org/abs/1611.02427 [3] HUANG, H. Y. κ.ά. Quantum advantage in learning from experiments. Science, τ. 376, σ. 1182–1186, 2022. https://arxiv.org/abs/2112.00778","articleSection":"Huyawo Research","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/#section-1","name":"Μια οπτική για το μέλλον της ανθρωπότητας"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/#section-2","name":"Από την τέταρτη διάσταση σε ένα πρόβλημα ανίχνευσης"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/#section-3","name":"Τρία στάδια έρευνας"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/#section-4","name":"Τι θα μπορούν να δείξουν τα πειράματα;"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/#section-5","name":"Βιβλιογραφία"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/opening-article.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+<!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/en/">
+<meta property="article:published_time" content="2026-12-10">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../el/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="Προβολή όλων των άρθρων">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="Επιλογή γλώσσας · Ελληνικά"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">EL</span></summary>
+        <ul class="language-menu"><li><a href="/articles/ai-quantum-computing-fourth-dimension/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/el/" data-lang-choice="el" hreflang="el" lang="el" aria-current="page"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="Εναλλαγή φωτεινού θέματος" title="Εναλλαγή φωτεινού θέματος" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">Huyawo Research</span></div>
+  <h1>Τεχνητή
+νοημοσύνη, κβαντική υπολογιστική και η τέταρτη διάσταση: τι μπορούμε να
+ελέγξουμε;</h1>
+  <p class="article-byline">από Antonio V. Franco</p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">Read the article</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/" data-ui-chrome data-copied="Link copied" data-copy-label="Copy link"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>Share</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/opening-fourth-dimension-cover.jpg" width="1220" height="686" alt="Φωτεινό μπλε συμμετρικό γεωμετρικό μοτίβο λουλουδιού σε σκούρο φόντο." fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+  <p class="article-dek">Μια ερευνητική πρόταση για την ανίχνευση της πληροφορίας, τον
+συνδυασμό υπολογιστικών τεχνολογιών και τις πιθανές εφαρμογές τους στη
+μελέτη της πνευματικότητας.</p>
+
+  <aside class="toc"><details><summary>Σε αυτό το άρθρο</summary><nav aria-label="Σε αυτό το άρθρο"><ul><li><a href="#section-1">Μια οπτική για το
+μέλλον της ανθρωπότητας</a>
+</li>
+<li><a href="#section-2">Από την
+τέταρτη διάσταση σε ένα πρόβλημα ανίχνευσης</a>
+</li>
+<li><a href="#section-3">Τρία στάδια έρευνας</a>
+</li>
+<li><a href="#section-4">Τι θα μπορούν να δείξουν
+τα πειράματα;</a>
+</li>
+<li><a href="#section-5">Βιβλιογραφία</a>
+</li>
+</ul></nav></details></aside>
+  <article class="prose" id="article-text" data-article-original="el" lang="el" dir="ltr">
+<p>Φαντάζομαι ένα μέλλον στο οποίο η ανθρωπότητα θα μπορούσε να υπερβεί
+τα όρια των βιολογικών σωμάτων που κατοικούμε σήμερα και να αποκτήσει
+σώματα πιο τεχνολογικής φύσης. Κατά τη γνώμη μου, ένας τέτοιος
+μετασχηματισμός θα μπορούσε να αλλάξει ριζικά τη σχέση μας με τη φυσική
+ύπαρξη, τη γνώση, το σύμπαν και, πάνω απ’ όλα, την πνευματικότητα.</p>
+<p>Ένα από τα ερωτήματα που με ενδιαφέρουν σε αυτόν τον ορίζοντα είναι
+αν θα μπορούσαν να αναπτυχθούν τεχνολογίες ικανές να αναγνωρίζουν
+πληροφορίες προερχόμενες από την τέταρτη διάσταση (ή, αν προτιμά κανείς,
+από το αστρικό πεδίο). Αν μια τέτοια πληροφορία μπορούσε να προκαλέσει
+μετρήσιμο αποτέλεσμα στον φυσικό κόσμο, πώς θα το διακρίναμε από τις
+παρεμβολές μιας μέτρησης;</p>
+<p>Στο πρώτο αυτό άρθρο μιας ερευνητικής σειράς της Huyawo Research,
+παρουσιάζω το μακροπρόθεσμο όραμά μου και προτείνω μια έρευνα που
+συνδυάζει την τεχνητή νοημοσύνη με την προσομοιωμένη κβαντική
+υπολογιστική, αρχίζοντας από την ανίχνευση σημάτων σε συνθήκες
+θορύβου.</p>
+<section id="section-1"><h2>Μια οπτική για το
+μέλλον της ανθρωπότητας</h2>
+<p>Ένας λόγος που με ενδιαφέρει η μετάβαση σε τεχνολογικά σώματα είναι η
+δυνατότητα να υπερβούμε καταστάσεις που συνοδεύουν τη βιολογική ύπαρξη,
+όπως οι ασθένειες, η γήρανση, ο θάνατος και οι διάφορες μορφές σωματικής
+δυσαρμονίας.</p>
+<p>Φαντάζομαι μάλιστα ένα μέλλον στο οποίο η σωματική ομορφιά θα ήταν
+προσιτή σε όλους. Όχι επειδή η εμφάνιση καθορίζει την αξιοπρέπεια ενός
+όντος, αλλά επειδή σε μια κοινωνία με λιγότερες ανισότητες ως προς την
+εμφάνιση και λιγότερη σχετική πίεση, ίσως θα μπορούσαμε να αφιερώσουμε
+περισσότερη προσοχή στον στοχασμό και στην εκτίμηση ευγενέστερων πλευρών
+της ζωής.</p>
+<p>Δεν θεωρώ αυτόν τον κοινωνικό μετασχηματισμό βέβαιη συνέπεια της
+τεχνολογικής ανάπτυξης. Είναι μία από τις δυνατότητες που διακρίνω όταν
+σκέφτομαι μια φυσική ύπαρξη λιγότερο εξαρτημένη από τους σημερινούς
+βιολογικούς περιορισμούς.</p>
+<p>Ένας άλλος λόγος, ιδιαίτερα σημαντικός για μένα, είναι η δυνατότητα
+να εμβαθύνουμε την επαφή μας με την πνευματικότητα.</p>
+<p>Σε όλη τη σειρά θα χρησιμοποιώ ως συνώνυμα τους όρους τέταρτη
+διάσταση, αστρικό πεδίο και πνευματικό πεδίο. Αυτός είναι ο
+εννοιολογικός ορισμός από τον οποίο ξεκινώ.</p>
+<p>Με ενδιαφέρει επίσης πώς τα τεχνολογικά σώματα θα μπορούσαν να
+διευρύνουν τις δυνατότητες εξερεύνησης και επιβίωσής μας πέρα από τη
+Γη.</p>
+<p>Μια μικρότερη βιολογική εξάρτηση από τροφή, νερό και αέρα θα μπορούσε
+να αλλάξει τις προϋποθέσεις για διαστημικά ταξίδια, παρότι τέτοια σώματα
+θα εξακολουθούσαν να έχουν ενεργειακές και υλικές ανάγκες.</p>
+<p>Σε ακόμη πιο μακρινό ορίζοντα, φαντάζομαι τη δυνατότητα ταξιδιών με
+ταχύτητες συγκρίσιμες με εκείνη του φωτός. Παρότι η σημερινή φυσική και
+οι σημερινές υπολογιστικές τεχνολογίες δεν προσφέρουν αποδεδειγμένο
+τρόπο πραγματοποίησης τέτοιων ταξιδιών, θεωρώ αυτή τη δυνατότητα μέρος
+του οράματος που δίνει ώθηση στις έρευνές μου.</p>
+<p>Η ίδια η ασφάλεια της ανθρωπότητας έναντι μακροπρόθεσμων κινδύνων θα
+μπορούσε να αποκτήσει άλλη διάσταση. Η εξέλιξη του Ήλιου και η
+ενδεχόμενη ανάγκη να εγκατασταθούμε σε άλλους πλανήτες ενισχύουν το
+ενδιαφέρον μου για μορφές φυσικής ύπαρξης λιγότερο εξαρτημένες από τις
+συνθήκες στη Γη.</p>
+<p>Υπάρχει και μια δυνατότητα που θεωρώ ιδιαίτερα σημαντική: να
+βελτιώσουμε την ικανότητά μας να μαθαίνουμε μέσω ενός φυσικού σώματος
+πιο συμβατού με το πνευματικό σώμα.</p>
+<p>Στη δική μου αντίληψη, ένα τεχνολογικό σώμα θα μπορούσε να συνδυάζει
+τη Συνείδηση, την οποία συνδέω με το πνευματικό σώμα, με την Τεχνητή
+Νοημοσύνη που είναι ενσωματωμένη στη φυσική δομή του.</p>
+<p>Αναφέρομαι στη δυνατότητα να συνεχίζεται η ίδια η συνείδηση σε μια
+άλλη μορφή φυσικής ύπαρξης. Η τεχνητή αναπαραγωγή της συμπεριφοράς ενός
+ανθρώπου ή η δημιουργία αντιγράφου της προσωπικότητάς του δεν θα
+αποδείκνυαν από μόνες τους αυτή τη συνέχεια.</p>
+<p>Αυτές είναι μερικές από τις δυνατότητες που δίνουν ώθηση στη σειρά
+μελετών μου. Δεν αποκλείω να προκύψουν και άλλα οφέλη όσο κατανοούμε
+καλύτερα αυτές τις τεχνολογίες.</p>
+<p>Δύο πεδία βρίσκονται στο επίκεντρο της έρευνας: η τεχνητή νοημοσύνη
+και η κβαντική υπολογιστική. Με ενδιαφέρει ιδίως αν ο συνδυασμός τους
+μπορεί να προσφέρει δυνατότητες που δεν θα είχαμε χρησιμοποιώντας
+καθεμία χωριστά.</p>
+</section>
+<section id="section-2"><h2>Από την
+τέταρτη διάσταση σε ένα πρόβλημα ανίχνευσης</h2>
+<p>Για να διερευνήσω τη δυνατότητα επαφής με το αστρικό πεδίο με
+τεχνολογικά μέσα, θεωρώ αναγκαίο να διακρίνω τρεις διαδικασίες: την
+παραγωγή μηνύματος, την αναγνώριση πληροφορίας που υπάρχει σε έναν
+δίαυλο και τον προσδιορισμό της προέλευσής της.</p>
+<p>Ένα σύστημα τεχνητής νοημοσύνης μπορεί να παράγει κείμενο που μοιάζει
+να περιέχει πνευματικό μήνυμα. Ωστόσο, όσο πειστικό κι αν είναι το
+περιεχόμενο ή όσο σημαντικές κι αν φαίνονται οι συμπτώσεις του, δεν
+μπορούμε να προσδιορίσουμε από αυτό αν συνέβαλε κάποια εξωτερική
+πηγή.</p>
+<p>Για να εξετάσουμε αυτή τη δυνατότητα, θα έπρεπε να εντοπίσουμε ένα
+μετρήσιμο αποτέλεσμα και να διακρίνουμε την εμφάνισή του από άλλες
+εξηγήσεις.</p>
+<p>Μπορούμε να αναπαραστήσουμε το πρόβλημα με τέσσερα στοιχεία:</p>
+<section class="hr-opening-ui" aria-labelledby="opening-flow-title"><h3 id="opening-flow-title">Από την υποθετική πηγή στην απόφαση</h3>
+<ol class="hr-opening-flow"><li><details><summary>1. Υποθετική πηγή</summary>
+<p>Το πρώτο είναι η υποθετική πηγή της πληροφορίας, η οποία, στο πλαίσιο αυτής της έρευνας, θα βρισκόταν στην τέταρτη διάσταση.</p>
+</details>
+</li>
+<li><details><summary>2. Κανάλι</summary>
+<p>Το δεύτερο είναι ο δίαυλος, δηλαδή ο μηχανισμός μέσω του οποίου αυτή η πληροφορία θα μπορούσε να προκαλέσει ένα αποτέλεσμα στον φυσικό κόσμο.</p>
+</details>
+</li>
+<li><details><summary>3. Μέτρηση</summary>
+<p>Το τρίτο είναι η μέτρηση ενός παρατηρήσιμου μεγέθους που θα μπορούσε να καταγράψει το αποτέλεσμα.</p>
+</details>
+</li>
+<li><details><summary>4. Απόφαση</summary>
+<p>Το τέταρτο είναι η διαδικασία απόφασης, που προσδιορίζει αν η μέτρηση περιέχει σήμα διακριτό από τον θόρυβο.</p>
+</details>
+</li>
+</ol>
+</section>
+<p>Το πρώτο είναι η υποθετική πηγή της πληροφορίας, η οποία, στο πλαίσιο
+αυτής της έρευνας, θα βρισκόταν στην τέταρτη διάσταση.</p>
+<p>Το δεύτερο είναι ο δίαυλος, δηλαδή ο μηχανισμός μέσω του οποίου αυτή
+η πληροφορία θα μπορούσε να προκαλέσει ένα αποτέλεσμα στον φυσικό
+κόσμο.</p>
+<p>Το τρίτο είναι η μέτρηση ενός παρατηρήσιμου μεγέθους που θα μπορούσε
+να καταγράψει το αποτέλεσμα.</p>
+<p>Το τέταρτο είναι η διαδικασία απόφασης, που προσδιορίζει αν η μέτρηση
+περιέχει σήμα διακριτό από τον θόρυβο.</p>
+<p>Δεν διαθέτω ακόμη καθιερωμένο μηχανισμό αλληλεπίδρασης ούτε φυσική
+υπογραφή που θα επέτρεπε να διακρίνουμε μια ενδεχόμενη εκδήλωση αυτής
+της προέλευσης από άλλα φαινόμενα.</p>
+<p>Μπορώ, όμως, να μελετήσω το υπολογιστικό πρόβλημα της ανίχνευσης
+προτού έχω στη διάθεσή μου έναν τέτοιο φυσικό μηχανισμό.</p>
+<p>Το ερώτημα που θα καθοδηγήσει την πρώτη ερευνητική σειρά είναι το
+εξής:</p>
+<p><strong>Αν μια πηγή στην τέταρτη διάσταση μπορούσε να αφήσει
+μετρήσιμο σήμα, υπό ποιες συνθήκες θα το διέκρινε από τον θόρυβο ο
+συνδυασμός τεχνητής νοημοσύνης και προσομοιωμένων κβαντικών κυκλωμάτων,
+και πότε θα το έκανε καλύτερα από τις κλασικές μεθόδους;</strong></p>
+<p>Ας υποθέσουμε ότι μέσω ενός διαύλου μεταδίδεται μια πληροφορία που
+αντιστοιχεί σε μία από τέσσερις επιλογές. Ο δέκτης λαμβάνει μια
+ακολουθία τιμών που παρουσιάζει επίσης διακυμάνσεις άσχετες με τη
+μεταδιδόμενη πληροφορία.</p>
+<p>Ανάλογα με την ένταση του σήματος και τα χαρακτηριστικά του θορύβου,
+μπορεί να είναι δύσκολο να μάθουμε ποια από τις τέσσερις επιλογές
+στάλθηκε ή ακόμη κι αν μεταδόθηκε καθόλου πληροφορία.</p>
+<p>Η παρακάτω επίδειξη επιτρέπει να εξερευνήσουμε αυτή τη δυσκολία.</p>
+<section class="hr-opening-ui" aria-labelledby="opening-signal-title" data-opening-signal="" data-target-label="Στόχος" data-signal-on="Σήμα παρόν" data-signal-off="Σήμα απόν" data-amplitude-label="Ένταση σήματος" data-noise-label="Ένταση θορύβου" data-interference-on="Παρεμβολή παρόμοια με το σήμα" data-interference-off="Χωρίς παρόμοια παρεμβολή" data-sample-label="Δείγμα"><h3 id="opening-signal-title">Εξερευνήστε τη σχέση σήματος και θορύβου</h3>
+<p id="opening-signal-note">Ενδεικτική επίδειξη με συνθετικά δεδομένα, όχι πειραματικά αποτελέσματα.</p>
+<form hidden="" aria-describedby="opening-signal-note"><div class="hr-opening-controls"><label>Στόχος<select name="target"><option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select>
+</label>
+<label>Σήμα παρόν<input type="checkbox" name="signal" checked>
+</label>
+<label>Ένταση σήματος<input id="opening-amplitude" type="range" name="amplitude" min="0" max="100" value="25" step="1">
+<output data-output="amplitude" for="opening-amplitude">25%</output>
+</label>
+<label>Ένταση θορύβου<input id="opening-noise" type="range" name="noise" min="0" max="100" value="55" step="1">
+<output data-output="noise" for="opening-noise">55%</output>
+</label>
+<label>Παρεμβολή παρόμοια με το σήμα<input type="checkbox" name="interference">
+</label>
+<button type="submit">Δημιουργία νέου δείγματος</button>
+</div>
+<p data-status="" role="status" aria-live="polite" aria-atomic="true" class="hr-opening-status"></p>
+</form>
+<svg class="hr-opening-chart" viewbox="0 0 640 190" role="img" aria-labelledby="opening-chart-title opening-chart-desc" hidden><title id="opening-chart-title">Εξερευνήστε τη σχέση σήματος και θορύβου</title><desc id="opening-chart-desc">Εκπαιδευτικό πρότυπο αναφοράς (διακεκομμένη γραμμή). Παρατηρούμενη ακολουθία (συνεχής γραμμή). Ενδεικτική επίδειξη με συνθετικά δεδομένα, όχι πειραματικά αποτελέσματα.</desc><path class="axis"></path><path class="reference"></path><path class="observation"></path></svg><ul class="hr-opening-legend"><li>Εκπαιδευτικό πρότυπο αναφοράς (διακεκομμένη γραμμή)</li>
+<li>Παρατηρούμενη ακολουθία (συνεχής γραμμή)</li>
+</ul>
+<p>Ένα μοτίβο που μοιάζει με το σήμα δεν εγγυάται ότι μεταδόθηκε πληροφορία.</p>
+</section>
+<p>Σε μια προσομοίωση μπορούμε να ορίσουμε εκ των προτέρων πότε υπάρχει
+σήμα, ποια πληροφορία περιέχει και με ποιον τρόπο ο θόρυβος δυσχεραίνει
+την αναγνώρισή του.</p>
+<p>Έτσι μπορούμε να αξιολογήσουμε αντικειμενικά αν μια μέθοδος ανέκτησε
+τη σωστή πληροφορία, αν μπέρδεψε μια παρεμβολή με σήμα ή αν αναγνώρισε
+ότι δεν είχε επαρκή στοιχεία για να απαντήσει.</p>
+<p>Από αυτό το πρόβλημα σκοπεύω να ξεκινήσω τα πρώτα πειράματα.</p>
+</section>
+<section id="section-3"><h2>Τρία στάδια έρευνας</h2>
+<p>Σε αυτή τη σειρά θα εργαστώ αποκλειστικά με υπολογιστικές
+προσομοιώσεις σε CPU. Θα χρησιμοποιήσω το Codex Cloud για την ανάπτυξη
+και την επικύρωση των πειραμάτων.</p>
+<p>Για την προσομοίωση κβαντικών κυκλωμάτων σκοπεύω να χρησιμοποιήσω
+μικρά κυκλώματα, υλοποιημένα με το Qiskit Aer ή ισοδύναμο εργαλείο. Το
+Qiskit Aer επιτρέπει να ορίζουμε μοντέλα θορύβου και να αναπαριστούμε
+διάφορους τύπους σφαλμάτων κατά την προσομοίωση των κυκλωμάτων [1].</p>
+<p>Η έρευνα θα οργανωθεί σε τρία στάδια.</p>
+<h3 id="στάδιο-1-ανάκτηση-πληροφορίας-σε-συνθήκες-θορύβου">Στάδιο 1:
+ανάκτηση πληροφορίας σε συνθήκες θορύβου</h3>
+<p>Στο πρώτο στάδιο θα εργαστώ με έναν κρυφό στόχο που θα επιλέγεται
+τυχαία μεταξύ τεσσάρων επιλογών. Ο στόχος θα κωδικοποιείται σε ένα
+ασθενές συνθετικό σήμα, στο οποίο θα προστίθεται θόρυβος.</p>
+<p>Θα δημιουργηθούν επίσης περιπτώσεις ελέγχου που θα περιέχουν μόνο
+θόρυβο, χωρίς κωδικοποιημένη πληροφορία.</p>
+<p>Θα συγκρίνω μια κλασική στατιστική μέθοδο με μια μέθοδο που βασίζεται
+στην τεχνητή νοημοσύνη. Τα δεδομένα δοκιμής θα είναι χωριστά από εκείνα
+που χρησιμοποιούνται για την ανάπτυξη και τη ρύθμιση των μεθόδων.</p>
+<p>Κάθε μέθοδος θα πρέπει να αναγνωρίσει μία από τις τέσσερις επιλογές ή
+να απέχει από την απάντηση όταν δεν βρίσκει επαρκή στοιχεία.</p>
+<p>Θα αξιολογήσω χωριστά τη σωστή ανάκτηση των στόχων και τους ψευδείς
+συναγερμούς, όπως όταν μια μέθοδος απαντά παρότι δεν είχε εισαχθεί
+πληροφορία. Θα καταγράφω επίσης τις περιπτώσεις αποχής.</p>
+<p>Προτού συμβουλευτώ τις σωστές απαντήσεις για τα δεδομένα δοκιμής, θα
+ορίσω τις μετρικές, τα κριτήρια απόφασης, τις πειραματικές συνθήκες και
+την κλασική μέθοδο αναφοράς για τη σύγκριση.</p>
+<p>Στόχος είναι να κατανοήσω σε ποιες συνθήκες η τεχνητή νοημοσύνη
+βελτιώνει την αναγνώριση της πληροφορίας και σε ποιες αρκεί η στατιστική
+μέθοδος.</p>
+<h3 id="στάδιο-2-μετρήσεις-σε-προσομοιωμένα-κβαντικά-κυκλώματα">Στάδιο
+2: μετρήσεις σε προσομοιωμένα κβαντικά κυκλώματα</h3>
+<p>Στο δεύτερο στάδιο θα εισαγάγω την προσομοίωση ενός κβαντικού
+κυκλώματος.</p>
+<p>Μια ιδιότητα που μπορούμε να αξιοποιήσουμε είναι η φάση. Σε ένα
+κβαντικό σύστημα, οι διαφορές φάσης μπορούν να επηρεάσουν τα
+αποτελέσματα των μετρήσεων όταν χρησιμοποιούμε κατάλληλες πράξεις.</p>
+<p>Η χρήση κβαντικών συστημάτων και φαινομένων για τη μέτρηση φυσικών
+μεγεθών αποτελεί το πεδίο της κβαντικής ανίχνευσης. Οι Degen, Reinhard
+και Cappellaro παρουσιάζουν τις αρχές του στο <em>Quantum sensing</em>
+[2].</p>
+<p>Στο πείραμα θα εισαγάγω μια γνωστή μετατόπιση φάσης σε ένα μικρό
+κύκλωμα και θα προσομοιώσω τις μετρήσεις του με παραμετροποιημένες
+συνθήκες θορύβου.</p>
+<p>Σκοπεύω να συγκρίνω διαφορετικές στρατηγικές μέτρησης, με συγκρίσιμο
+αριθμό μετρήσεων για καθεμία. Στις ίδιες μετρήσεις θα εφαρμόσω τόσο απλή
+κλασική επεξεργασία όσο και επεξεργασία μέσω τεχνητής νοημοσύνης.</p>
+<p>Ο διαχωρισμός αυτός θα επιτρέψει να διερευνήσω αν μια πιθανή βελτίωση
+σχετίζεται με τη στρατηγική μέτρησης, τη μέθοδο επεξεργασίας ή τον
+συνδυασμό τους, χωρίς να δώσω κατά λάθος περισσότερη πληροφορία σε μία
+από τις μεθόδους.</p>
+<p>Στο <em>Quantum advantage in learning from experiments</em>, ο Huang
+και οι συνεργάτες του έδειξαν πλεονεκτήματα κβαντικών προσεγγίσεων σε
+συγκεκριμένες εργασίες μάθησης σχετικά με φυσικά συστήματα [3]. Η μελέτη
+αποτελεί σημείο αναφοράς για την απόκτηση και επεξεργασία πληροφοριών σε
+αυτά τα συστήματα, όχι απόδειξη αλληλεπίδρασης με το πνευματικό
+πεδίο.</p>
+<p>Καθώς θα χρησιμοποιήσω προσομοιωμένα κυκλώματα σε κλασικούς
+υπολογιστές, τυχόν πλεονέκτημα θα αφορά τα μοντέλα και τις μεθόδους που
+συγκρίθηκαν. Δεν θα αποτελεί επίδειξη κβαντικού πλεονεκτήματος σε
+πραγματικό υλικό.</p>
+<h3 id="στάδιο-3-ανθεκτικότητα-και-προϋποθέσεις-μιας-έρευνας-στον-φυσικό-κόσμο">Στάδιο
+3: ανθεκτικότητα και προϋποθέσεις μιας έρευνας στον φυσικό κόσμο</h3>
+<p>Στο τρίτο στάδιο θα διατηρήσω αμετάβλητες τις μεθόδους και τα
+κριτήρια απόφασης που όρισα νωρίτερα.</p>
+<p>Θα δοκιμάσω τις μεθόδους με διαφορετικά επίπεδα και είδη θορύβου,
+νέες αρχικές τιμές για τις γεννήτριες τυχαίων αριθμών, παρεμβολές που
+μιμούνται χαρακτηριστικά του σήματος και συνθήκες στις οποίες δεν
+υπάρχει καθόλου σήμα.</p>
+<p>Θέλω να κατανοήσω σε ποιον βαθμό οι μέθοδοι διατηρούν την ικανότητα
+ανίχνευσης όταν οι συνθήκες αλλάζουν και εμφανίζονται παρεμβολές που
+μπορεί να οδηγήσουν σε εσφαλμένες ερμηνείες.</p>
+<p>Με βάση τα αποτελέσματα, θα εξετάσω ποιες προϋποθέσεις θα έπρεπε να
+πληρούνται για να προταθεί μελλοντικά ένα παρατηρήσιμο φυσικό
+μέγεθος.</p>
+<p>Θα πρέπει να ληφθούν υπόψη οι αναγκαίοι περιβαλλοντικοί και
+πειραματικοί έλεγχοι, οι πιθανές πηγές επιμόλυνσης των μετρήσεων και τα
+κριτήρια που θα έδειχναν ότι δεν έχουν ακόμη δημιουργηθεί οι κατάλληλες
+συνθήκες για να προχωρήσει η έρευνα.</p>
+<p>Το να μην μπορούμε να διακρίνουμε το σήμα από ορισμένες παρεμβολές θα
+ήταν επίσης σημαντικό αποτέλεσμα. Θα μπορούσε να δείχνει ένα όριο της
+μεθόδου ή την ανάγκη αλλαγής των συνθηκών μιας μελλοντικής έρευνας.</p>
+</section>
+<section id="section-4"><h2>Τι θα μπορούν να δείξουν
+τα πειράματα;</h2>
+<p>Όλα τα αποτελέσματα που σκοπεύω να διερευνήσω αρχικά θα εισάγονται
+στις ίδιες τις προσομοιώσεις.</p>
+<p>Αν ένα κύκλωμα παρουσιάσει, για παράδειγμα, μεταβολή φάσης, αυτή θα
+έχει οριστεί στον κώδικα για τις ανάγκες του πειράματος. Η αναγνώρισή
+της θα δείξει την απόδοση μιας μεθόδου ανίχνευσης σε αυτό το μοντέλο,
+χωρίς να τεκμηριώνει πνευματική αλληλεπίδραση.</p>
+<p>Ομοίως, η αδυναμία ανάκτησης ενός προσομοιωμένου σήματος δεν θα
+συνιστούσε στοιχείο κατά της δυνατότητας επαφής με την τέταρτη
+διάσταση.</p>
+<p>Η διάκριση αυτή θα παρέμενε αναγκαία και σε μελλοντική έρευνα με
+πραγματικούς κβαντικούς υπολογιστές. Ο πιο εξελιγμένος εξοπλισμός δεν θα
+απαντούσε από μόνος του στο ερώτημα της προέλευσης της πληροφορίας.</p>
+<p>Θα έπρεπε να τεκμηριωθεί μετρήσιμος μηχανισμός αλληλεπίδρασης, να
+προσδιοριστεί μια φυσική υπογραφή διακριτή για το υπό μελέτη αποτέλεσμα,
+να ελεγχθούν οι παρεμβολές και οι πειραματικές μεροληψίες και να
+επαναληφθούν ανεξάρτητα τα πειράματα.</p>
+<p>Σκοπεύω να αφήσω αυτή την κατεύθυνση έρευνας ανοιχτή σε επεκτάσεις
+από πανεπιστήμια και επιχειρήσεις με πρόσβαση σε πιο προηγμένο εξοπλισμό
+και καλύτερους πειραματικούς πόρους.</p>
+<p>Στο τέλος καθενός από τα τρία στάδια σκοπεύω να διαθέσω:</p>
+<ul>
+<li>Ένα άρθρο που παρουσιάζει τις μεθόδους, τα αποτελέσματα και τους
+περιορισμούς τους.</li>
+<li>Ένα notebook στο Google Colab, εκτελέσιμο εξ ολοκλήρου σε CPU, με
+σταθερές εκδόσεις εξαρτήσεων, καταγεγραμμένες αρχικές τιμές τυχαιότητας,
+συνθετικά δεδομένα ή τη γεννήτριά τους, ελέγχους, μετρικές και γραφήματα
+που παράγονται από τον κώδικα.</li>
+<li>Μια καταχώριση στο αρχείο αλλαγών της έρευνας, με την έκδοση, τις
+αλλαγές, ποια αποδεικτικά στοιχεία μεταβλήθηκαν ή παρέμειναν αμετάβλητα
+και ποια ερωτήματα παραμένουν ανοιχτά.</li>
+</ul>
+<p>Το άρθρο αυτό εγκαινιάζει τη σειρά και καθορίζει την κατεύθυνσή της.
+Τα αποτελέσματα θα παρουσιαστούν στα άρθρα που αντιστοιχούν σε κάθε
+στάδιο, αφού ολοκληρωθούν τα πειράματα.</p>
+<p>Η πρώτη συγκεκριμένη συμβολή που σκοπεύω να προσφέρω είναι μια
+αξιολόγηση της ικανότητας ανάκτησης πληροφοριών από ένα ασθενές σήμα,
+διακρίνοντας τις σωστές ανακτήσεις από τους ψευδείς συναγερμούς και
+συγκρίνοντας την τεχνητή νοημοσύνη με τις στατιστικές μεθόδους σε
+γνωστές συνθήκες.</p>
+<p>Με αυτή τη βάση θα μπορέσω αργότερα να εξετάσω τι αλλάζει στο
+πρόβλημα της ανίχνευσης όταν εισάγονται προσομοιωμένα κβαντικά κυκλώματα
+και ποια ερωτήματα μένουν αναπάντητα.</p>
+</section>
+<section id="section-5"><h2>Βιβλιογραφία</h2>
+<p>[1] QISKIT AER. <em>Noise Models (qiskit_aer.noise).</em> Τεχνική
+τεκμηρίωση. <a href="https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html">https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html</a></p>
+<p>[2] DEGEN, C. L.· REINHARD, F.· CAPPELLARO, P. <em>Quantum
+sensing.</em> Reviews of Modern Physics, τ. 89, 035002, 2017. <a href="https://arxiv.org/abs/1611.02427">https://arxiv.org/abs/1611.02427</a></p>
+<p>[3] HUANG, H. Y. κ.ά. <em>Quantum advantage in learning from
+experiments.</em> Science, τ. 376, σ. 1182–1186, 2022. <a href="https://arxiv.org/abs/2112.00778">https://arxiv.org/abs/2112.00778</a></p>
+</section>
+</article>
+
+</div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/el/">Απόρρητο</a></div>
+</div></footer>
+</body></html>

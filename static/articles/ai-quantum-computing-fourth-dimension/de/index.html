@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="de" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>KI, Quantencomputing und die vierte Dimension: Was lässt sich testen? | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-home-1">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/quantum-4d-article-widgets.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" as="image" href="/assets/opening-fourth-dimension-cover.jpg">
+<link rel="canonical" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/de/index.xml">
+<meta name="description" content="Antonio V. Franco skizziert, wie KI und simuliertes Quantencomputing helfen könnten, Signale von Rauschen zu unterscheiden. Ein Forschungsvorhaben, keine Ergebnisse.">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="Huyawo Research">
+<meta property="og:type" content="article">
+<meta property="og:title" content="KI, Quantencomputing und die vierte Dimension: Was lässt sich testen?">
+<meta property="og:description" content="Antonio V. Franco skizziert, wie KI und simuliertes Quantencomputing helfen könnten, Signale von Rauschen zu unterscheiden. Ein Forschungsvorhaben, keine Ergebnisse.">
+<meta property="og:url" content="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Leuchtend blaues, symmetrisches florales Geometriemotiv vor dunklem Hintergrund.">
+<meta property="og:image:width" content="1220">
+<meta property="og:image:height" content="686">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KI, Quantencomputing und die vierte Dimension: Was lässt sich testen?">
+<meta name="twitter:description" content="Antonio V. Franco skizziert, wie KI und simuliertes Quantencomputing helfen könnten, Signale von Rauschen zu unterscheiden. Ein Forschungsvorhaben, keine Ergebnisse.">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta name="twitter:image:alt" content="Leuchtend blaues, symmetrisches florales Geometriemotiv vor dunklem Hintergrund.">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/about/de/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/#webpage","url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/","name":"KI, Quantencomputing und die vierte Dimension: Was lässt sich testen?","inLanguage":"de","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"Leuchtend blaues, symmetrisches florales Geometriemotiv vor dunklem Hintergrund.","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntity":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/#article","datePublished":"2026-12-10","citation":["https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html","https://arxiv.org/abs/1611.02427","https://arxiv.org/abs/2112.00778"],"url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/","headline":"KI, Quantencomputing und die vierte Dimension: Was lässt sich testen?","description":"Antonio V. Franco skizziert, wie KI und simuliertes Quantencomputing helfen könnten, Signale von Rauschen zu unterscheiden. Ein Forschungsvorhaben, keine Ergebnisse.","inLanguage":"de","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"Leuchtend blaues, symmetrisches florales Geometriemotiv vor dunklem Hintergrund.","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/#webpage"},"isBasedOn":"https://research.huyawo.com/posts/ai-quantum-computing-fourth-dimension/de/","articleBody":"Ich stelle mir eine Zukunft vor, in der die Menschheit die Grenzen der biologischen Körper, die wir heute bewohnen, überschreiten und in stärker technologisch geprägten Körpern leben könnte. Eine solche Veränderung könnte aus meiner Sicht unser Verhältnis zur körperlichen Existenz, zum Wissen, zum Universum und vor allem zur Spiritualität grundlegend verändern. Eine Frage, die mich vor diesem Hintergrund interessiert, ist, ob sich Technologien entwickeln lassen, die Informationen aus der vierten Dimension (oder, wenn man so will, von der Astralebene) erkennen können. Wenn eine solche Information in der physischen Welt eine messbare Wirkung hervorrufen könnte, wie ließe sich diese von Störungen bei einer Messung unterscheiden? In diesem ersten Beitrag einer Forschungsreihe von Huyawo Research stelle ich meine langfristige Vision vor und skizziere eine Untersuchung, die künstliche Intelligenz und simuliertes Quantencomputing verbindet. Ausgangspunkt ist die Frage, wie sich Signale bei Vorliegen von Rauschen erkennen lassen. Eine Perspektive auf die Zukunft der Menschheit Ein Grund, warum mich der Übergang zu technologischen Körpern interessiert, ist die Möglichkeit, Bedingungen zu überwinden, die mit der biologischen Existenz einhergehen: Krankheiten, Altern, Tod und verschiedene Formen körperlicher Disharmonie. Ich stelle mir sogar eine Zukunft vor, in der körperliche Schönheit für alle erreichbar sein könnte. Nicht weil das Aussehen über die Würde eines Lebewesens entscheidet, sondern weil wir uns in einer Gesellschaft mit weniger Ungleichheit in dieser Hinsicht und geringerem Druck, einem bestimmten Aussehen zu entsprechen, vielleicht mehr der Betrachtung und Wertschätzung höherer Aspekte des Lebens widmen könnten. Ich halte diesen gesellschaftlichen Wandel nicht für eine zwangsläufige Folge der technologischen Entwicklung. Er ist eine der Möglichkeiten, die ich sehe, wenn ich über eine körperliche Existenz nachdenke, die weniger stark von unseren heutigen biologischen Grenzen bestimmt ist. Ein weiterer Grund, der mir besonders wichtig ist, ist die Möglichkeit, unseren Kontakt zur Spiritualität zu vertiefen. In dieser Reihe verwende ich die Begriffe vierte Dimension, Astralebene und spirituelle Ebene synonym. Diese Begriffsbestimmung ist mein Ausgangspunkt. Mich interessiert auch, wie technologische Körper unsere Möglichkeiten zur Erkundung und zum Überleben jenseits der Erde erweitern könnten. Eine geringere biologische Abhängigkeit von Nahrung, Wasser und Luft könnte die Voraussetzungen für Raumreisen verändern. Solche Körper wären allerdings weiterhin auf Energie und Materialien angewiesen. In noch fernerer Zukunft stelle ich mir Reisen mit Geschwindigkeiten vor, die mit der Lichtgeschwindigkeit vergleichbar sind. Auch wenn die heutige Physik und die heutigen Computertechnologien keinen nachgewiesenen Weg für solche Reisen bieten, gehört diese Möglichkeit zu der Zukunftsvision, die meine Forschung motiviert. Angesichts langfristiger Risiken könnte auch die Sicherheit der Menschheit eine andere Dimension annehmen. Die Entwicklung der Sonne und die mögliche Notwendigkeit, uns auf anderen Planeten anzusiedeln, verstärken mein Interesse an Formen körperlicher Existenz, die weniger von den Bedingungen auf der Erde abhängen. Eine weitere Möglichkeit erscheint mir besonders wichtig: Unsere Lernfähigkeit könnte sich durch einen physischen Körper verbessern, der besser mit dem spirituellen Körper vereinbar ist. Nach meiner Vorstellung könnte ein technologischer Körper das Bewusstsein, das ich mit dem spirituellen Körper verbinde, mit der künstlichen Intelligenz vereinen, die in seine physische Struktur eingebaut ist. Gemeint ist die Möglichkeit, dass das Bewusstsein selbst in einer anderen Form körperlicher Existenz fortbesteht. Das Verhalten einer Person künstlich nachzubilden oder eine Kopie ihrer Persönlichkeit zu erzeugen, würde einen solchen Fortbestand für sich genommen nicht belegen. Dies sind einige der Möglichkeiten, die meine Forschungsreihe motivieren. Weitere Vorteile, die sich mit einem besseren Verständnis dieser Technologien ergeben könnten, schließe ich nicht aus. Zwei Bereiche stehen im Mittelpunkt dieser Untersuchung: künstliche Intelligenz und Quantencomputing. Mich interessiert insbesondere, ob ihre Kombination Fähigkeiten eröffnen kann, die bei einer getrennten Nutzung nicht zur Verfügung stünden. Von der vierten Dimension zu einem Erkennungsproblem Um die Möglichkeit eines Kontakts zur Astralebene mit technologischen Mitteln zu untersuchen, unterscheide ich drei Vorgänge: eine Nachricht erzeugen, in einem Kanal vorhandene Informationen erkennen und die Herkunft dieser Informationen bestimmen. Eine künstliche Intelligenz kann einen Text erzeugen, der eine spirituelle Botschaft zu enthalten scheint. Sein Inhalt lässt jedoch selbst dann, wenn er überzeugend wirkt oder bedeutsame Übereinstimmungen enthält, keinen Schluss darauf zu, ob eine externe Quelle beteiligt war. Um diese Möglichkeit zu untersuchen, müsste man eine messbare Wirkung finden und ihr Auftreten von anderen Erklärungen abgrenzen können. Das Problem lässt sich durch vier Bestandteile darstellen: Von der hypothetischen Quelle zur Entscheidung 1. Hypothetische Quelle Der erste ist die hypothetische Informationsquelle, die sich im Rahmen dieser Forschung in der vierten Dimension befände. 2. Kanal Der zweite ist der Kanal, also der Mechanismus, über den diese Information in der physischen Welt eine Wirkung hervorrufen könnte. 3. Messung Der dritte ist die Messung einer beobachtbaren Größe, die diese Wirkung erfassen könnte. 4. Entscheidung Der vierte ist das Entscheidungsverfahren. Es bestimmt, ob das Gemessene ein vom Rauschen unterscheidbares Signal enthält. Der erste ist die hypothetische Informationsquelle, die sich im Rahmen dieser Forschung in der vierten Dimension befände. Der zweite ist der Kanal, also der Mechanismus, über den diese Information in der physischen Welt eine Wirkung hervorrufen könnte. Der dritte ist die Messung einer beobachtbaren Größe, die diese Wirkung erfassen könnte. Der vierte ist das Entscheidungsverfahren. Es bestimmt, ob das Gemessene ein vom Rauschen unterscheidbares Signal enthält. Mir steht bislang weder ein etablierter Wechselwirkungsmechanismus noch eine physikalische Signatur zur Verfügung, anhand derer sich eine mögliche Erscheinung dieses Ursprungs von anderen Phänomenen unterscheiden ließe. Das rechnerische Erkennungsproblem kann ich jedoch untersuchen, bevor ein solcher physikalischer Mechanismus verfügbar ist. Diese Frage soll die erste Forschungsreihe leiten: Wenn eine Quelle in der vierten Dimension ein messbares Signal hinterlassen könnte, unter welchen Bedingungen könnte die Kombination aus KI und simulierten Quantenschaltkreisen das Signal vom Rauschen unterscheiden, und wann wäre sie klassischen Methoden überlegen? Nehmen wir an, dass Informationen zu einer von vier Optionen über einen Kanal übertragen werden. Der Empfänger erhält eine Folge von Werten, die jedoch auch Schwankungen unterliegen, die nichts mit der übertragenen Information zu tun haben. Je nach Signalstärke und Eigenschaften des Rauschens kann es schwierig sein, festzustellen, welche der vier Optionen gesendet wurde oder ob überhaupt Informationen übertragen wurden. Die folgende Demonstration veranschaulicht diese Schwierigkeit. Den Zusammenhang zwischen Signal und Rauschen erkunden Veranschaulichung mit synthetischen Daten, keine experimentellen Ergebnisse. ZielA B C D Signal vorhanden Signalstärke 25% Rauschstärke 55% Signalähnliche Störung Neue Stichprobe erzeugen Den Zusammenhang zwischen Signal und Rauschen erkundenDidaktisches Referenzmuster (gestrichelte Linie). Beobachtete Folge (durchgezogene Linie). Veranschaulichung mit synthetischen Daten, keine experimentellen Ergebnisse.Didaktisches Referenzmuster (gestrichelte Linie) Beobachtete Folge (durchgezogene Linie) Ein signalähnliches Muster beweist nicht, dass Information übertragen wurde. In einer Simulation können wir vorab festlegen, wann das Signal vorhanden ist, welche Informationen es enthält und wie das Rauschen seine Erkennung beeinträchtigt. Damit können wir objektiv beurteilen, ob eine Methode die richtige Information zurückgewonnen, eine Störung mit einem Signal verwechselt oder erkannt hat, dass für eine Antwort nicht genügend Anhaltspunkte vorlagen. Ausgehend von diesem Problem möchte ich die ersten Experimente entwickeln. Drei Forschungsphasen In dieser Reihe werde ich ausschließlich mit Computersimulationen auf CPUs arbeiten. Codex Cloud nutze ich zur Entwicklung und Validierung der Experimente. Für die Simulation von Quantenschaltkreisen möchte ich kleine Schaltkreise verwenden, die ich mit Qiskit Aer oder einem vergleichbaren Werkzeug umsetze. Mit Qiskit Aer lassen sich Rauschmodelle definieren und verschiedene Fehlerarten bei der Simulation von Schaltkreisen darstellen [1]. Die Untersuchung gliedert sich in drei Phasen. Phase 1: Rückgewinnung von Informationen bei Rauschen In der ersten Phase arbeite ich mit einem geheimen Ziel, das zufällig aus vier Optionen ausgewählt wird. Es wird in einem schwachen synthetischen Signal kodiert, dem Rauschen überlagert wird. Daneben werden Kontrollfälle generiert, die ausschließlich Rauschen und keinerlei kodierte Informationen enthalten. Ich vergleiche eine klassische statistische Methode mit einem auf künstlicher Intelligenz beruhenden Verfahren. Dazu verwende ich Testdaten, die von den Daten für die Entwicklung und Abstimmung der Methoden getrennt sind. Jede Methode soll eine der vier Optionen identifizieren oder auf eine Antwort verzichten, wenn nicht genügend Anhaltspunkte vorliegen. Ich werte korrekte Zielerkennungen und Fehlalarme getrennt aus. Ein Fehlalarm liegt beispielsweise vor, wenn eine Methode antwortet, obwohl keine Information eingebracht wurde. Auch Antwortverzichte werden erfasst. Bevor ich die Sollantworten zu den Testdaten einsehe, lege ich die Messgrößen, Entscheidungskriterien und Versuchsbedingungen sowie die klassische Referenzmethode fest. Ziel ist es zu verstehen, unter welchen Bedingungen die künstliche Intelligenz Informationen besser erkennt und wann die statistische Methode ausreicht. Phase 2: Messungen in simulierten Quantenschaltkreisen In der zweiten Phase kommt die Simulation eines Quantenschaltkreises hinzu. Eine Eigenschaft, die wir in dieser Untersuchung nutzen können, ist die Phase. In einem Quantensystem können Phasenunterschiede die Messergebnisse beeinflussen, wenn geeignete Operationen eingesetzt werden. Die Nutzung von Quantensystemen und Quantenphänomenen zur Messung physikalischer Größen gehört zur Quantensensorik. Degen, Reinhard und Cappellaro erläutern deren Grundlagen in Quantum sensing [2]. Im Experiment füge ich einem kleinen Schaltkreis eine bekannte Phasenverschiebung hinzu und simuliere Messungen unter parametrisierten Rauschbedingungen. Ich möchte unterschiedliche Messstrategien bei vergleichbarer Anzahl von Messungen untersuchen. Anschließend vergleiche ich auf der Grundlage derselben Messwerte eine einfache klassische Verarbeitung mit einer Verarbeitung durch künstliche Intelligenz. Diese Trennung ermöglicht es, eine etwaige Verbesserung der Messstrategie, dem Verarbeitungsverfahren oder ihrer Kombination zuzuordnen, ohne einem Verfahren unbeabsichtigt mehr Informationen zur Verfügung zu stellen. Huang und Kollegen haben in Quantum advantage in learning from experiments Vorteile quantenbasierter Ansätze bei bestimmten Lernaufgaben über physikalische Systeme demonstriert [3]. Die Studie ist eine Referenz für die Erforschung der Informationsgewinnung und -verarbeitung in solchen Systemen, kein Beleg für eine Wechselwirkung mit der spirituellen Ebene. Da ich simulierte Schaltkreise auf klassischen Computern einsetze, bezieht sich jeder beobachtete Vorteil lediglich auf die verglichenen Modelle und Methoden. Er wäre kein Nachweis eines Quantenvorteils auf realer Hardware. Phase 3: Robustheit und Voraussetzungen für eine physikalische Untersuchung In der dritten Phase werde ich die zuvor festgelegten Methoden und Entscheidungskriterien unverändert lassen. Die Methoden werden unter verschiedenen Rauschstärken und Rauscharten, mit neuen Startwerten für Zufallszahlengeneratoren, mit Störungen, die Signalmerkmale nachahmen, und ohne Signal getestet. Ich möchte verstehen, wie gut die Methoden ihre Erkennungsfähigkeit beibehalten, wenn sich die Bedingungen ändern und Störungen auftreten, die zu Fehlinterpretationen führen könnten. Anhand dieser Ergebnisse werde ich prüfen, welche Voraussetzungen erfüllt sein müssten, um später eine beobachtbare physikalische Größe vorschlagen zu können. Dazu gehören die erforderlichen Umgebungs- und Versuchskontrollen, mögliche Verunreinigungen der Messungen und Kriterien, die zeigen würden, dass die Bedingungen für weitere Schritte noch nicht erfüllt sind. Auch wenn sich das Signal von bestimmten Störungen nicht unterscheiden lässt, ist das ein relevantes Ergebnis. Es könnte auf eine Grenze der Methode hinweisen oder darauf, dass die Bedingungen einer späteren Untersuchung geändert werden müssten. Was können die Experimente zeigen? Alle Effekte, die ich zunächst untersuchen möchte, werden in den Simulationen selbst erzeugt. Wenn ein Schaltkreis beispielsweise eine Phasenänderung aufweist, wurde diese für das Experiment im Code festgelegt. Ihre Erkennung zeigt, wie gut eine Nachweismethode in diesem Modell funktioniert, ohne eine spirituelle Wechselwirkung zu belegen. Ebenso wäre die fehlende Rückgewinnung eines simulierten Signals kein Beleg gegen die Möglichkeit eines Kontakts zur vierten Dimension. Diese Unterscheidung wäre auch in einer späteren Untersuchung mit realen Quantencomputern notwendig. Fortschrittlichere Geräte allein würden die Frage nach der Herkunft der Information nicht klären. Man müsste einen messbaren Wechselwirkungsmechanismus etablieren, eine für den untersuchten Effekt charakteristische physikalische Signatur finden, Störungen und experimentelle Verzerrungen kontrollieren und die Ergebnisse unabhängig replizieren lassen. Ich möchte diese Forschungsrichtung offenhalten für Erweiterungen durch Universitäten und Unternehmen, die über fortschrittlichere Geräte und experimentelle Ressourcen verfügen. Am Ende jeder der drei Phasen möchte ich Folgendes bereitstellen: Einen Artikel mit den verwendeten Methoden, den erzielten Ergebnissen und ihren Grenzen. Ein Google-Colab-Notebook, das vollständig auf einer CPU ausgeführt werden kann und festgelegte Versionen der Abhängigkeiten, protokollierte Zufallsstartwerte, synthetische Daten oder deren Generator, Kontrollen, Messgrößen und vom Code erzeugte Diagramme enthält. Einen Eintrag im Änderungsprotokoll der Forschung mit der Version, den vorgenommenen Änderungen, den veränderten oder unveränderten Belegen und den offenen Fragen. Dieser Artikel eröffnet die Reihe und gibt ihr eine Richtung. Die Ergebnisse folgen nach Durchführung der Experimente in den Beiträgen zu den jeweiligen Phasen. Mein erster konkreter Beitrag soll eine Bewertung der Fähigkeit sein, Informationen aus einem schwachen Signal zurückzugewinnen. Dabei werde ich korrekte Erkennungen von Fehlalarmen unterscheiden und künstliche Intelligenz und statistische Methoden unter bekannten Bedingungen vergleichen. Auf dieser Grundlage kann ich später untersuchen, wie sich simulierte Quantenschaltkreise auf das Erkennungsproblem auswirken und welche Fragen unbeantwortet bleiben. Literatur [1] QISKIT AER. Noise Models (qiskit_aer.noise). Technische Dokumentation. https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html [2] DEGEN, C. L.; REINHARD, F.; CAPPELLARO, P. Quantum sensing. Reviews of Modern Physics, Bd. 89, 035002, 2017. https://arxiv.org/abs/1611.02427 [3] HUANG, H. Y. et al. Quantum advantage in learning from experiments. Science, Bd. 376, S. 1182–1186, 2022. https://arxiv.org/abs/2112.00778","articleSection":"Huyawo Research","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/#section-1","name":"Eine Perspektive auf die Zukunft der Menschheit"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/#section-2","name":"Von der vierten Dimension zu einem Erkennungsproblem"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/#section-3","name":"Drei Forschungsphasen"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/#section-4","name":"Was können die Experimente zeigen?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/#section-5","name":"Literatur"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/opening-article.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+<!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/about/de/">
+<meta property="article:published_time" content="2026-12-10">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../de/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="Alle Artikel ansehen">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="Sprache auswählen · Deutsch"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">DE</span></summary>
+        <ul class="language-menu"><li><a href="/articles/ai-quantum-computing-fourth-dimension/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/de/" data-lang-choice="de" hreflang="de" lang="de" aria-current="page"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="Helles Design umschalten" title="Helles Design umschalten" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">Huyawo Research</span></div>
+  <h1>KI,
+Quantencomputing und die vierte Dimension: Was lässt sich testen?</h1>
+  <p class="article-byline">von Antonio V. Franco</p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">Read the article</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/" data-ui-chrome data-copied="Link copied" data-copy-label="Copy link"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>Share</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/opening-fourth-dimension-cover.jpg" width="1220" height="686" alt="Leuchtend blaues, symmetrisches florales Geometriemotiv vor dunklem Hintergrund." fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+  <p class="article-dek">Ein Forschungsvorschlag zur Erkennung von Informationen, zur
+Kombination von Computertechnologien und zu ihren möglichen Anwendungen
+bei der Erforschung von Spiritualität.</p>
+
+  <aside class="toc"><details><summary>In diesem Artikel</summary><nav aria-label="In diesem Artikel"><ul><li><a href="#section-1">Eine
+Perspektive auf die Zukunft der Menschheit</a>
+</li>
+<li><a href="#section-2">Von der
+vierten Dimension zu einem Erkennungsproblem</a>
+</li>
+<li><a href="#section-3">Drei Forschungsphasen</a>
+</li>
+<li><a href="#section-4">Was können die Experimente
+zeigen?</a>
+</li>
+<li><a href="#section-5">Literatur</a>
+</li>
+</ul></nav></details></aside>
+  <article class="prose" id="article-text" data-article-original="de" lang="de" dir="ltr">
+<p>Ich stelle mir eine Zukunft vor, in der die Menschheit die Grenzen
+der biologischen Körper, die wir heute bewohnen, überschreiten und in
+stärker technologisch geprägten Körpern leben könnte. Eine solche
+Veränderung könnte aus meiner Sicht unser Verhältnis zur körperlichen
+Existenz, zum Wissen, zum Universum und vor allem zur Spiritualität
+grundlegend verändern.</p>
+<p>Eine Frage, die mich vor diesem Hintergrund interessiert, ist, ob
+sich Technologien entwickeln lassen, die Informationen aus der vierten
+Dimension (oder, wenn man so will, von der Astralebene) erkennen können.
+Wenn eine solche Information in der physischen Welt eine messbare
+Wirkung hervorrufen könnte, wie ließe sich diese von Störungen bei einer
+Messung unterscheiden?</p>
+<p>In diesem ersten Beitrag einer Forschungsreihe von Huyawo Research
+stelle ich meine langfristige Vision vor und skizziere eine
+Untersuchung, die künstliche Intelligenz und simuliertes
+Quantencomputing verbindet. Ausgangspunkt ist die Frage, wie sich
+Signale bei Vorliegen von Rauschen erkennen lassen.</p>
+<section id="section-1"><h2>Eine
+Perspektive auf die Zukunft der Menschheit</h2>
+<p>Ein Grund, warum mich der Übergang zu technologischen Körpern
+interessiert, ist die Möglichkeit, Bedingungen zu überwinden, die mit
+der biologischen Existenz einhergehen: Krankheiten, Altern, Tod und
+verschiedene Formen körperlicher Disharmonie.</p>
+<p>Ich stelle mir sogar eine Zukunft vor, in der körperliche Schönheit
+für alle erreichbar sein könnte. Nicht weil das Aussehen über die Würde
+eines Lebewesens entscheidet, sondern weil wir uns in einer Gesellschaft
+mit weniger Ungleichheit in dieser Hinsicht und geringerem Druck, einem
+bestimmten Aussehen zu entsprechen, vielleicht mehr der Betrachtung und
+Wertschätzung höherer Aspekte des Lebens widmen könnten.</p>
+<p>Ich halte diesen gesellschaftlichen Wandel nicht für eine
+zwangsläufige Folge der technologischen Entwicklung. Er ist eine der
+Möglichkeiten, die ich sehe, wenn ich über eine körperliche Existenz
+nachdenke, die weniger stark von unseren heutigen biologischen Grenzen
+bestimmt ist.</p>
+<p>Ein weiterer Grund, der mir besonders wichtig ist, ist die
+Möglichkeit, unseren Kontakt zur Spiritualität zu vertiefen.</p>
+<p>In dieser Reihe verwende ich die Begriffe vierte Dimension,
+Astralebene und spirituelle Ebene synonym. Diese Begriffsbestimmung ist
+mein Ausgangspunkt.</p>
+<p>Mich interessiert auch, wie technologische Körper unsere
+Möglichkeiten zur Erkundung und zum Überleben jenseits der Erde
+erweitern könnten.</p>
+<p>Eine geringere biologische Abhängigkeit von Nahrung, Wasser und Luft
+könnte die Voraussetzungen für Raumreisen verändern. Solche Körper wären
+allerdings weiterhin auf Energie und Materialien angewiesen.</p>
+<p>In noch fernerer Zukunft stelle ich mir Reisen mit Geschwindigkeiten
+vor, die mit der Lichtgeschwindigkeit vergleichbar sind. Auch wenn die
+heutige Physik und die heutigen Computertechnologien keinen
+nachgewiesenen Weg für solche Reisen bieten, gehört diese Möglichkeit zu
+der Zukunftsvision, die meine Forschung motiviert.</p>
+<p>Angesichts langfristiger Risiken könnte auch die Sicherheit der
+Menschheit eine andere Dimension annehmen. Die Entwicklung der Sonne und
+die mögliche Notwendigkeit, uns auf anderen Planeten anzusiedeln,
+verstärken mein Interesse an Formen körperlicher Existenz, die weniger
+von den Bedingungen auf der Erde abhängen.</p>
+<p>Eine weitere Möglichkeit erscheint mir besonders wichtig: Unsere
+Lernfähigkeit könnte sich durch einen physischen Körper verbessern, der
+besser mit dem spirituellen Körper vereinbar ist.</p>
+<p>Nach meiner Vorstellung könnte ein technologischer Körper das
+Bewusstsein, das ich mit dem spirituellen Körper verbinde, mit der
+künstlichen Intelligenz vereinen, die in seine physische Struktur
+eingebaut ist.</p>
+<p>Gemeint ist die Möglichkeit, dass das Bewusstsein selbst in einer
+anderen Form körperlicher Existenz fortbesteht. Das Verhalten einer
+Person künstlich nachzubilden oder eine Kopie ihrer Persönlichkeit zu
+erzeugen, würde einen solchen Fortbestand für sich genommen nicht
+belegen.</p>
+<p>Dies sind einige der Möglichkeiten, die meine Forschungsreihe
+motivieren. Weitere Vorteile, die sich mit einem besseren Verständnis
+dieser Technologien ergeben könnten, schließe ich nicht aus.</p>
+<p>Zwei Bereiche stehen im Mittelpunkt dieser Untersuchung: künstliche
+Intelligenz und Quantencomputing. Mich interessiert insbesondere, ob
+ihre Kombination Fähigkeiten eröffnen kann, die bei einer getrennten
+Nutzung nicht zur Verfügung stünden.</p>
+</section>
+<section id="section-2"><h2>Von der
+vierten Dimension zu einem Erkennungsproblem</h2>
+<p>Um die Möglichkeit eines Kontakts zur Astralebene mit technologischen
+Mitteln zu untersuchen, unterscheide ich drei Vorgänge: eine Nachricht
+erzeugen, in einem Kanal vorhandene Informationen erkennen und die
+Herkunft dieser Informationen bestimmen.</p>
+<p>Eine künstliche Intelligenz kann einen Text erzeugen, der eine
+spirituelle Botschaft zu enthalten scheint. Sein Inhalt lässt jedoch
+selbst dann, wenn er überzeugend wirkt oder bedeutsame Übereinstimmungen
+enthält, keinen Schluss darauf zu, ob eine externe Quelle beteiligt
+war.</p>
+<p>Um diese Möglichkeit zu untersuchen, müsste man eine messbare Wirkung
+finden und ihr Auftreten von anderen Erklärungen abgrenzen können.</p>
+<p>Das Problem lässt sich durch vier Bestandteile darstellen:</p>
+<section class="hr-opening-ui" aria-labelledby="opening-flow-title"><h3 id="opening-flow-title">Von der hypothetischen Quelle zur Entscheidung</h3>
+<ol class="hr-opening-flow"><li><details><summary>1. Hypothetische Quelle</summary>
+<p>Der erste ist die hypothetische Informationsquelle, die sich im Rahmen dieser Forschung in der vierten Dimension befände.</p>
+</details>
+</li>
+<li><details><summary>2. Kanal</summary>
+<p>Der zweite ist der Kanal, also der Mechanismus, über den diese Information in der physischen Welt eine Wirkung hervorrufen könnte.</p>
+</details>
+</li>
+<li><details><summary>3. Messung</summary>
+<p>Der dritte ist die Messung einer beobachtbaren Größe, die diese Wirkung erfassen könnte.</p>
+</details>
+</li>
+<li><details><summary>4. Entscheidung</summary>
+<p>Der vierte ist das Entscheidungsverfahren. Es bestimmt, ob das Gemessene ein vom Rauschen unterscheidbares Signal enthält.</p>
+</details>
+</li>
+</ol>
+</section>
+<p>Der erste ist die hypothetische Informationsquelle, die sich im
+Rahmen dieser Forschung in der vierten Dimension befände.</p>
+<p>Der zweite ist der Kanal, also der Mechanismus, über den diese
+Information in der physischen Welt eine Wirkung hervorrufen könnte.</p>
+<p>Der dritte ist die Messung einer beobachtbaren Größe, die diese
+Wirkung erfassen könnte.</p>
+<p>Der vierte ist das Entscheidungsverfahren. Es bestimmt, ob das
+Gemessene ein vom Rauschen unterscheidbares Signal enthält.</p>
+<p>Mir steht bislang weder ein etablierter Wechselwirkungsmechanismus
+noch eine physikalische Signatur zur Verfügung, anhand derer sich eine
+mögliche Erscheinung dieses Ursprungs von anderen Phänomenen
+unterscheiden ließe.</p>
+<p>Das rechnerische Erkennungsproblem kann ich jedoch untersuchen, bevor
+ein solcher physikalischer Mechanismus verfügbar ist.</p>
+<p>Diese Frage soll die erste Forschungsreihe leiten:</p>
+<p><strong>Wenn eine Quelle in der vierten Dimension ein messbares
+Signal hinterlassen könnte, unter welchen Bedingungen könnte die
+Kombination aus KI und simulierten Quantenschaltkreisen das Signal vom
+Rauschen unterscheiden, und wann wäre sie klassischen Methoden
+überlegen?</strong></p>
+<p>Nehmen wir an, dass Informationen zu einer von vier Optionen über
+einen Kanal übertragen werden. Der Empfänger erhält eine Folge von
+Werten, die jedoch auch Schwankungen unterliegen, die nichts mit der
+übertragenen Information zu tun haben.</p>
+<p>Je nach Signalstärke und Eigenschaften des Rauschens kann es
+schwierig sein, festzustellen, welche der vier Optionen gesendet wurde
+oder ob überhaupt Informationen übertragen wurden.</p>
+<p>Die folgende Demonstration veranschaulicht diese Schwierigkeit.</p>
+<section class="hr-opening-ui" aria-labelledby="opening-signal-title" data-opening-signal="" data-target-label="Ziel" data-signal-on="Signal vorhanden" data-signal-off="Signal fehlt" data-amplitude-label="Signalstärke" data-noise-label="Rauschstärke" data-interference-on="Signalähnliche Störung" data-interference-off="Keine signalähnliche Störung" data-sample-label="Stichprobe"><h3 id="opening-signal-title">Den Zusammenhang zwischen Signal und Rauschen erkunden</h3>
+<p id="opening-signal-note">Veranschaulichung mit synthetischen Daten, keine experimentellen Ergebnisse.</p>
+<form hidden="" aria-describedby="opening-signal-note"><div class="hr-opening-controls"><label>Ziel<select name="target"><option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select>
+</label>
+<label>Signal vorhanden<input type="checkbox" name="signal" checked>
+</label>
+<label>Signalstärke<input id="opening-amplitude" type="range" name="amplitude" min="0" max="100" value="25" step="1">
+<output data-output="amplitude" for="opening-amplitude">25%</output>
+</label>
+<label>Rauschstärke<input id="opening-noise" type="range" name="noise" min="0" max="100" value="55" step="1">
+<output data-output="noise" for="opening-noise">55%</output>
+</label>
+<label>Signalähnliche Störung<input type="checkbox" name="interference">
+</label>
+<button type="submit">Neue Stichprobe erzeugen</button>
+</div>
+<p data-status="" role="status" aria-live="polite" aria-atomic="true" class="hr-opening-status"></p>
+</form>
+<svg class="hr-opening-chart" viewbox="0 0 640 190" role="img" aria-labelledby="opening-chart-title opening-chart-desc" hidden><title id="opening-chart-title">Den Zusammenhang zwischen Signal und Rauschen erkunden</title><desc id="opening-chart-desc">Didaktisches Referenzmuster (gestrichelte Linie). Beobachtete Folge (durchgezogene Linie). Veranschaulichung mit synthetischen Daten, keine experimentellen Ergebnisse.</desc><path class="axis"></path><path class="reference"></path><path class="observation"></path></svg><ul class="hr-opening-legend"><li>Didaktisches Referenzmuster (gestrichelte Linie)</li>
+<li>Beobachtete Folge (durchgezogene Linie)</li>
+</ul>
+<p>Ein signalähnliches Muster beweist nicht, dass Information übertragen wurde.</p>
+</section>
+<p>In einer Simulation können wir vorab festlegen, wann das Signal
+vorhanden ist, welche Informationen es enthält und wie das Rauschen
+seine Erkennung beeinträchtigt.</p>
+<p>Damit können wir objektiv beurteilen, ob eine Methode die richtige
+Information zurückgewonnen, eine Störung mit einem Signal verwechselt
+oder erkannt hat, dass für eine Antwort nicht genügend Anhaltspunkte
+vorlagen.</p>
+<p>Ausgehend von diesem Problem möchte ich die ersten Experimente
+entwickeln.</p>
+</section>
+<section id="section-3"><h2>Drei Forschungsphasen</h2>
+<p>In dieser Reihe werde ich ausschließlich mit Computersimulationen auf
+CPUs arbeiten. Codex Cloud nutze ich zur Entwicklung und Validierung der
+Experimente.</p>
+<p>Für die Simulation von Quantenschaltkreisen möchte ich kleine
+Schaltkreise verwenden, die ich mit Qiskit Aer oder einem vergleichbaren
+Werkzeug umsetze. Mit Qiskit Aer lassen sich Rauschmodelle definieren
+und verschiedene Fehlerarten bei der Simulation von Schaltkreisen
+darstellen [1].</p>
+<p>Die Untersuchung gliedert sich in drei Phasen.</p>
+<h3 id="phase-1-rückgewinnung-von-informationen-bei-rauschen">Phase 1:
+Rückgewinnung von Informationen bei Rauschen</h3>
+<p>In der ersten Phase arbeite ich mit einem geheimen Ziel, das zufällig
+aus vier Optionen ausgewählt wird. Es wird in einem schwachen
+synthetischen Signal kodiert, dem Rauschen überlagert wird.</p>
+<p>Daneben werden Kontrollfälle generiert, die ausschließlich Rauschen
+und keinerlei kodierte Informationen enthalten.</p>
+<p>Ich vergleiche eine klassische statistische Methode mit einem auf
+künstlicher Intelligenz beruhenden Verfahren. Dazu verwende ich
+Testdaten, die von den Daten für die Entwicklung und Abstimmung der
+Methoden getrennt sind.</p>
+<p>Jede Methode soll eine der vier Optionen identifizieren oder auf eine
+Antwort verzichten, wenn nicht genügend Anhaltspunkte vorliegen.</p>
+<p>Ich werte korrekte Zielerkennungen und Fehlalarme getrennt aus. Ein
+Fehlalarm liegt beispielsweise vor, wenn eine Methode antwortet, obwohl
+keine Information eingebracht wurde. Auch Antwortverzichte werden
+erfasst.</p>
+<p>Bevor ich die Sollantworten zu den Testdaten einsehe, lege ich die
+Messgrößen, Entscheidungskriterien und Versuchsbedingungen sowie die
+klassische Referenzmethode fest.</p>
+<p>Ziel ist es zu verstehen, unter welchen Bedingungen die künstliche
+Intelligenz Informationen besser erkennt und wann die statistische
+Methode ausreicht.</p>
+<h3 id="phase-2-messungen-in-simulierten-quantenschaltkreisen">Phase 2:
+Messungen in simulierten Quantenschaltkreisen</h3>
+<p>In der zweiten Phase kommt die Simulation eines Quantenschaltkreises
+hinzu.</p>
+<p>Eine Eigenschaft, die wir in dieser Untersuchung nutzen können, ist
+die Phase. In einem Quantensystem können Phasenunterschiede die
+Messergebnisse beeinflussen, wenn geeignete Operationen eingesetzt
+werden.</p>
+<p>Die Nutzung von Quantensystemen und Quantenphänomenen zur Messung
+physikalischer Größen gehört zur Quantensensorik. Degen, Reinhard und
+Cappellaro erläutern deren Grundlagen in <em>Quantum sensing</em>
+[2].</p>
+<p>Im Experiment füge ich einem kleinen Schaltkreis eine bekannte
+Phasenverschiebung hinzu und simuliere Messungen unter parametrisierten
+Rauschbedingungen.</p>
+<p>Ich möchte unterschiedliche Messstrategien bei vergleichbarer Anzahl
+von Messungen untersuchen. Anschließend vergleiche ich auf der Grundlage
+derselben Messwerte eine einfache klassische Verarbeitung mit einer
+Verarbeitung durch künstliche Intelligenz.</p>
+<p>Diese Trennung ermöglicht es, eine etwaige Verbesserung der
+Messstrategie, dem Verarbeitungsverfahren oder ihrer Kombination
+zuzuordnen, ohne einem Verfahren unbeabsichtigt mehr Informationen zur
+Verfügung zu stellen.</p>
+<p>Huang und Kollegen haben in <em>Quantum advantage in learning from
+experiments</em> Vorteile quantenbasierter Ansätze bei bestimmten
+Lernaufgaben über physikalische Systeme demonstriert [3]. Die Studie ist
+eine Referenz für die Erforschung der Informationsgewinnung und
+-verarbeitung in solchen Systemen, kein Beleg für eine Wechselwirkung
+mit der spirituellen Ebene.</p>
+<p>Da ich simulierte Schaltkreise auf klassischen Computern einsetze,
+bezieht sich jeder beobachtete Vorteil lediglich auf die verglichenen
+Modelle und Methoden. Er wäre kein Nachweis eines Quantenvorteils auf
+realer Hardware.</p>
+<h3 id="phase-3-robustheit-und-voraussetzungen-für-eine-physikalische-untersuchung">Phase
+3: Robustheit und Voraussetzungen für eine physikalische
+Untersuchung</h3>
+<p>In der dritten Phase werde ich die zuvor festgelegten Methoden und
+Entscheidungskriterien unverändert lassen.</p>
+<p>Die Methoden werden unter verschiedenen Rauschstärken und
+Rauscharten, mit neuen Startwerten für Zufallszahlengeneratoren, mit
+Störungen, die Signalmerkmale nachahmen, und ohne Signal getestet.</p>
+<p>Ich möchte verstehen, wie gut die Methoden ihre Erkennungsfähigkeit
+beibehalten, wenn sich die Bedingungen ändern und Störungen auftreten,
+die zu Fehlinterpretationen führen könnten.</p>
+<p>Anhand dieser Ergebnisse werde ich prüfen, welche Voraussetzungen
+erfüllt sein müssten, um später eine beobachtbare physikalische Größe
+vorschlagen zu können.</p>
+<p>Dazu gehören die erforderlichen Umgebungs- und Versuchskontrollen,
+mögliche Verunreinigungen der Messungen und Kriterien, die zeigen
+würden, dass die Bedingungen für weitere Schritte noch nicht erfüllt
+sind.</p>
+<p>Auch wenn sich das Signal von bestimmten Störungen nicht
+unterscheiden lässt, ist das ein relevantes Ergebnis. Es könnte auf eine
+Grenze der Methode hinweisen oder darauf, dass die Bedingungen einer
+späteren Untersuchung geändert werden müssten.</p>
+</section>
+<section id="section-4"><h2>Was können die Experimente
+zeigen?</h2>
+<p>Alle Effekte, die ich zunächst untersuchen möchte, werden in den
+Simulationen selbst erzeugt.</p>
+<p>Wenn ein Schaltkreis beispielsweise eine Phasenänderung aufweist,
+wurde diese für das Experiment im Code festgelegt. Ihre Erkennung zeigt,
+wie gut eine Nachweismethode in diesem Modell funktioniert, ohne eine
+spirituelle Wechselwirkung zu belegen.</p>
+<p>Ebenso wäre die fehlende Rückgewinnung eines simulierten Signals kein
+Beleg gegen die Möglichkeit eines Kontakts zur vierten Dimension.</p>
+<p>Diese Unterscheidung wäre auch in einer späteren Untersuchung mit
+realen Quantencomputern notwendig. Fortschrittlichere Geräte allein
+würden die Frage nach der Herkunft der Information nicht klären.</p>
+<p>Man müsste einen messbaren Wechselwirkungsmechanismus etablieren,
+eine für den untersuchten Effekt charakteristische physikalische
+Signatur finden, Störungen und experimentelle Verzerrungen kontrollieren
+und die Ergebnisse unabhängig replizieren lassen.</p>
+<p>Ich möchte diese Forschungsrichtung offenhalten für Erweiterungen
+durch Universitäten und Unternehmen, die über fortschrittlichere Geräte
+und experimentelle Ressourcen verfügen.</p>
+<p>Am Ende jeder der drei Phasen möchte ich Folgendes bereitstellen:</p>
+<ul>
+<li>Einen Artikel mit den verwendeten Methoden, den erzielten
+Ergebnissen und ihren Grenzen.</li>
+<li>Ein Google-Colab-Notebook, das vollständig auf einer CPU ausgeführt
+werden kann und festgelegte Versionen der Abhängigkeiten, protokollierte
+Zufallsstartwerte, synthetische Daten oder deren Generator, Kontrollen,
+Messgrößen und vom Code erzeugte Diagramme enthält.</li>
+<li>Einen Eintrag im Änderungsprotokoll der Forschung mit der Version,
+den vorgenommenen Änderungen, den veränderten oder unveränderten Belegen
+und den offenen Fragen.</li>
+</ul>
+<p>Dieser Artikel eröffnet die Reihe und gibt ihr eine Richtung. Die
+Ergebnisse folgen nach Durchführung der Experimente in den Beiträgen zu
+den jeweiligen Phasen.</p>
+<p>Mein erster konkreter Beitrag soll eine Bewertung der Fähigkeit sein,
+Informationen aus einem schwachen Signal zurückzugewinnen. Dabei werde
+ich korrekte Erkennungen von Fehlalarmen unterscheiden und künstliche
+Intelligenz und statistische Methoden unter bekannten Bedingungen
+vergleichen.</p>
+<p>Auf dieser Grundlage kann ich später untersuchen, wie sich simulierte
+Quantenschaltkreise auf das Erkennungsproblem auswirken und welche
+Fragen unbeantwortet bleiben.</p>
+</section>
+<section id="section-5"><h2>Literatur</h2>
+<p>[1] QISKIT AER. <em>Noise Models (qiskit_aer.noise).</em> Technische
+Dokumentation. <a href="https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html">https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html</a></p>
+<p>[2] DEGEN, C. L.; REINHARD, F.; CAPPELLARO, P. <em>Quantum
+sensing.</em> Reviews of Modern Physics, Bd. 89, 035002, 2017. <a href="https://arxiv.org/abs/1611.02427">https://arxiv.org/abs/1611.02427</a></p>
+<p>[3] HUANG, H. Y. et al. <em>Quantum advantage in learning from
+experiments.</em> Science, Bd. 376, S. 1182–1186, 2022. <a href="https://arxiv.org/abs/2112.00778">https://arxiv.org/abs/2112.00778</a></p>
+</section>
+</article>
+
+</div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/de/">Datenschutz</a></div>
+</div></footer>
+</body></html>

@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="fr" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>IA, informatique quantique et quatrième dimension : que pouvons-nous tester ? | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-home-1">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/quantum-4d-article-widgets.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" as="image" href="/assets/opening-fourth-dimension-cover.jpg">
+<link rel="canonical" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/fr/index.xml">
+<meta name="description" content="Antonio V. Franco propose d’étudier la distinction entre signal et bruit avec l’IA et des circuits quantiques simulés. L’article pose une hypothèse, sans résultats expérimentaux.">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="Huyawo Research">
+<meta property="og:type" content="article">
+<meta property="og:title" content="IA, informatique quantique et quatrième dimension : que pouvons-nous tester ?">
+<meta property="og:description" content="Antonio V. Franco propose d’étudier la distinction entre signal et bruit avec l’IA et des circuits quantiques simulés. L’article pose une hypothèse, sans résultats expérimentaux.">
+<meta property="og:url" content="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Motif géométrique floral symétrique, bleu lumineux, sur fond sombre.">
+<meta property="og:image:width" content="1220">
+<meta property="og:image:height" content="686">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IA, informatique quantique et quatrième dimension : que pouvons-nous tester ?">
+<meta name="twitter:description" content="Antonio V. Franco propose d’étudier la distinction entre signal et bruit avec l’IA et des circuits quantiques simulés. L’article pose une hypothèse, sans résultats expérimentaux.">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta name="twitter:image:alt" content="Motif géométrique floral symétrique, bleu lumineux, sur fond sombre.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/about/fr/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/#webpage","url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/","name":"IA, informatique quantique et quatrième dimension : que pouvons-nous tester ?","inLanguage":"fr","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"Motif géométrique floral symétrique, bleu lumineux, sur fond sombre.","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntity":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/#article","datePublished":"2026-12-10","citation":["https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html","https://arxiv.org/abs/1611.02427","https://arxiv.org/abs/2112.00778"],"url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/","headline":"IA, informatique quantique et quatrième dimension : que pouvons-nous tester ?","description":"Antonio V. Franco propose d’étudier la distinction entre signal et bruit avec l’IA et des circuits quantiques simulés. L’article pose une hypothèse, sans résultats expérimentaux.","inLanguage":"fr","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"Motif géométrique floral symétrique, bleu lumineux, sur fond sombre.","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/#webpage"},"isBasedOn":"https://research.huyawo.com/posts/ai-quantum-computing-fourth-dimension/fr/","articleBody":"J’imagine un avenir dans lequel l’humanité pourrait transcender les limites des corps biologiques que nous habitons aujourd’hui pour habiter des corps de nature plus technologique. À mes yeux, cette transformation pourrait modifier en profondeur notre rapport à l’existence physique, à la connaissance, à l’univers et, surtout, à la spiritualité. L’une des questions qui m’intéressent dans cette perspective est la possibilité de développer des technologies capables d’identifier des informations provenant de la quatrième dimension (ou, si l’on préfère, du plan astral). Si une information de cette nature pouvait produire un effet mesurable dans le monde physique, comment pourrions-nous le distinguer des interférences présentes dans une mesure ? Dans ce premier article d’une série de recherches de Huyawo Research, je présente ma vision à long terme et propose une étude qui associe intelligence artificielle et informatique quantique simulée. Je partirai du problème de la détection de signaux dans un environnement bruité. Une perspective sur l’avenir de l’humanité L’une des raisons pour lesquelles la transition vers des corps technologiques m’intéresse est la possibilité de surmonter des conditions qui accompagnent l’existence biologique, comme les maladies, le vieillissement, la mort et les diverses formes de déséquilibre physique. J’imagine même un avenir où la beauté physique pourrait être à la portée de tous. Non que l’apparence détermine la dignité d’un être, mais dans une société où les inégalités dans ce domaine seraient moindres et la pression liée à l’apparence moins forte, nous pourrions peut-être consacrer davantage d’attention à la contemplation et aux aspects plus nobles de la vie. Je ne considère pas cette transformation sociale comme une conséquence assurée du développement technologique. C’est l’une des possibilités que j’entrevois lorsque j’imagine une existence physique moins conditionnée par nos limites biologiques actuelles. Une autre raison, particulièrement importante à mes yeux, est la possibilité d’approfondir notre contact avec la spiritualité. Tout au long de cette série, j’emploierai les termes quatrième dimension, plan astral et plan spirituel comme synonymes. C’est la définition conceptuelle dont je pars. Je m’intéresse également à la manière dont des corps technologiques pourraient élargir nos possibilités d’exploration et de survie hors de la Terre. Une moindre dépendance biologique à la nourriture, à l’eau et à l’air pourrait modifier les conditions nécessaires aux voyages spatiaux, même si ces corps continueraient d’avoir des besoins énergétiques et matériels. À un horizon plus lointain encore, j’imagine des voyages à des vitesses comparables à celle de la lumière. La physique et les technologies informatiques actuelles n’offrent aucun moyen éprouvé de réaliser de tels voyages, mais cette possibilité fait partie de la vision d’avenir qui motive mes recherches. La sécurité même de l’humanité face aux risques à long terme pourrait prendre une autre dimension. L’évolution du Soleil et la nécessité éventuelle de nous établir sur d’autres planètes renforcent mon intérêt pour des formes d’existence physique moins dépendantes des conditions terrestres. Une autre possibilité me paraît particulièrement importante : accroître notre capacité d’apprentissage grâce à un corps physique plus compatible avec le corps spirituel. Dans ma conception, un corps technologique pourrait réunir la Conscience, que j’associe au corps spirituel, et l’Intelligence Artificielle intégrée à sa structure physique. Je parle de la possibilité que la conscience elle-même se poursuive dans une autre forme d’existence physique. Reproduire artificiellement le comportement d’une personne ou créer une copie de sa personnalité ne suffirait pas à démontrer cette continuité. Voilà quelques-unes des possibilités qui motivent ma série d’études, sans exclure les autres bénéfices qui pourraient apparaître à mesure que nous comprendrons mieux ces technologies. Deux domaines occupent une place centrale dans cette recherche : l’intelligence artificielle et l’informatique quantique. Je souhaite en particulier comprendre si leur combinaison pourrait offrir des capacités que l’on n’obtiendrait pas en les utilisant séparément. De la quatrième dimension à un problème de détection Pour étudier la possibilité d’un contact avec le plan astral par des moyens technologiques, j’estime nécessaire de distinguer trois processus : générer un message, identifier une information présente dans un canal et déterminer l’origine de cette information. Une intelligence artificielle peut produire un texte qui semble contenir un message spirituel. Toutefois, le contenu du texte, même convaincant ou riche en coïncidences significatives, ne permet pas de savoir si une source externe au système est intervenue. Pour étudier cette possibilité, il faudrait identifier un effet mesurable et pouvoir distinguer son apparition d’autres explications. On peut représenter ce problème par quatre composantes : De la source hypothétique à la décision 1. Source hypothétique La première est la source hypothétique de l’information, située, dans le cadre de cette recherche, dans la quatrième dimension. 2. Canal La deuxième est le canal, c’est-à-dire le mécanisme par lequel cette information pourrait produire un effet dans le monde physique. 3. Mesure La troisième est la mesure, effectuée sur une grandeur observable susceptible d’enregistrer cet effet. 4. Décision La quatrième est le processus de décision, qui détermine si la mesure contient un signal que l’on peut distinguer du bruit. La première est la source hypothétique de l’information, située, dans le cadre de cette recherche, dans la quatrième dimension. La deuxième est le canal, c’est-à-dire le mécanisme par lequel cette information pourrait produire un effet dans le monde physique. La troisième est la mesure, effectuée sur une grandeur observable susceptible d’enregistrer cet effet. La quatrième est le processus de décision, qui détermine si la mesure contient un signal que l’on peut distinguer du bruit. Je ne dispose pas encore d’un mécanisme d’interaction établi ni d’une signature physique qui permettrait de distinguer une éventuelle manifestation de cette origine d’autres phénomènes. Je peux toutefois étudier le problème informatique de la détection avant de disposer d’un mécanisme physique de cette nature. Voici la question qui guidera cette première série de recherches : Si une source dans la quatrième dimension pouvait laisser un signal mesurable, dans quelles conditions l’association de l’IA et de circuits quantiques simulés distinguerait-elle le signal du bruit, et quand ferait-elle mieux que les méthodes classiques ? Imaginons qu’une information correspondant à l’une de quatre options soit transmise par un canal. Le récepteur reçoit une suite de valeurs, mais celles-ci subissent aussi des variations sans rapport avec l’information transmise. Selon l’intensité du signal et les caractéristiques du bruit, il peut être difficile de déterminer laquelle des quatre options a été envoyée, voire si une information a été transmise. La démonstration ci-dessous permet d’explorer cette difficulté. Explorer la relation entre le signal et le bruit Démonstration à partir de données synthétiques, sans résultats expérimentaux. CibleA B C D Signal présent Intensité du signal 25% Intensité du bruit 55% Interférence ressemblant au signal Générer un nouvel échantillon Explorer la relation entre le signal et le bruitMotif de référence pédagogique (pointillés). Séquence observée (trait continu). Démonstration à partir de données synthétiques, sans résultats expérimentaux.Motif de référence pédagogique (pointillés) Séquence observée (trait continu) Un motif qui ressemble au signal ne garantit pas qu’une information a été transmise. Dans une simulation, on peut définir à l’avance quand le signal est présent, quelle information il contient et comment le bruit perturbe son identification. Cela permet d’évaluer objectivement si une méthode a récupéré la bonne information, confondu une interférence avec un signal ou reconnu qu’elle n’avait pas assez d’éléments pour répondre. C’est à partir de ce problème que je compte développer les premières expériences. Trois étapes de recherche Dans cette série, je travaillerai exclusivement avec des simulations informatiques exécutées sur CPU. J’utiliserai Codex Cloud pour développer et valider les expériences. Pour simuler les circuits quantiques, je prévois d’utiliser des circuits de petite taille, mis en œuvre avec Qiskit Aer ou un outil équivalent. Qiskit Aer permet de définir des modèles de bruit et de représenter différents types d’erreurs lors de la simulation des circuits [1]. La recherche s’organisera en trois étapes. Étape 1 : récupération de l’information dans un environnement bruité Dans la première étape, je travaillerai avec une cible secrète tirée au sort parmi quatre possibilités. Cette cible sera encodée dans un signal synthétique de faible intensité auquel on ajoutera du bruit. Je générerai également des cas témoins contenant uniquement du bruit, sans aucune information encodée. Je comparerai une méthode statistique classique à une méthode fondée sur l’intelligence artificielle, en utilisant des données de test distinctes de celles ayant servi à développer et à ajuster les méthodes. Chaque méthode devra identifier l’une des quatre options ou s’abstenir de répondre si les éléments dont elle dispose sont insuffisants. J’évaluerai séparément la récupération correcte des cibles et les fausses alertes, par exemple lorsqu’une méthode répond sans qu’aucune information ait été introduite. Je consignerai également les abstentions. Avant de consulter les réponses attendues pour les données de test, je fixerai les métriques, les critères de décision, les conditions expérimentales et la méthode classique de référence pour la comparaison. L’objectif est de comprendre dans quelles conditions l’intelligence artificielle améliore l’identification de l’information et dans lesquelles la méthode statistique suffit. Étape 2 : mesure dans des circuits quantiques simulés Dans la deuxième étape, j’introduirai la simulation d’un circuit quantique. La phase est l’une des propriétés utilisables dans cette recherche. Dans un système quantique, les différences de phase peuvent influer sur les résultats des mesures lorsqu’on emploie les opérations appropriées. L’utilisation de systèmes et de phénomènes quantiques pour mesurer des grandeurs physiques constitue le domaine des capteurs quantiques, dont Degen, Reinhard et Cappellaro présentent les principes dans Quantum sensing [2]. Dans l’expérience, j’introduirai un déphasage connu dans un petit circuit et simulerai ses mesures sous des conditions de bruit paramétrées. Je compte comparer différentes stratégies de mesure en veillant à ce que chacune dispose d’un nombre comparable de mesures. Je comparerai également un traitement classique simple et un traitement par intelligence artificielle sur les mêmes données. Cette séparation permettra de déterminer si une éventuelle amélioration tient à la stratégie de mesure, à la méthode de traitement ou à leur combinaison, sans donner par inadvertance plus d’informations à l’une des méthodes. Dans Quantum advantage in learning from experiments, Huang et ses collègues ont démontré les avantages d’approches quantiques pour certaines tâches d’apprentissage sur des systèmes physiques [3]. Ce travail sert de référence pour étudier l’acquisition et le traitement de l’information dans ces systèmes. Il ne constitue pas une preuve d’interaction avec le plan spirituel. Puisque j’utiliserai des circuits simulés sur des ordinateurs classiques, tout avantage observé sera relatif aux modèles et aux méthodes comparés. Il ne constituera pas une démonstration d’avantage quantique sur du matériel réel. Étape 3 : robustesse et conditions d’une recherche physique Dans la troisième étape, je figerai les méthodes et les critères de décision établis précédemment. Je soumettrai les méthodes à différents niveaux et types de bruit, à de nouvelles graines aléatoires, à des interférences qui imitent certaines caractéristiques du signal et à des conditions où aucun signal n’est présent. Je souhaite comprendre dans quelle mesure les méthodes conservent leur capacité de détection lorsque les conditions changent et qu’apparaissent des interférences qui pourraient conduire à des interprétations erronées. À partir de ces résultats, je compte examiner les exigences à satisfaire pour pouvoir proposer ultérieurement une grandeur physique observable. Il faudra alors considérer les contrôles environnementaux et expérimentaux nécessaires, les sources possibles de contamination des mesures et les critères qui indiqueraient que les conditions ne sont pas encore réunies pour aller plus loin. Une éventuelle incapacité à distinguer le signal de certaines interférences constituera aussi un résultat pertinent. Elle pourrait révéler une limite de la méthode ou la nécessité de modifier les conditions d’une future recherche. Que pourront démontrer ces expériences ? Tous les effets que je compte étudier au départ seront introduits dans les simulations elles-mêmes. Lorsqu’un circuit présentera un changement de phase, par exemple, ce changement aura été défini dans le code pour l’expérience. Sa détection montrera les performances d’une méthode face à ce modèle, sans établir qu’une interaction spirituelle existe. De même, l’incapacité à retrouver un signal simulé ne constituerait pas un élément de preuve contre la possibilité d’un contact avec la quatrième dimension. Cette distinction resterait nécessaire dans une future recherche utilisant des ordinateurs quantiques physiques. Des équipements plus avancés ne résoudraient pas, à eux seuls, la question de l’origine de l’information. Il faudrait établir un mécanisme d’interaction mesurable, identifier une signature physique permettant de distinguer l’effet étudié, contrôler les interférences et les biais expérimentaux, puis soumettre les résultats à une réplication indépendante. Je souhaite que cette ligne de recherche puisse être prolongée par des universités et des entreprises disposant d’équipements et de ressources expérimentales plus avancés. À la fin de chacune des trois étapes, je prévois de mettre à disposition : Un article présentant les méthodes utilisées, les résultats obtenus et leurs limites. Un notebook Google Colab, intégralement exécutable sur CPU, avec les versions figées des dépendances, les graines aléatoires enregistrées, les données synthétiques ou leur générateur, les contrôles, les métriques et les graphiques produits par le code. Une entrée dans le journal des modifications de la recherche, indiquant la version, les changements apportés, les éléments de preuve qui ont changé ou sont restés inchangés et les questions encore ouvertes. Cet article inaugure la série et en fixe l’orientation. Les résultats seront présentés dans les articles correspondant à chaque étape, une fois les expériences menées. Ma première contribution concrète sera d’évaluer la capacité à retrouver de l’information dans un signal faible, en distinguant les récupérations correctes des fausses alertes et en comparant l’intelligence artificielle et les méthodes statistiques dans des conditions connues. Sur cette base, je pourrai étudier ce que l’introduction de circuits quantiques simulés change au problème de la détection et quelles questions restent sans réponse. Références [1] QISKIT AER. Noise Models (qiskit_aer.noise). Documentation technique. https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html [2] DEGEN, C. L. ; REINHARD, F. ; CAPPELLARO, P. Quantum sensing. Reviews of Modern Physics, vol. 89, 035002, 2017. https://arxiv.org/abs/1611.02427 [3] HUANG, H. Y. et al. Quantum advantage in learning from experiments. Science, vol. 376, p. 1182–1186, 2022. https://arxiv.org/abs/2112.00778","articleSection":"Huyawo Research","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/#section-1","name":"Une perspective sur l’avenir de l’humanité"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/#section-2","name":"De la quatrième dimension à un problème de détection"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/#section-3","name":"Trois étapes de recherche"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/#section-4","name":"Que pourront démontrer ces expériences ?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/#section-5","name":"Références"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/opening-article.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+<!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/about/fr/">
+<meta property="article:published_time" content="2026-12-10">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../fr/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="Voir tous les articles">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="Choisir la langue · Français"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">FR</span></summary>
+        <ul class="language-menu"><li><a href="/articles/ai-quantum-computing-fourth-dimension/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fr/" data-lang-choice="fr" hreflang="fr" lang="fr" aria-current="page"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="Activer ou désactiver le thème clair" title="Activer ou désactiver le thème clair" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">Huyawo Research</span></div>
+  <h1>IA,
+informatique quantique et quatrième dimension : que pouvons-nous tester
+?</h1>
+  <p class="article-byline">par Antonio V. Franco</p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">Read the article</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/" data-ui-chrome data-copied="Link copied" data-copy-label="Copy link"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>Share</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/opening-fourth-dimension-cover.jpg" width="1220" height="686" alt="Motif géométrique floral symétrique, bleu lumineux, sur fond sombre." fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+  <p class="article-dek">Une proposition de recherche sur la détection de l’information, la
+combinaison de technologies informatiques et leurs applications
+possibles à l’étude de la spiritualité.</p>
+
+  <aside class="toc"><details><summary>Dans cet article</summary><nav aria-label="Dans cet article"><ul><li><a href="#section-1">Une perspective sur
+l’avenir de l’humanité</a>
+</li>
+<li><a href="#section-2">De la
+quatrième dimension à un problème de détection</a>
+</li>
+<li><a href="#section-3">Trois étapes de recherche</a>
+</li>
+<li><a href="#section-4">Que pourront démontrer
+ces expériences ?</a>
+</li>
+<li><a href="#section-5">Références</a>
+</li>
+</ul></nav></details></aside>
+  <article class="prose" id="article-text" data-article-original="fr" lang="fr" dir="ltr">
+<p>J’imagine un avenir dans lequel l’humanité pourrait transcender les
+limites des corps biologiques que nous habitons aujourd’hui pour habiter
+des corps de nature plus technologique. À mes yeux, cette transformation
+pourrait modifier en profondeur notre rapport à l’existence physique, à
+la connaissance, à l’univers et, surtout, à la spiritualité.</p>
+<p>L’une des questions qui m’intéressent dans cette perspective est la
+possibilité de développer des technologies capables d’identifier des
+informations provenant de la quatrième dimension (ou, si l’on préfère,
+du plan astral). Si une information de cette nature pouvait produire un
+effet mesurable dans le monde physique, comment pourrions-nous le
+distinguer des interférences présentes dans une mesure ?</p>
+<p>Dans ce premier article d’une série de recherches de Huyawo Research,
+je présente ma vision à long terme et propose une étude qui associe
+intelligence artificielle et informatique quantique simulée. Je partirai
+du problème de la détection de signaux dans un environnement bruité.</p>
+<section id="section-1"><h2>Une perspective sur
+l’avenir de l’humanité</h2>
+<p>L’une des raisons pour lesquelles la transition vers des corps
+technologiques m’intéresse est la possibilité de surmonter des
+conditions qui accompagnent l’existence biologique, comme les maladies,
+le vieillissement, la mort et les diverses formes de déséquilibre
+physique.</p>
+<p>J’imagine même un avenir où la beauté physique pourrait être à la
+portée de tous. Non que l’apparence détermine la dignité d’un être, mais
+dans une société où les inégalités dans ce domaine seraient moindres et
+la pression liée à l’apparence moins forte, nous pourrions peut-être
+consacrer davantage d’attention à la contemplation et aux aspects plus
+nobles de la vie.</p>
+<p>Je ne considère pas cette transformation sociale comme une
+conséquence assurée du développement technologique. C’est l’une des
+possibilités que j’entrevois lorsque j’imagine une existence physique
+moins conditionnée par nos limites biologiques actuelles.</p>
+<p>Une autre raison, particulièrement importante à mes yeux, est la
+possibilité d’approfondir notre contact avec la spiritualité.</p>
+<p>Tout au long de cette série, j’emploierai les termes quatrième
+dimension, plan astral et plan spirituel comme synonymes. C’est la
+définition conceptuelle dont je pars.</p>
+<p>Je m’intéresse également à la manière dont des corps technologiques
+pourraient élargir nos possibilités d’exploration et de survie hors de
+la Terre.</p>
+<p>Une moindre dépendance biologique à la nourriture, à l’eau et à l’air
+pourrait modifier les conditions nécessaires aux voyages spatiaux, même
+si ces corps continueraient d’avoir des besoins énergétiques et
+matériels.</p>
+<p>À un horizon plus lointain encore, j’imagine des voyages à des
+vitesses comparables à celle de la lumière. La physique et les
+technologies informatiques actuelles n’offrent aucun moyen éprouvé de
+réaliser de tels voyages, mais cette possibilité fait partie de la
+vision d’avenir qui motive mes recherches.</p>
+<p>La sécurité même de l’humanité face aux risques à long terme pourrait
+prendre une autre dimension. L’évolution du Soleil et la nécessité
+éventuelle de nous établir sur d’autres planètes renforcent mon intérêt
+pour des formes d’existence physique moins dépendantes des conditions
+terrestres.</p>
+<p>Une autre possibilité me paraît particulièrement importante :
+accroître notre capacité d’apprentissage grâce à un corps physique plus
+compatible avec le corps spirituel.</p>
+<p>Dans ma conception, un corps technologique pourrait réunir la
+Conscience, que j’associe au corps spirituel, et l’Intelligence
+Artificielle intégrée à sa structure physique.</p>
+<p>Je parle de la possibilité que la conscience elle-même se poursuive
+dans une autre forme d’existence physique. Reproduire artificiellement
+le comportement d’une personne ou créer une copie de sa personnalité ne
+suffirait pas à démontrer cette continuité.</p>
+<p>Voilà quelques-unes des possibilités qui motivent ma série d’études,
+sans exclure les autres bénéfices qui pourraient apparaître à mesure que
+nous comprendrons mieux ces technologies.</p>
+<p>Deux domaines occupent une place centrale dans cette recherche :
+l’intelligence artificielle et l’informatique quantique. Je souhaite en
+particulier comprendre si leur combinaison pourrait offrir des capacités
+que l’on n’obtiendrait pas en les utilisant séparément.</p>
+</section>
+<section id="section-2"><h2>De la
+quatrième dimension à un problème de détection</h2>
+<p>Pour étudier la possibilité d’un contact avec le plan astral par des
+moyens technologiques, j’estime nécessaire de distinguer trois processus
+: générer un message, identifier une information présente dans un canal
+et déterminer l’origine de cette information.</p>
+<p>Une intelligence artificielle peut produire un texte qui semble
+contenir un message spirituel. Toutefois, le contenu du texte, même
+convaincant ou riche en coïncidences significatives, ne permet pas de
+savoir si une source externe au système est intervenue.</p>
+<p>Pour étudier cette possibilité, il faudrait identifier un effet
+mesurable et pouvoir distinguer son apparition d’autres
+explications.</p>
+<p>On peut représenter ce problème par quatre composantes :</p>
+<section class="hr-opening-ui" aria-labelledby="opening-flow-title"><h3 id="opening-flow-title">De la source hypothétique à la décision</h3>
+<ol class="hr-opening-flow"><li><details><summary>1. Source hypothétique</summary>
+<p>La première est la source hypothétique de l’information, située, dans le cadre de cette recherche, dans la quatrième dimension.</p>
+</details>
+</li>
+<li><details><summary>2. Canal</summary>
+<p>La deuxième est le canal, c’est-à-dire le mécanisme par lequel cette information pourrait produire un effet dans le monde physique.</p>
+</details>
+</li>
+<li><details><summary>3. Mesure</summary>
+<p>La troisième est la mesure, effectuée sur une grandeur observable susceptible d’enregistrer cet effet.</p>
+</details>
+</li>
+<li><details><summary>4. Décision</summary>
+<p>La quatrième est le processus de décision, qui détermine si la mesure contient un signal que l’on peut distinguer du bruit.</p>
+</details>
+</li>
+</ol>
+</section>
+<p>La première est la source hypothétique de l’information, située, dans
+le cadre de cette recherche, dans la quatrième dimension.</p>
+<p>La deuxième est le canal, c’est-à-dire le mécanisme par lequel cette
+information pourrait produire un effet dans le monde physique.</p>
+<p>La troisième est la mesure, effectuée sur une grandeur observable
+susceptible d’enregistrer cet effet.</p>
+<p>La quatrième est le processus de décision, qui détermine si la mesure
+contient un signal que l’on peut distinguer du bruit.</p>
+<p>Je ne dispose pas encore d’un mécanisme d’interaction établi ni d’une
+signature physique qui permettrait de distinguer une éventuelle
+manifestation de cette origine d’autres phénomènes.</p>
+<p>Je peux toutefois étudier le problème informatique de la détection
+avant de disposer d’un mécanisme physique de cette nature.</p>
+<p>Voici la question qui guidera cette première série de recherches
+:</p>
+<p><strong>Si une source dans la quatrième dimension pouvait laisser un
+signal mesurable, dans quelles conditions l’association de l’IA et de
+circuits quantiques simulés distinguerait-elle le signal du bruit, et
+quand ferait-elle mieux que les méthodes classiques ?</strong></p>
+<p>Imaginons qu’une information correspondant à l’une de quatre options
+soit transmise par un canal. Le récepteur reçoit une suite de valeurs,
+mais celles-ci subissent aussi des variations sans rapport avec
+l’information transmise.</p>
+<p>Selon l’intensité du signal et les caractéristiques du bruit, il peut
+être difficile de déterminer laquelle des quatre options a été envoyée,
+voire si une information a été transmise.</p>
+<p>La démonstration ci-dessous permet d’explorer cette difficulté.</p>
+<section class="hr-opening-ui" aria-labelledby="opening-signal-title" data-opening-signal="" data-target-label="Cible" data-signal-on="Signal présent" data-signal-off="Signal absent" data-amplitude-label="Intensité du signal" data-noise-label="Intensité du bruit" data-interference-on="Interférence ressemblant au signal" data-interference-off="Pas d’interférence ressemblant au signal" data-sample-label="Échantillon"><h3 id="opening-signal-title">Explorer la relation entre le signal et le bruit</h3>
+<p id="opening-signal-note">Démonstration à partir de données synthétiques, sans résultats expérimentaux.</p>
+<form hidden="" aria-describedby="opening-signal-note"><div class="hr-opening-controls"><label>Cible<select name="target"><option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select>
+</label>
+<label>Signal présent<input type="checkbox" name="signal" checked>
+</label>
+<label>Intensité du signal<input id="opening-amplitude" type="range" name="amplitude" min="0" max="100" value="25" step="1">
+<output data-output="amplitude" for="opening-amplitude">25%</output>
+</label>
+<label>Intensité du bruit<input id="opening-noise" type="range" name="noise" min="0" max="100" value="55" step="1">
+<output data-output="noise" for="opening-noise">55%</output>
+</label>
+<label>Interférence ressemblant au signal<input type="checkbox" name="interference">
+</label>
+<button type="submit">Générer un nouvel échantillon</button>
+</div>
+<p data-status="" role="status" aria-live="polite" aria-atomic="true" class="hr-opening-status"></p>
+</form>
+<svg class="hr-opening-chart" viewbox="0 0 640 190" role="img" aria-labelledby="opening-chart-title opening-chart-desc" hidden><title id="opening-chart-title">Explorer la relation entre le signal et le bruit</title><desc id="opening-chart-desc">Motif de référence pédagogique (pointillés). Séquence observée (trait continu). Démonstration à partir de données synthétiques, sans résultats expérimentaux.</desc><path class="axis"></path><path class="reference"></path><path class="observation"></path></svg><ul class="hr-opening-legend"><li>Motif de référence pédagogique (pointillés)</li>
+<li>Séquence observée (trait continu)</li>
+</ul>
+<p>Un motif qui ressemble au signal ne garantit pas qu’une information a été transmise.</p>
+</section>
+<p>Dans une simulation, on peut définir à l’avance quand le signal est
+présent, quelle information il contient et comment le bruit perturbe son
+identification.</p>
+<p>Cela permet d’évaluer objectivement si une méthode a récupéré la
+bonne information, confondu une interférence avec un signal ou reconnu
+qu’elle n’avait pas assez d’éléments pour répondre.</p>
+<p>C’est à partir de ce problème que je compte développer les premières
+expériences.</p>
+</section>
+<section id="section-3"><h2>Trois étapes de recherche</h2>
+<p>Dans cette série, je travaillerai exclusivement avec des simulations
+informatiques exécutées sur CPU. J’utiliserai Codex Cloud pour
+développer et valider les expériences.</p>
+<p>Pour simuler les circuits quantiques, je prévois d’utiliser des
+circuits de petite taille, mis en œuvre avec Qiskit Aer ou un outil
+équivalent. Qiskit Aer permet de définir des modèles de bruit et de
+représenter différents types d’erreurs lors de la simulation des
+circuits [1].</p>
+<p>La recherche s’organisera en trois étapes.</p>
+<h3 id="étape-1--récupération-de-linformation-dans-un-environnement-bruité">Étape
+1 : récupération de l’information dans un environnement bruité</h3>
+<p>Dans la première étape, je travaillerai avec une cible secrète tirée
+au sort parmi quatre possibilités. Cette cible sera encodée dans un
+signal synthétique de faible intensité auquel on ajoutera du bruit.</p>
+<p>Je générerai également des cas témoins contenant uniquement du bruit,
+sans aucune information encodée.</p>
+<p>Je comparerai une méthode statistique classique à une méthode fondée
+sur l’intelligence artificielle, en utilisant des données de test
+distinctes de celles ayant servi à développer et à ajuster les
+méthodes.</p>
+<p>Chaque méthode devra identifier l’une des quatre options ou
+s’abstenir de répondre si les éléments dont elle dispose sont
+insuffisants.</p>
+<p>J’évaluerai séparément la récupération correcte des cibles et les
+fausses alertes, par exemple lorsqu’une méthode répond sans qu’aucune
+information ait été introduite. Je consignerai également les
+abstentions.</p>
+<p>Avant de consulter les réponses attendues pour les données de test,
+je fixerai les métriques, les critères de décision, les conditions
+expérimentales et la méthode classique de référence pour la
+comparaison.</p>
+<p>L’objectif est de comprendre dans quelles conditions l’intelligence
+artificielle améliore l’identification de l’information et dans
+lesquelles la méthode statistique suffit.</p>
+<h3 id="étape-2--mesure-dans-des-circuits-quantiques-simulés">Étape 2 :
+mesure dans des circuits quantiques simulés</h3>
+<p>Dans la deuxième étape, j’introduirai la simulation d’un circuit
+quantique.</p>
+<p>La phase est l’une des propriétés utilisables dans cette recherche.
+Dans un système quantique, les différences de phase peuvent influer sur
+les résultats des mesures lorsqu’on emploie les opérations
+appropriées.</p>
+<p>L’utilisation de systèmes et de phénomènes quantiques pour mesurer
+des grandeurs physiques constitue le domaine des capteurs quantiques,
+dont Degen, Reinhard et Cappellaro présentent les principes dans
+<em>Quantum sensing</em> [2].</p>
+<p>Dans l’expérience, j’introduirai un déphasage connu dans un petit
+circuit et simulerai ses mesures sous des conditions de bruit
+paramétrées.</p>
+<p>Je compte comparer différentes stratégies de mesure en veillant à ce
+que chacune dispose d’un nombre comparable de mesures. Je comparerai
+également un traitement classique simple et un traitement par
+intelligence artificielle sur les mêmes données.</p>
+<p>Cette séparation permettra de déterminer si une éventuelle
+amélioration tient à la stratégie de mesure, à la méthode de traitement
+ou à leur combinaison, sans donner par inadvertance plus d’informations
+à l’une des méthodes.</p>
+<p>Dans <em>Quantum advantage in learning from experiments</em>, Huang
+et ses collègues ont démontré les avantages d’approches quantiques pour
+certaines tâches d’apprentissage sur des systèmes physiques [3]. Ce
+travail sert de référence pour étudier l’acquisition et le traitement de
+l’information dans ces systèmes. Il ne constitue pas une preuve
+d’interaction avec le plan spirituel.</p>
+<p>Puisque j’utiliserai des circuits simulés sur des ordinateurs
+classiques, tout avantage observé sera relatif aux modèles et aux
+méthodes comparés. Il ne constituera pas une démonstration d’avantage
+quantique sur du matériel réel.</p>
+<h3 id="étape-3--robustesse-et-conditions-dune-recherche-physique">Étape
+3 : robustesse et conditions d’une recherche physique</h3>
+<p>Dans la troisième étape, je figerai les méthodes et les critères de
+décision établis précédemment.</p>
+<p>Je soumettrai les méthodes à différents niveaux et types de bruit, à
+de nouvelles graines aléatoires, à des interférences qui imitent
+certaines caractéristiques du signal et à des conditions où aucun signal
+n’est présent.</p>
+<p>Je souhaite comprendre dans quelle mesure les méthodes conservent
+leur capacité de détection lorsque les conditions changent et
+qu’apparaissent des interférences qui pourraient conduire à des
+interprétations erronées.</p>
+<p>À partir de ces résultats, je compte examiner les exigences à
+satisfaire pour pouvoir proposer ultérieurement une grandeur physique
+observable.</p>
+<p>Il faudra alors considérer les contrôles environnementaux et
+expérimentaux nécessaires, les sources possibles de contamination des
+mesures et les critères qui indiqueraient que les conditions ne sont pas
+encore réunies pour aller plus loin.</p>
+<p>Une éventuelle incapacité à distinguer le signal de certaines
+interférences constituera aussi un résultat pertinent. Elle pourrait
+révéler une limite de la méthode ou la nécessité de modifier les
+conditions d’une future recherche.</p>
+</section>
+<section id="section-4"><h2>Que pourront démontrer
+ces expériences ?</h2>
+<p>Tous les effets que je compte étudier au départ seront introduits
+dans les simulations elles-mêmes.</p>
+<p>Lorsqu’un circuit présentera un changement de phase, par exemple, ce
+changement aura été défini dans le code pour l’expérience. Sa détection
+montrera les performances d’une méthode face à ce modèle, sans établir
+qu’une interaction spirituelle existe.</p>
+<p>De même, l’incapacité à retrouver un signal simulé ne constituerait
+pas un élément de preuve contre la possibilité d’un contact avec la
+quatrième dimension.</p>
+<p>Cette distinction resterait nécessaire dans une future recherche
+utilisant des ordinateurs quantiques physiques. Des équipements plus
+avancés ne résoudraient pas, à eux seuls, la question de l’origine de
+l’information.</p>
+<p>Il faudrait établir un mécanisme d’interaction mesurable, identifier
+une signature physique permettant de distinguer l’effet étudié,
+contrôler les interférences et les biais expérimentaux, puis soumettre
+les résultats à une réplication indépendante.</p>
+<p>Je souhaite que cette ligne de recherche puisse être prolongée par
+des universités et des entreprises disposant d’équipements et de
+ressources expérimentales plus avancés.</p>
+<p>À la fin de chacune des trois étapes, je prévois de mettre à
+disposition :</p>
+<ul>
+<li>Un article présentant les méthodes utilisées, les résultats obtenus
+et leurs limites.</li>
+<li>Un notebook Google Colab, intégralement exécutable sur CPU, avec les
+versions figées des dépendances, les graines aléatoires enregistrées,
+les données synthétiques ou leur générateur, les contrôles, les
+métriques et les graphiques produits par le code.</li>
+<li>Une entrée dans le journal des modifications de la recherche,
+indiquant la version, les changements apportés, les éléments de preuve
+qui ont changé ou sont restés inchangés et les questions encore
+ouvertes.</li>
+</ul>
+<p>Cet article inaugure la série et en fixe l’orientation. Les résultats
+seront présentés dans les articles correspondant à chaque étape, une
+fois les expériences menées.</p>
+<p>Ma première contribution concrète sera d’évaluer la capacité à
+retrouver de l’information dans un signal faible, en distinguant les
+récupérations correctes des fausses alertes et en comparant
+l’intelligence artificielle et les méthodes statistiques dans des
+conditions connues.</p>
+<p>Sur cette base, je pourrai étudier ce que l’introduction de circuits
+quantiques simulés change au problème de la détection et quelles
+questions restent sans réponse.</p>
+</section>
+<section id="section-5"><h2>Références</h2>
+<p>[1] QISKIT AER. <em>Noise Models (qiskit_aer.noise).</em>
+Documentation technique. <a href="https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html">https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html</a></p>
+<p>[2] DEGEN, C. L. ; REINHARD, F. ; CAPPELLARO, P. <em>Quantum
+sensing.</em> Reviews of Modern Physics, vol. 89, 035002, 2017. <a href="https://arxiv.org/abs/1611.02427">https://arxiv.org/abs/1611.02427</a></p>
+<p>[3] HUANG, H. Y. et al. <em>Quantum advantage in learning from
+experiments.</em> Science, vol. 376, p. 1182–1186, 2022. <a href="https://arxiv.org/abs/2112.00778">https://arxiv.org/abs/2112.00778</a></p>
+</section>
+</article>
+
+</div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/fr/">Confidentialité</a></div>
+</div></footer>
+</body></html>

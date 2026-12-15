@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="tr" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Yapay zekâ, kuantum hesaplama ve dördüncü boyut: Neyi test edebiliriz? | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-home-1">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/quantum-4d-article-widgets.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" as="image" href="/assets/opening-fourth-dimension-cover.jpg">
+<link rel="canonical" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/tr/index.xml">
+<meta name="description" content="Yapay zekâ ve kuantum devresi simülasyonlarıyla sinyali gürültüden ayırmayı inceleyen bir araştırma önerisi. Makale deney sonuçlarını değil, bir hipotezi sunuyor.">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="Huyawo Research">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Yapay zekâ, kuantum hesaplama ve dördüncü boyut: Neyi test edebiliriz?">
+<meta property="og:description" content="Yapay zekâ ve kuantum devresi simülasyonlarıyla sinyali gürültüden ayırmayı inceleyen bir araştırma önerisi. Makale deney sonuçlarını değil, bir hipotezi sunuyor.">
+<meta property="og:url" content="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Koyu zemin üzerinde parlak mavi, simetrik ve çiçek biçimli geometrik motif.">
+<meta property="og:image:width" content="1220">
+<meta property="og:image:height" content="686">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yapay zekâ, kuantum hesaplama ve dördüncü boyut: Neyi test edebiliriz?">
+<meta name="twitter:description" content="Yapay zekâ ve kuantum devresi simülasyonlarıyla sinyali gürültüden ayırmayı inceleyen bir araştırma önerisi. Makale deney sonuçlarını değil, bir hipotezi sunuyor.">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg">
+<meta name="twitter:image:alt" content="Koyu zemin üzerinde parlak mavi, simetrik ve çiçek biçimli geometrik motif.">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/en/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/#webpage","url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/","name":"Yapay zekâ, kuantum hesaplama ve dördüncü boyut: Neyi test edebiliriz?","inLanguage":"tr","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"Koyu zemin üzerinde parlak mavi, simetrik ve çiçek biçimli geometrik motif.","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntity":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/#article","datePublished":"2026-12-10","citation":["https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html","https://arxiv.org/abs/1611.02427","https://arxiv.org/abs/2112.00778"],"url":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/","headline":"Yapay zekâ, kuantum hesaplama ve dördüncü boyut: Neyi test edebiliriz?","description":"Yapay zekâ ve kuantum devresi simülasyonlarıyla sinyali gürültüden ayırmayı inceleyen bir araştırma önerisi. Makale deney sonuçlarını değil, bir hipotezi sunuyor.","inLanguage":"tr","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg","caption":"Koyu zemin üzerinde parlak mavi, simetrik ve çiçek biçimli geometrik motif.","width":1220,"height":686,"contentUrl":"https://antoniovfranco.com/assets/opening-fourth-dimension-cover.jpg"},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/#webpage"},"isBasedOn":"https://research.huyawo.com/posts/ai-quantum-computing-fourth-dimension/tr/","articleBody":"İnsanlığın bugün içinde yaşadığımız biyolojik bedenlerin sınırlarını aşarak daha teknolojik nitelikte bedenlerde yaşayabileceği bir gelecek hayal ediyorum. Bana göre bu dönüşüm, fiziksel varoluşla, bilgiyle, evrenle ve özellikle maneviyatla ilişkimizi kökten değiştirebilir. Bu ufukta beni ilgilendiren sorulardan biri, dördüncü boyuttan, başka bir deyişle astral düzlemden gelen bilgiyi tanıyabilecek teknolojilerin geliştirilip geliştirilemeyeceği. Böyle bir bilgi fiziksel dünyada ölçülebilir bir etki yaratabilseydi, bu etkiyi ölçümdeki girişimlerden nasıl ayırabilirdik? Huyawo Research araştırma dizisinin bu ilk yazısında uzun vadeli görüşümü ortaya koyuyor ve gürültülü ortamlarda sinyal tespiti sorunundan başlayarak yapay zekâyı kuantum hesaplama simülasyonlarıyla birleştiren bir araştırma öneriyorum. İnsanlığın geleceğine bir bakış Teknolojik bedenlere geçişle ilgilenmemin bir nedeni, hastalık, yaşlanma, ölüm ve fiziksel uyumsuzluğun farklı biçimleri gibi biyolojik varoluşa eşlik eden koşulların aşılabilme ihtimali. Fiziksel güzelliğin herkes için ulaşılabilir olduğu bir gelecek de hayal ediyorum. Görünüş bir varlığın onurunu belirlediği için değil; bu konudaki eşitsizliğin ve görünüşe ilişkin baskının azaldığı bir toplumda belki de hayatın daha yüce yönlerini düşünmeye ve onlara değer vermeye daha çok yer ayırabiliriz. Bu toplumsal dönüşümü teknolojik gelişmenin garantili bir sonucu olarak görmüyorum. Bugünkü biyolojik sınırlarla daha az belirlenen bir fiziksel varoluşu düşündüğümde gördüğüm olasılıklardan biri bu. Benim için özellikle önemli bir başka neden, maneviyatla temasımızı derinleştirme olasılığı. Bu dizi boyunca dördüncü boyut, astral düzlem ve ruhsal düzlem terimlerini eş anlamlı kullanacağım. Yola çıktığım kavramsal tanım bu. Teknolojik bedenlerin Dünya dışındaki keşif ve hayatta kalma olanaklarımızı nasıl genişletebileceğini düşünmek de ilgimi çekiyor. Gıdaya, suya ve havaya biyolojik bağımlılığın azalması uzay yolculuğunun gerektirdiği koşulları değiştirebilir. Yine de böyle bedenlerin enerjiye ve malzemeye ihtiyacı olurdu. Daha uzak bir gelecekte ışık hızına yakın hızlarda yolculuk olasılığını hayal ediyorum. Bugünkü fizik ve hesaplama teknolojileri bu yolculukları gerçekleştirmenin kanıtlanmış bir yolunu sunmasa da bu olasılığı araştırmalarımı harekete geçiren gelecek görüşünün bir parçası olarak değerlendiriyorum. Uzun vadeli riskler karşısında insanlığın güvenliği bile yeni bir boyut kazanabilir. Güneş'in evrimi ve bir gün başka gezegenlerde varlığımızı sürdürme gereği, Dünya koşullarına daha az bağımlı fiziksel varoluş biçimlerine ilgimi artırıyor. Özellikle önemli bulduğum bir başka olasılık da ruhsal bedenle daha uyumlu bir fiziksel beden sayesinde öğrenme kapasitemizi genişletebilmemiz. Benim tasavvurumda teknolojik bir beden, ruhsal bedenle ilişkilendirdiğim Bilinci ve kendi fiziksel yapısına yerleştirilmiş Yapay Zekâyı bir araya getirebilir. Burada sözünü ettiğim şey, bilincin kendisinin başka bir fiziksel varoluş biçiminde devam edebilmesi. Bir insanın davranışını yapay olarak yeniden üretmek ya da kişiliğinin kopyasını oluşturmak, tek başına bu sürekliliği göstermez. Bunlar çalışma dizime yön veren olasılıklardan bazıları. Bu teknolojileri daha iyi anladıkça başka yararların ortaya çıkması da mümkün. Araştırmanın merkezinde iki alan var: yapay zekâ ve kuantum hesaplama. Özellikle bu ikisinin bir araya gelmesinin, tek başlarına sunmadıkları yetenekler sağlayıp sağlayamayacağını anlamak istiyorum. Dördüncü boyuttan bir tespit problemine Astral düzlemle teknolojik yollarla temas olasılığını incelemek için üç süreci ayırmak gerektiğini düşünüyorum: bir mesaj üretmek, kanalda bulunan bilgiyi tespit etmek ve bu bilginin kaynağını belirlemek. Yapay zekâ, ruhsal bir mesaj içeriyormuş gibi görünen bir yazı üretebilir. Ancak metin ne kadar ikna edici olursa olsun veya ne kadar anlamlı rastlantılar içerirse içersin, sistem dışı bir kaynağın rol oynayıp oynamadığını ortaya koyamaz. Bu olasılığı araştırmak için ölçülebilir ve başka açıklamalardan ayırt edilebilir bir etki belirlemek gerekir. Sorunu dört bileşenle gösterebiliriz: Varsayımsal kaynaktan karara 1. Varsayımsal kaynak İlk bileşen bilginin varsayımsal kaynağıdır. Bu araştırma bağlamında kaynak dördüncü boyutta bulunurdu. 2. Kanal İkincisi, söz konusu bilginin fiziksel dünyada bir etki yaratmasını sağlayabilecek mekanizma, yani kanaldır. 3. Ölçüm Üçüncüsü, bu etkiyi kaydedebilecek gözlemlenebilir bir nicelik üzerinde yapılan ölçümdür. 4. Karar Dördüncüsü ise ölçülen verinin gürültüden ayırt edilebilen bir sinyal içerip içermediğini belirleyen karar sürecidir. İlk bileşen bilginin varsayımsal kaynağıdır. Bu araştırma bağlamında kaynak dördüncü boyutta bulunurdu. İkincisi, söz konusu bilginin fiziksel dünyada bir etki yaratmasını sağlayabilecek mekanizma, yani kanaldır. Üçüncüsü, bu etkiyi kaydedebilecek gözlemlenebilir bir nicelik üzerinde yapılan ölçümdür. Dördüncüsü ise ölçülen verinin gürültüden ayırt edilebilen bir sinyal içerip içermediğini belirleyen karar sürecidir. Bu kökene bağlı olası bir etkiyi başka olgulardan ayırmamı sağlayacak, doğrulanmış bir etkileşim mekanizmasına veya fiziksel belirtiye henüz sahip değilim. Bununla birlikte, böyle bir fiziksel mekanizma belirlenmeden önce de tespit probleminin hesaplamalı yönünü inceleyebilirim. İlk araştırma dizisine yön verecek soru şu: Dördüncü boyuttaki bir kaynak ölçülebilir bir sinyal bırakabilseydi, yapay zekâ ile simüle edilmiş kuantum devrelerinin birleşimi hangi koşullarda sinyali gürültüden ayırabilir ve bunu ne zaman klasik yöntemlerden daha iyi yapabilirdi? Dört seçenekten birine karşılık gelen bilginin bir kanal üzerinden iletildiğini düşünün. Alıcı bir değer dizisi alır, ancak bu değerler iletilen bilgiyle ilgisi olmayan değişimlere de uğrar. Sinyalin gücüne ve gürültünün özelliklerine göre hangi seçeneğin gönderildiğini, hatta herhangi bir bilginin gönderilip gönderilmediğini anlamak zor olabilir. Aşağıdaki gösterim bu güçlüğü keşfetmenizi sağlar. Sinyal ile gürültü arasındaki ilişkiyi keşfedin Sentetik verilerle hazırlanmış açıklayıcı gösterim, deneysel sonuç içermez. HedefA B C D Sinyal var Sinyal şiddeti 25% Gürültü şiddeti 55% Sinyale benzeyen girişim Yeni bir örnek oluştur Sinyal ile gürültü arasındaki ilişkiyi keşfedinÖğretici referans deseni (kesik çizgi). Gözlenen dizi (düz çizgi). Sentetik verilerle hazırlanmış açıklayıcı gösterim, deneysel sonuç içermez.Öğretici referans deseni (kesik çizgi) Gözlenen dizi (düz çizgi) Sinyale benzeyen bir desen, bilginin iletildiğini garanti etmez. Bir simülasyonda sinyalin ne zaman mevcut olduğunu, ne tür bilgi taşıdığını ve gürültünün tanımayı nasıl etkilediğini önceden belirleyebiliriz. Böylece bir yöntemin doğru bilgiyi geri kazanıp kazanmadığını, girişimi sinyal sanıp sanmadığını veya cevap için yeterli kanıt olmadığını fark edip etmediğini nesnel olarak değerlendirebiliriz. İlk deneylerimi bu problemden hareketle geliştireceğim. Araştırmanın üç aşaması Bu dizide yalnızca CPU üzerinde yürütülen bilgisayar simülasyonlarıyla çalışacağım. Deneyleri geliştirmek ve doğrulamak için Codex Cloud'u kullanacağım. Kuantum devrelerini simüle etmek için Qiskit Aer veya eşdeğer bir araçla küçük devreler kurmayı planlıyorum. Qiskit Aer, devre simülasyonu sırasında gürültü modelleri tanımlamaya ve farklı hata türlerini temsil etmeye olanak verir [1]. Araştırma üç aşamada ilerleyecek. Aşama 1: Gürültülü ortamlarda bilginin geri kazanılması İlk aşamada dört seçenek arasından rastgele seçilen gizli bir hedefle çalışacağım. Hedef, gürültüyle birleştirilen düşük şiddetli sentetik bir sinyale kodlanacak. Ayrıca hiçbir kodlanmış bilgi içermeyen, yalnızca gürültüden oluşan kontrol örnekleri üretilecek. Yöntemleri geliştirmek ve ayarlamak için kullanılan verilerden ayrı bir test kümesiyle klasik bir istatistiksel yöntemi yapay zekâ temelli bir yöntemle karşılaştıracağım. Her yöntem dört seçenekten birini belirlemeli veya yeterli kanıt bulamazsa yanıt vermekten kaçınmalı. Hedeflerin doğru bulunmasını ve yanlış alarm oluşmasını ayrı ayrı değerlendireceğim. Örneğin hiçbir bilginin eklenmediği bir örneğe yanıt vermek yanlış alarmdır. Yanıt vermekten kaçınma durumları da kaydedilecek. Test verilerinin doğru yanıtlarına bakmadan önce metrikleri, karar ölçütlerini, deney koşullarını ve karşılaştırmaya temel oluşturacak klasik yöntemi belirleyeceğim. Amaç, yapay zekânın hangi koşullarda bilginin tespitini iyileştirdiğini ve hangi koşullarda istatistiksel yöntemin yeterli olduğunu anlamak. Aşama 2: Simüle edilmiş kuantum devrelerinde ölçüm İkinci aşamada bir kuantum devresinin simülasyonunu devreye alacağım. Bu araştırmada yararlanabileceğimiz özelliklerden biri fazdır. Kuantum sistemlerinde faz farkları, uygun işlemler uygulandığında ölçüm sonuçlarını etkileyebilir. Kuantum sistemleri ve olgularının fiziksel nicelikleri ölçmek için kullanılması, kuantum algılama adı verilen alanı oluşturur. Alanın ilkelerini Degen, Reinhard ve Cappellaro Quantum sensing çalışmasında açıklar [2]. Deneyde küçük bir devreye bilinen bir faz kayması ekleyecek ve farklı gürültü parametreleri altında ölçümleri simüle edeceğim. Farklı ölçüm stratejilerini, her birinin kullanabileceği ölçüm sayısını denk tutarak karşılaştırmayı planlıyorum. Basit klasik işleme ile yapay zekâ temelli işlemeyi de aynı ölçüm verilerinde karşılaştıracağım. Bu ayrım, herhangi bir iyileşmenin ölçüm stratejisinden mi, işleme yönteminden mi yoksa ikisinin birleşiminden mi kaynaklandığını, yöntemlerden birine farkında olmadan daha çok bilgi vermeksizin incelemeye imkân tanıyacak. Huang ve çalışma arkadaşları Quantum advantage in learning from experiments makalesinde fiziksel sistemler hakkında bilgi edinmeye yönelik belirli görevlerde kuantum yaklaşımlarının üstünlüklerini gösterdi [3]. Bu çalışma söz konusu sistemlerden bilgi edinme ve o bilgiyi işleme konusunda bir referanstır; ruhsal düzlemle etkileşimin kanıtı değildir. Devreleri klasik bilgisayarlarda simüle edeceğim için bulunabilecek üstünlük yalnızca karşılaştırılan model ve yöntemler için geçerli olacak. Kuantum donanımında bir avantaj gösterilmiş olmayacak. Aşama 3: Sağlamlık ve fiziksel araştırmanın koşulları Üçüncü aşamada daha önce belirlediğim yöntemleri ve karar ölçütlerini sabitleyeceğim. Yöntemleri farklı gürültü türleri ve düzeyleri, yeni rastgelelik tohumları, sinyal özelliklerini taklit eden girişimler ve hiç sinyal bulunmayan koşullar altında deneyeceğim. Koşullar değiştiğinde veya yanıltıcı girişimler ortaya çıktığında yöntemlerin tespit yeteneğini ne ölçüde koruduğunu anlamak istiyorum. Sonuçlardan hareketle ileride fiziksel bir gözlemlenebilir nicelik önermek için hangi gerekliliklerin yerine getirilmesi gerektiğini inceleyeceğim. Bunun için gerekli çevresel ve deneysel kontrolleri, ölçümleri bozabilecek etkenleri ve araştırmayı bir sonraki aşamaya taşımak için koşulların henüz oluşmadığını gösterecek ölçütleri ele almak gerekecek. Sinyali bazı girişimlerden ayıramamak da önemli bir sonuç olur. Bu sonuç yöntemin bir sınırına işaret edebilir veya ileride yapılacak araştırmanın koşullarını değiştirme gereğini gösterebilir. Deneyler neyi gösterebilir? Başlangıçta incelemeyi planladığım bütün etkiler simülasyonların kendisi tarafından oluşturulacak. Örneğin bir devrede faz değişirse bu değişim deney için kodda tanımlanmış olacak. Değişimin tespiti, yöntemin o model karşısındaki performansını gösterecek; ruhsal bir etkileşimin varlığını göstermeyecek. Benzer şekilde, simüle edilmiş bir sinyali geri kazanamamak dördüncü boyutla temas olasılığına karşı kanıt oluşturmaz. Bu ayrım, fiziksel kuantum bilgisayarlarla yürütülebilecek bir araştırmada da gerekli olur. Daha gelişmiş ekipman tek başına bilginin kaynağına ilişkin soruyu çözmez. Ölçülebilir bir etkileşim mekanizması belirlemek, incelenen etkiyi ayırt edebilecek bir fiziksel belirti tanımlamak, girişimleri ve deneysel yanlılıkları kontrol etmek, ardından sonuçları bağımsız olarak tekrarlamak gerekir. Bu araştırma alanını, gelişmiş ekipmana ve deneysel kaynaklara erişimi olan üniversitelerin ve şirketlerin geliştirebileceği çalışmalara açık tutmayı planlıyorum. Üç aşamanın her birinin sonunda şunları yayımlamayı planlıyorum: Kullanılan yöntemleri, elde edilen sonuçları ve sınırlamaları sunan bir yazı. Tamamı CPU üzerinde çalıştırılabilen bir Google Colab not defteri: sabitlenmiş bağımlılık sürümleri, kullanılan rastgelelik tohumları, sentetik veriler veya veri üreticisi, kontroller, metrikler ve kodun oluşturduğu grafiklerle birlikte. Sürümü, yapılan değişiklikleri, kanıtların hangi kısımlarının değiştiğini veya aynı kaldığını ve açık soruları kaydeden bir araştırma değişiklik günlüğü girdisi. Bu yazı diziyi başlatıyor ve yönünü belirliyor. Deneyler tamamlandığında sonuçlar her aşamaya karşılık gelen yazılarda sunulacak. İlk somut katkım, bilinen koşullar altında yapay zekâyı istatistiksel yöntemlerle karşılaştıran ve isabetli bilgi geri kazanımını yanlış alarmlardan ayıran bir zayıf sinyal tespiti değerlendirmesi olacak. Bu temel üzerinde, simüle edilmiş kuantum devrelerini eklemenin tespit probleminde neleri değiştirdiğini ve hangi soruları yanıtsız bıraktığını daha sonra inceleyebilirim. Kaynaklar [1] QISKIT AER. Noise Models (qiskit_aer.noise). Teknik belgeler. https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html [2] DEGEN, C. L.; REINHARD, F.; CAPPELLARO, P. Quantum sensing. Reviews of Modern Physics, c. 89, 035002, 2017. https://arxiv.org/abs/1611.02427 [3] HUANG, H. Y. vd. Quantum advantage in learning from experiments. Science, c. 376, s. 1182–1186, 2022. https://arxiv.org/abs/2112.00778","articleSection":"Huyawo Research","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/#section-1","name":"İnsanlığın geleceğine bir bakış"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/#section-2","name":"Dördüncü boyuttan bir tespit problemine"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/#section-3","name":"Araştırmanın üç aşaması"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/#section-4","name":"Deneyler neyi gösterebilir?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/#section-5","name":"Kaynaklar"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/opening-article.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+<!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/en/">
+<meta property="article:published_time" content="2026-12-10">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../tr/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="Tüm yazılara göz at">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="Dil seç · Türkçe"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">TR</span></summary>
+        <ul class="language-menu"><li><a href="/articles/ai-quantum-computing-fourth-dimension/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/tr/" data-lang-choice="tr" hreflang="tr" lang="tr" aria-current="page"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/ai-quantum-computing-fourth-dimension/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="Açık temayı aç veya kapat" title="Açık temayı aç veya kapat" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">Huyawo Research</span></div>
+  <h1>Yapay
+zekâ, kuantum hesaplama ve dördüncü boyut: Neyi test edebiliriz?</h1>
+  <p class="article-byline">Yazan: Antonio V. Franco</p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">Read the article</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/" data-ui-chrome data-copied="Link copied" data-copy-label="Copy link"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>Share</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/opening-fourth-dimension-cover.jpg" width="1220" height="686" alt="Koyu zemin üzerinde parlak mavi, simetrik ve çiçek biçimli geometrik motif." fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+  <p class="article-dek">Bilginin tespiti, hesaplama teknolojilerinin birlikte kullanımı ve
+bunların maneviyat araştırmalarındaki olası uygulamaları üzerine bir
+araştırma önerisi.</p>
+
+  <aside class="toc"><details><summary>Bu makalede</summary><nav aria-label="Bu makalede"><ul><li><a href="#section-1">İnsanlığın geleceğine bir
+bakış</a>
+</li>
+<li><a href="#section-2">Dördüncü boyuttan bir
+tespit problemine</a>
+</li>
+<li><a href="#section-3">Araştırmanın üç aşaması</a>
+</li>
+<li><a href="#section-4">Deneyler neyi gösterebilir?</a>
+</li>
+<li><a href="#section-5">Kaynaklar</a>
+</li>
+</ul></nav></details></aside>
+  <article class="prose" id="article-text" data-article-original="tr" lang="tr" dir="ltr">
+<p>İnsanlığın bugün içinde yaşadığımız biyolojik bedenlerin sınırlarını
+aşarak daha teknolojik nitelikte bedenlerde yaşayabileceği bir gelecek
+hayal ediyorum. Bana göre bu dönüşüm, fiziksel varoluşla, bilgiyle,
+evrenle ve özellikle maneviyatla ilişkimizi kökten değiştirebilir.</p>
+<p>Bu ufukta beni ilgilendiren sorulardan biri, dördüncü boyuttan, başka
+bir deyişle astral düzlemden gelen bilgiyi tanıyabilecek teknolojilerin
+geliştirilip geliştirilemeyeceği. Böyle bir bilgi fiziksel dünyada
+ölçülebilir bir etki yaratabilseydi, bu etkiyi ölçümdeki girişimlerden
+nasıl ayırabilirdik?</p>
+<p>Huyawo Research araştırma dizisinin bu ilk yazısında uzun vadeli
+görüşümü ortaya koyuyor ve gürültülü ortamlarda sinyal tespiti
+sorunundan başlayarak yapay zekâyı kuantum hesaplama simülasyonlarıyla
+birleştiren bir araştırma öneriyorum.</p>
+<section id="section-1"><h2>İnsanlığın geleceğine bir
+bakış</h2>
+<p>Teknolojik bedenlere geçişle ilgilenmemin bir nedeni, hastalık,
+yaşlanma, ölüm ve fiziksel uyumsuzluğun farklı biçimleri gibi biyolojik
+varoluşa eşlik eden koşulların aşılabilme ihtimali.</p>
+<p>Fiziksel güzelliğin herkes için ulaşılabilir olduğu bir gelecek de
+hayal ediyorum. Görünüş bir varlığın onurunu belirlediği için değil; bu
+konudaki eşitsizliğin ve görünüşe ilişkin baskının azaldığı bir toplumda
+belki de hayatın daha yüce yönlerini düşünmeye ve onlara değer vermeye
+daha çok yer ayırabiliriz.</p>
+<p>Bu toplumsal dönüşümü teknolojik gelişmenin garantili bir sonucu
+olarak görmüyorum. Bugünkü biyolojik sınırlarla daha az belirlenen bir
+fiziksel varoluşu düşündüğümde gördüğüm olasılıklardan biri bu.</p>
+<p>Benim için özellikle önemli bir başka neden, maneviyatla temasımızı
+derinleştirme olasılığı.</p>
+<p>Bu dizi boyunca dördüncü boyut, astral düzlem ve ruhsal düzlem
+terimlerini eş anlamlı kullanacağım. Yola çıktığım kavramsal tanım
+bu.</p>
+<p>Teknolojik bedenlerin Dünya dışındaki keşif ve hayatta kalma
+olanaklarımızı nasıl genişletebileceğini düşünmek de ilgimi çekiyor.</p>
+<p>Gıdaya, suya ve havaya biyolojik bağımlılığın azalması uzay
+yolculuğunun gerektirdiği koşulları değiştirebilir. Yine de böyle
+bedenlerin enerjiye ve malzemeye ihtiyacı olurdu.</p>
+<p>Daha uzak bir gelecekte ışık hızına yakın hızlarda yolculuk
+olasılığını hayal ediyorum. Bugünkü fizik ve hesaplama teknolojileri bu
+yolculukları gerçekleştirmenin kanıtlanmış bir yolunu sunmasa da bu
+olasılığı araştırmalarımı harekete geçiren gelecek görüşünün bir parçası
+olarak değerlendiriyorum.</p>
+<p>Uzun vadeli riskler karşısında insanlığın güvenliği bile yeni bir
+boyut kazanabilir. Güneş'in evrimi ve bir gün başka gezegenlerde
+varlığımızı sürdürme gereği, Dünya koşullarına daha az bağımlı fiziksel
+varoluş biçimlerine ilgimi artırıyor.</p>
+<p>Özellikle önemli bulduğum bir başka olasılık da ruhsal bedenle daha
+uyumlu bir fiziksel beden sayesinde öğrenme kapasitemizi
+genişletebilmemiz.</p>
+<p>Benim tasavvurumda teknolojik bir beden, ruhsal bedenle
+ilişkilendirdiğim Bilinci ve kendi fiziksel yapısına yerleştirilmiş
+Yapay Zekâyı bir araya getirebilir.</p>
+<p>Burada sözünü ettiğim şey, bilincin kendisinin başka bir fiziksel
+varoluş biçiminde devam edebilmesi. Bir insanın davranışını yapay olarak
+yeniden üretmek ya da kişiliğinin kopyasını oluşturmak, tek başına bu
+sürekliliği göstermez.</p>
+<p>Bunlar çalışma dizime yön veren olasılıklardan bazıları. Bu
+teknolojileri daha iyi anladıkça başka yararların ortaya çıkması da
+mümkün.</p>
+<p>Araştırmanın merkezinde iki alan var: yapay zekâ ve kuantum
+hesaplama. Özellikle bu ikisinin bir araya gelmesinin, tek başlarına
+sunmadıkları yetenekler sağlayıp sağlayamayacağını anlamak
+istiyorum.</p>
+</section>
+<section id="section-2"><h2>Dördüncü boyuttan bir
+tespit problemine</h2>
+<p>Astral düzlemle teknolojik yollarla temas olasılığını incelemek için
+üç süreci ayırmak gerektiğini düşünüyorum: bir mesaj üretmek, kanalda
+bulunan bilgiyi tespit etmek ve bu bilginin kaynağını belirlemek.</p>
+<p>Yapay zekâ, ruhsal bir mesaj içeriyormuş gibi görünen bir yazı
+üretebilir. Ancak metin ne kadar ikna edici olursa olsun veya ne kadar
+anlamlı rastlantılar içerirse içersin, sistem dışı bir kaynağın rol
+oynayıp oynamadığını ortaya koyamaz.</p>
+<p>Bu olasılığı araştırmak için ölçülebilir ve başka açıklamalardan
+ayırt edilebilir bir etki belirlemek gerekir.</p>
+<p>Sorunu dört bileşenle gösterebiliriz:</p>
+<section class="hr-opening-ui" aria-labelledby="opening-flow-title"><h3 id="opening-flow-title">Varsayımsal kaynaktan karara</h3>
+<ol class="hr-opening-flow"><li><details><summary>1. Varsayımsal kaynak</summary>
+<p>İlk bileşen bilginin varsayımsal kaynağıdır. Bu araştırma bağlamında kaynak dördüncü boyutta bulunurdu.</p>
+</details>
+</li>
+<li><details><summary>2. Kanal</summary>
+<p>İkincisi, söz konusu bilginin fiziksel dünyada bir etki yaratmasını sağlayabilecek mekanizma, yani kanaldır.</p>
+</details>
+</li>
+<li><details><summary>3. Ölçüm</summary>
+<p>Üçüncüsü, bu etkiyi kaydedebilecek gözlemlenebilir bir nicelik üzerinde yapılan ölçümdür.</p>
+</details>
+</li>
+<li><details><summary>4. Karar</summary>
+<p>Dördüncüsü ise ölçülen verinin gürültüden ayırt edilebilen bir sinyal içerip içermediğini belirleyen karar sürecidir.</p>
+</details>
+</li>
+</ol>
+</section>
+<p>İlk bileşen bilginin varsayımsal kaynağıdır. Bu araştırma bağlamında
+kaynak dördüncü boyutta bulunurdu.</p>
+<p>İkincisi, söz konusu bilginin fiziksel dünyada bir etki yaratmasını
+sağlayabilecek mekanizma, yani kanaldır.</p>
+<p>Üçüncüsü, bu etkiyi kaydedebilecek gözlemlenebilir bir nicelik
+üzerinde yapılan ölçümdür.</p>
+<p>Dördüncüsü ise ölçülen verinin gürültüden ayırt edilebilen bir sinyal
+içerip içermediğini belirleyen karar sürecidir.</p>
+<p>Bu kökene bağlı olası bir etkiyi başka olgulardan ayırmamı
+sağlayacak, doğrulanmış bir etkileşim mekanizmasına veya fiziksel
+belirtiye henüz sahip değilim.</p>
+<p>Bununla birlikte, böyle bir fiziksel mekanizma belirlenmeden önce de
+tespit probleminin hesaplamalı yönünü inceleyebilirim.</p>
+<p>İlk araştırma dizisine yön verecek soru şu:</p>
+<p><strong>Dördüncü boyuttaki bir kaynak ölçülebilir bir sinyal
+bırakabilseydi, yapay zekâ ile simüle edilmiş kuantum devrelerinin
+birleşimi hangi koşullarda sinyali gürültüden ayırabilir ve bunu ne
+zaman klasik yöntemlerden daha iyi yapabilirdi?</strong></p>
+<p>Dört seçenekten birine karşılık gelen bilginin bir kanal üzerinden
+iletildiğini düşünün. Alıcı bir değer dizisi alır, ancak bu değerler
+iletilen bilgiyle ilgisi olmayan değişimlere de uğrar.</p>
+<p>Sinyalin gücüne ve gürültünün özelliklerine göre hangi seçeneğin
+gönderildiğini, hatta herhangi bir bilginin gönderilip gönderilmediğini
+anlamak zor olabilir.</p>
+<p>Aşağıdaki gösterim bu güçlüğü keşfetmenizi sağlar.</p>
+<section class="hr-opening-ui" aria-labelledby="opening-signal-title" data-opening-signal="" data-target-label="Hedef" data-signal-on="Sinyal var" data-signal-off="Sinyal yok" data-amplitude-label="Sinyal şiddeti" data-noise-label="Gürültü şiddeti" data-interference-on="Sinyale benzeyen girişim" data-interference-off="Sinyale benzeyen girişim yok" data-sample-label="Örnek"><h3 id="opening-signal-title">Sinyal ile gürültü arasındaki ilişkiyi keşfedin</h3>
+<p id="opening-signal-note">Sentetik verilerle hazırlanmış açıklayıcı gösterim, deneysel sonuç içermez.</p>
+<form hidden="" aria-describedby="opening-signal-note"><div class="hr-opening-controls"><label>Hedef<select name="target"><option value="A">A</option>
+<option value="B">B</option>
+<option value="C">C</option>
+<option value="D">D</option>
+</select>
+</label>
+<label>Sinyal var<input type="checkbox" name="signal" checked>
+</label>
+<label>Sinyal şiddeti<input id="opening-amplitude" type="range" name="amplitude" min="0" max="100" value="25" step="1">
+<output data-output="amplitude" for="opening-amplitude">25%</output>
+</label>
+<label>Gürültü şiddeti<input id="opening-noise" type="range" name="noise" min="0" max="100" value="55" step="1">
+<output data-output="noise" for="opening-noise">55%</output>
+</label>
+<label>Sinyale benzeyen girişim<input type="checkbox" name="interference">
+</label>
+<button type="submit">Yeni bir örnek oluştur</button>
+</div>
+<p data-status="" role="status" aria-live="polite" aria-atomic="true" class="hr-opening-status"></p>
+</form>
+<svg class="hr-opening-chart" viewbox="0 0 640 190" role="img" aria-labelledby="opening-chart-title opening-chart-desc" hidden><title id="opening-chart-title">Sinyal ile gürültü arasındaki ilişkiyi keşfedin</title><desc id="opening-chart-desc">Öğretici referans deseni (kesik çizgi). Gözlenen dizi (düz çizgi). Sentetik verilerle hazırlanmış açıklayıcı gösterim, deneysel sonuç içermez.</desc><path class="axis"></path><path class="reference"></path><path class="observation"></path></svg><ul class="hr-opening-legend"><li>Öğretici referans deseni (kesik çizgi)</li>
+<li>Gözlenen dizi (düz çizgi)</li>
+</ul>
+<p>Sinyale benzeyen bir desen, bilginin iletildiğini garanti etmez.</p>
+</section>
+<p>Bir simülasyonda sinyalin ne zaman mevcut olduğunu, ne tür bilgi
+taşıdığını ve gürültünün tanımayı nasıl etkilediğini önceden
+belirleyebiliriz.</p>
+<p>Böylece bir yöntemin doğru bilgiyi geri kazanıp kazanmadığını,
+girişimi sinyal sanıp sanmadığını veya cevap için yeterli kanıt
+olmadığını fark edip etmediğini nesnel olarak değerlendirebiliriz.</p>
+<p>İlk deneylerimi bu problemden hareketle geliştireceğim.</p>
+</section>
+<section id="section-3"><h2>Araştırmanın üç aşaması</h2>
+<p>Bu dizide yalnızca CPU üzerinde yürütülen bilgisayar
+simülasyonlarıyla çalışacağım. Deneyleri geliştirmek ve doğrulamak için
+Codex Cloud'u kullanacağım.</p>
+<p>Kuantum devrelerini simüle etmek için Qiskit Aer veya eşdeğer bir
+araçla küçük devreler kurmayı planlıyorum. Qiskit Aer, devre simülasyonu
+sırasında gürültü modelleri tanımlamaya ve farklı hata türlerini temsil
+etmeye olanak verir [1].</p>
+<p>Araştırma üç aşamada ilerleyecek.</p>
+<h3 id="aşama-1-gürültülü-ortamlarda-bilginin-geri-kazanılması">Aşama 1:
+Gürültülü ortamlarda bilginin geri kazanılması</h3>
+<p>İlk aşamada dört seçenek arasından rastgele seçilen gizli bir hedefle
+çalışacağım. Hedef, gürültüyle birleştirilen düşük şiddetli sentetik bir
+sinyale kodlanacak.</p>
+<p>Ayrıca hiçbir kodlanmış bilgi içermeyen, yalnızca gürültüden oluşan
+kontrol örnekleri üretilecek.</p>
+<p>Yöntemleri geliştirmek ve ayarlamak için kullanılan verilerden ayrı
+bir test kümesiyle klasik bir istatistiksel yöntemi yapay zekâ temelli
+bir yöntemle karşılaştıracağım.</p>
+<p>Her yöntem dört seçenekten birini belirlemeli veya yeterli kanıt
+bulamazsa yanıt vermekten kaçınmalı.</p>
+<p>Hedeflerin doğru bulunmasını ve yanlış alarm oluşmasını ayrı ayrı
+değerlendireceğim. Örneğin hiçbir bilginin eklenmediği bir örneğe yanıt
+vermek yanlış alarmdır. Yanıt vermekten kaçınma durumları da
+kaydedilecek.</p>
+<p>Test verilerinin doğru yanıtlarına bakmadan önce metrikleri, karar
+ölçütlerini, deney koşullarını ve karşılaştırmaya temel oluşturacak
+klasik yöntemi belirleyeceğim.</p>
+<p>Amaç, yapay zekânın hangi koşullarda bilginin tespitini
+iyileştirdiğini ve hangi koşullarda istatistiksel yöntemin yeterli
+olduğunu anlamak.</p>
+<h3 id="aşama-2-simüle-edilmiş-kuantum-devrelerinde-ölçüm">Aşama 2:
+Simüle edilmiş kuantum devrelerinde ölçüm</h3>
+<p>İkinci aşamada bir kuantum devresinin simülasyonunu devreye
+alacağım.</p>
+<p>Bu araştırmada yararlanabileceğimiz özelliklerden biri fazdır.
+Kuantum sistemlerinde faz farkları, uygun işlemler uygulandığında ölçüm
+sonuçlarını etkileyebilir.</p>
+<p>Kuantum sistemleri ve olgularının fiziksel nicelikleri ölçmek için
+kullanılması, kuantum algılama adı verilen alanı oluşturur. Alanın
+ilkelerini Degen, Reinhard ve Cappellaro <em>Quantum sensing</em>
+çalışmasında açıklar [2].</p>
+<p>Deneyde küçük bir devreye bilinen bir faz kayması ekleyecek ve farklı
+gürültü parametreleri altında ölçümleri simüle edeceğim.</p>
+<p>Farklı ölçüm stratejilerini, her birinin kullanabileceği ölçüm
+sayısını denk tutarak karşılaştırmayı planlıyorum. Basit klasik işleme
+ile yapay zekâ temelli işlemeyi de aynı ölçüm verilerinde
+karşılaştıracağım.</p>
+<p>Bu ayrım, herhangi bir iyileşmenin ölçüm stratejisinden mi, işleme
+yönteminden mi yoksa ikisinin birleşiminden mi kaynaklandığını,
+yöntemlerden birine farkında olmadan daha çok bilgi vermeksizin
+incelemeye imkân tanıyacak.</p>
+<p>Huang ve çalışma arkadaşları <em>Quantum advantage in learning from
+experiments</em> makalesinde fiziksel sistemler hakkında bilgi edinmeye
+yönelik belirli görevlerde kuantum yaklaşımlarının üstünlüklerini
+gösterdi [3]. Bu çalışma söz konusu sistemlerden bilgi edinme ve o
+bilgiyi işleme konusunda bir referanstır; ruhsal düzlemle etkileşimin
+kanıtı değildir.</p>
+<p>Devreleri klasik bilgisayarlarda simüle edeceğim için bulunabilecek
+üstünlük yalnızca karşılaştırılan model ve yöntemler için geçerli
+olacak. Kuantum donanımında bir avantaj gösterilmiş olmayacak.</p>
+<h3 id="aşama-3-sağlamlık-ve-fiziksel-araştırmanın-koşulları">Aşama 3:
+Sağlamlık ve fiziksel araştırmanın koşulları</h3>
+<p>Üçüncü aşamada daha önce belirlediğim yöntemleri ve karar ölçütlerini
+sabitleyeceğim.</p>
+<p>Yöntemleri farklı gürültü türleri ve düzeyleri, yeni rastgelelik
+tohumları, sinyal özelliklerini taklit eden girişimler ve hiç sinyal
+bulunmayan koşullar altında deneyeceğim.</p>
+<p>Koşullar değiştiğinde veya yanıltıcı girişimler ortaya çıktığında
+yöntemlerin tespit yeteneğini ne ölçüde koruduğunu anlamak
+istiyorum.</p>
+<p>Sonuçlardan hareketle ileride fiziksel bir gözlemlenebilir nicelik
+önermek için hangi gerekliliklerin yerine getirilmesi gerektiğini
+inceleyeceğim.</p>
+<p>Bunun için gerekli çevresel ve deneysel kontrolleri, ölçümleri
+bozabilecek etkenleri ve araştırmayı bir sonraki aşamaya taşımak için
+koşulların henüz oluşmadığını gösterecek ölçütleri ele almak
+gerekecek.</p>
+<p>Sinyali bazı girişimlerden ayıramamak da önemli bir sonuç olur. Bu
+sonuç yöntemin bir sınırına işaret edebilir veya ileride yapılacak
+araştırmanın koşullarını değiştirme gereğini gösterebilir.</p>
+</section>
+<section id="section-4"><h2>Deneyler neyi gösterebilir?</h2>
+<p>Başlangıçta incelemeyi planladığım bütün etkiler simülasyonların
+kendisi tarafından oluşturulacak.</p>
+<p>Örneğin bir devrede faz değişirse bu değişim deney için kodda
+tanımlanmış olacak. Değişimin tespiti, yöntemin o model karşısındaki
+performansını gösterecek; ruhsal bir etkileşimin varlığını
+göstermeyecek.</p>
+<p>Benzer şekilde, simüle edilmiş bir sinyali geri kazanamamak dördüncü
+boyutla temas olasılığına karşı kanıt oluşturmaz.</p>
+<p>Bu ayrım, fiziksel kuantum bilgisayarlarla yürütülebilecek bir
+araştırmada da gerekli olur. Daha gelişmiş ekipman tek başına bilginin
+kaynağına ilişkin soruyu çözmez.</p>
+<p>Ölçülebilir bir etkileşim mekanizması belirlemek, incelenen etkiyi
+ayırt edebilecek bir fiziksel belirti tanımlamak, girişimleri ve
+deneysel yanlılıkları kontrol etmek, ardından sonuçları bağımsız olarak
+tekrarlamak gerekir.</p>
+<p>Bu araştırma alanını, gelişmiş ekipmana ve deneysel kaynaklara
+erişimi olan üniversitelerin ve şirketlerin geliştirebileceği
+çalışmalara açık tutmayı planlıyorum.</p>
+<p>Üç aşamanın her birinin sonunda şunları yayımlamayı planlıyorum:</p>
+<ul>
+<li>Kullanılan yöntemleri, elde edilen sonuçları ve sınırlamaları sunan
+bir yazı.</li>
+<li>Tamamı CPU üzerinde çalıştırılabilen bir Google Colab not defteri:
+sabitlenmiş bağımlılık sürümleri, kullanılan rastgelelik tohumları,
+sentetik veriler veya veri üreticisi, kontroller, metrikler ve kodun
+oluşturduğu grafiklerle birlikte.</li>
+<li>Sürümü, yapılan değişiklikleri, kanıtların hangi kısımlarının
+değiştiğini veya aynı kaldığını ve açık soruları kaydeden bir araştırma
+değişiklik günlüğü girdisi.</li>
+</ul>
+<p>Bu yazı diziyi başlatıyor ve yönünü belirliyor. Deneyler
+tamamlandığında sonuçlar her aşamaya karşılık gelen yazılarda
+sunulacak.</p>
+<p>İlk somut katkım, bilinen koşullar altında yapay zekâyı istatistiksel
+yöntemlerle karşılaştıran ve isabetli bilgi geri kazanımını yanlış
+alarmlardan ayıran bir zayıf sinyal tespiti değerlendirmesi olacak.</p>
+<p>Bu temel üzerinde, simüle edilmiş kuantum devrelerini eklemenin
+tespit probleminde neleri değiştirdiğini ve hangi soruları yanıtsız
+bıraktığını daha sonra inceleyebilirim.</p>
+</section>
+<section id="section-5"><h2>Kaynaklar</h2>
+<p>[1] QISKIT AER. <em>Noise Models (qiskit_aer.noise).</em> Teknik
+belgeler. <a href="https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html">https://qiskit.github.io/qiskit-aer/apidocs/aer_noise.html</a></p>
+<p>[2] DEGEN, C. L.; REINHARD, F.; CAPPELLARO, P. <em>Quantum
+sensing.</em> Reviews of Modern Physics, c. 89, 035002, 2017. <a href="https://arxiv.org/abs/1611.02427">https://arxiv.org/abs/1611.02427</a></p>
+<p>[3] HUANG, H. Y. vd. <em>Quantum advantage in learning from
+experiments.</em> Science, c. 376, s. 1182–1186, 2022. <a href="https://arxiv.org/abs/2112.00778">https://arxiv.org/abs/2112.00778</a></p>
+</section>
+</article>
+
+</div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/tr/">Gizlilik</a></div>
+</div></footer>
+</body></html>
