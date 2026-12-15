@@ -25,3 +25,4 @@ jobs:
       - run: python scripts/prepare-article-data.py && python scripts/validate-editorial.py
       - run: python scripts/test_editorial_ui.py
       - run: python scripts/test_language_navigation.py
+      - run: python scripts/test_q4d_followup.py
