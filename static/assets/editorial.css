@@ -376,7 +376,7 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
   border-radius: 999px; min-block-size: 2.75rem; padding: .42rem .85rem;
 }
 [data-theme="dark"] .home-feed .category[aria-pressed="true"] { color: #000; background: #fff; border-color: #fff; }
-[data-theme="light"] .home-feed .category[aria-pressed="true"] { color: #fff; background: #145bb9; border-color: #145bb9; }
+[data-theme="light"] .home-feed .category[aria-pressed="true"] { color: #fff; background: #000; border-color: #000; }
 .home-feed .category:not([aria-pressed="true"]):hover { border-color: var(--strong-line); }
 .home-feed .search { border-radius: 999px; min-block-size: 2.75rem; padding-inline: .82rem; }
 .home-stories { align-items: stretch; gap: clamp(.9rem, 2.05vw, 1.55rem); }

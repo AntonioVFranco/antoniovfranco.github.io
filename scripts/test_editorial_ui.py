@@ -17,7 +17,7 @@ from playwright.sync_api import expect, sync_playwright
 LANGUAGES = 'ar de el en es fa fr hi it ja ko pt ru tr uk zh'.split()
 WIDTHS = (320, 390, 600, 768, 1024, 1440)
 HOST = 'http://editorial-preview.test'
-PALETTE = {'light': ('rgb(255, 255, 255)', 'rgb(20, 91, 185)', 'rgb(255, 255, 255)'),
+PALETTE = {'light': ('rgb(255, 255, 255)', 'rgb(0, 0, 0)', 'rgb(255, 255, 255)'),
            'dark': ('rgb(0, 0, 0)', 'rgb(255, 255, 255)', 'rgb(0, 0, 0)')}
 
 def main():
@@ -70,7 +70,7 @@ def main():
                                 theme:document.documentElement.dataset.theme, dir:document.documentElement.dir,
                                 pageBg:c('body').backgroundColor, heroBg:c('.home-spotlight').backgroundColor,
                                 heroTexture:c('.home-spotlight').backgroundImage, cardBg:c('.home-story-link').backgroundColor,
-                                navBg: active.backgroundColor, navText: active.color,
+                                navBg: active.backgroundColor, navText: active.color, navBorder: active.borderTopColor,
                                 bounds:document.documentElement.scrollWidth, client:document.documentElement.clientWidth,
                                 brand:brand.textContent, brandChildren:brand.children.length,
                                 font:getComputedStyle(brand).fontFamily, fontLoaded:document.fonts.check('600 20px "Google Sans"'),
@@ -90,7 +90,7 @@ def main():
                         label = f'{lang} {width}px {theme}'
                         assert data['theme'] == theme and data['dir'] == ('rtl' if lang in ('ar','fa') else 'ltr'), label
                         assert data['pageBg'] == data['heroBg'] == data['cardBg'] == bg and data['heroTexture'] == 'none', (label,data)
-                        assert (data['navBg'],data['navText']) == (active_bg,active_text), (label,data)
+                        assert (data['navBg'],data['navBorder'],data['navText']) == (active_bg,active_bg,active_text), (label,data)
                         assert data['bounds'] <= data['client'] == width, (label,data['bounds'],data['client'])
                         assert data['brand'].strip() == 'Antonio V. Franco' and data['brandChildren'] == data['menuLinks'] == 0, label
                         assert 'Google Sans' in data['font'] and data['fontLoaded'], label
@@ -107,6 +107,17 @@ def main():
                         if width <= 390:
                             assert len({round(e['top']) for e in cards}) == len(cards), (label,cards)
                         assert not errors, (label,errors)
+                        if width == 390:
+                            selectors = page.locator('.home-feed .category')
+                            assert selectors.count() > 1, label
+                            for chip in selectors.all():
+                                chip.click()
+                                active = page.locator('.home-feed .category[aria-pressed="true"]')
+                                expect(active).to_have_count(1)
+                                assert chip.get_attribute('aria-pressed') == 'true', label
+                                expect(active).to_have_css('background-color', active_bg)
+                                expect(active).to_have_css('border-top-color', active_bg)
+                                expect(active).to_have_css('color', active_text)
                         snapshots += 1
 
         for theme, accent in [('light','rgb(0, 0, 0)'), ('dark','rgb(255, 255, 255)')]:
