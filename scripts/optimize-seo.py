@@ -11,6 +11,7 @@ from datetime import datetime
 from email.utils import format_datetime
 import copy
 import json
+import mimetypes
 import posixpath
 import re
 import subprocess
@@ -292,7 +293,7 @@ for path in sorted(STATIC.rglob('index.html')):
     for key, value in {'og:title': headline, 'og:description': description, 'og:url': url,
                        'og:site_name': 'Antonio V. Franco', 'og:locale': OG_LOCALE[lang],
                        'og:image': image['url'], 'og:image:secure_url': image['url'],
-                       'og:image:type': 'image/png' if pid else 'image/webp', 'og:image:alt': headline}.items():
+                       'og:image:type': mimetypes.guess_type(urlsplit(image['url']).path)[0] or 'application/octet-stream', 'og:image:alt': headline}.items():
         meta(head, key, value, True)
     for old in head.xpath('./meta[@property="og:locale:alternate"]'):
         head.remove(old)
@@ -345,7 +346,9 @@ for path in sorted(STATIC.rglob('index.html')):
             posting['abstract'] = text(intro[0])
         if pub:
             posting['datePublished'] = pub[0]
-            posting['dateModified'] = pub[0]  # No invented editorial update.
+        modified = head.xpath('./meta[@property="article:modified_time"]/@content')
+        if modified and (not pub or modified[0] >= pub[0]):
+            posting['dateModified'] = modified[0]
         webpage['mainEntity'] = {'@id': posting['@id']}
         crumb_nodes = doc.xpath(f'//*[{cls("hw-article-breadcrumb")}]/a')
         crumb_name = text(crumb_nodes[0]) if crumb_nodes else 'Blog'

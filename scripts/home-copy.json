@@ -14,7 +14,7 @@
     "empty": "Keine Artikel entsprechen deiner Suche.",
     "categories": {
       "mathematics": "KI und Mathematik",
-      "astronomy": "Astronomie und Technik"
+      "astronomy": "Astronomie und Ingenieurwesen"
     }
   },
   "el": {
@@ -32,7 +32,7 @@
     "empty": "No articles match your search.",
     "categories": {
       "mathematics": "AI & Mathematics",
-      "astronomy": "Astronomy and engineering"
+      "astronomy": "Astronomy & Engineering"
     }
   },
   "es": {
@@ -104,7 +104,7 @@
     "empty": "Nenhum artigo corresponde à busca.",
     "categories": {
       "mathematics": "IA e Matemática",
-      "astronomy": "Astronomia e engenharia"
+      "astronomy": "Astronomia e Engenharia"
     }
   },
   "ru": {

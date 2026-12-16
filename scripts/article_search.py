@@ -57,6 +57,19 @@ def facts(page, source, root):
     check(urlsplit(author_url).scheme == 'https' and bool(author.get('name')), 'invalid author')
     web = one([n for n in graph if n.get('@id') == item.get('mainEntityOfPage', {}).get('@id')
                and n.get('@type') == 'WebPage'], 'matching WebPage')
+    robots = one(meta('robots', 'name'), 'robots metadata')
+    directives = {part.strip().lower() for part in robots.split(',')}
+    check(not {'noindex', 'nofollow', 'nosnippet', 'none'} & directives
+          and 'max-image-preview:large' in directives,
+          'article must allow indexing, snippets and large image previews')
+    published = doc.xpath('//header[contains(concat(" ", normalize-space(@class), " "), " article-header ")]'
+                          '//p[contains(concat(" ", normalize-space(@class), " "), " article-published ")]/time')
+    if item.get('datePublished'):
+        visible = one(published, 'visible publication date')
+        check(visible.get('datetime') == item['datePublished'] and
+              bool(visible.text_content().strip()), 'visible publication date must match BlogPosting')
+    check(not published or bool(item.get('datePublished')),
+          'visible publication date is absent from the article graph')
     description = one(meta('description', 'name'), 'description')
     check(find('./title/text()') and item['headline'] == heading and item['inLanguage'] == lang
           and item['url'] == canonical and web['url'] == canonical
