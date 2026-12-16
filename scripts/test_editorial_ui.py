@@ -120,6 +120,26 @@ def main():
                                 expect(active).to_have_css('color', active_text)
                         snapshots += 1
 
+        # Check the text position, not just the full-width date row, in RTL too.
+        dates = 0
+        for theme in PALETTE:
+            with browser_context(browser, 390, theme) as context:
+                page = context.new_page()
+                for lang in LANGUAGES:
+                    feed = ET.parse(root / 'blog' / lang / 'index.xml')
+                    for item in feed.findall('channel/item'):
+                        path = urlsplit(item.findtext('link')).path
+                        page.goto(HOST + path, wait_until='domcontentloaded')
+                        difference = page.locator('.article-header .article-published time').evaluate('''el => {
+                            const h = el.closest('.article-header').getBoundingClientRect();
+                            const t = el.getBoundingClientRect();
+                            return Math.abs(t.left + t.width / 2 - h.left - h.width / 2);
+                        }''')
+                        assert difference <= 1, (theme, lang, path, difference)
+                        dates += 1
+        assert dates > 0
+        print(f'PASS: {dates} centered article dates across locales and themes.')
+
         for theme, accent in [('light','rgb(0, 0, 0)'), ('dark','rgb(255, 255, 255)')]:
             with browser_context(browser,390,theme) as context:
                 page=context.new_page()

@@ -159,6 +159,7 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 .article-eyebrow { justify-content: center; margin-block-end: .95rem; font-size: .91rem; }
 .article-header h1 { margin-inline: auto; max-inline-size: 27ch; font-size: clamp(2.35rem, 5vw, 4.55rem); line-height: 1.1; font-weight: 630; letter-spacing: -.043em; }
 .article-byline { margin-block-start: 1.15rem; color: var(--muted); font-size: .98rem; font-weight: 650; }
+.article-header .article-published { justify-content: center; text-align: center; }
 .article-actions { position: relative; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: .55rem .8rem; margin-block-start: 1.35rem; }
 .call-to-action, .share-button { align-items: center; justify-content: center; gap: .45rem; border: 1px solid var(--strong-line); padding: .48rem .76rem; min-block-size: 2.5rem; border-radius: .62rem; font-size: .88rem; font-weight: 750; text-decoration: none; }
 .call-to-action { display: inline-flex; background: var(--inverse-bg); color: var(--inverse); }
