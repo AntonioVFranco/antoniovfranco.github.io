@@ -19,7 +19,7 @@ LANG_LINK = re.compile(r'(<a href=")([^"]+)(" data-lang-choice="[a-z]{2}"[^>]*>)
 SCRIPT = re.compile(r'(src="(?:\.\./)*assets/editorial\.js)(?:\?[^"]*)?(")')
 DOMAIN = 'https://antoniovfranco.com'
 
-def prepare_page(path, root, script_version, article_style_version):
+def prepare_page(path, root, script_version, style_version):
     original = path.read_text()
     header = HEADER.search(original)
     if not header:
@@ -41,10 +41,7 @@ def prepare_page(path, root, script_version, article_style_version):
     updated,n = FOOTER.subn(r'\g<1><small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>',updated,count=1)
     if n != 1: raise ValueError(f'{path}: missing editorial footer')
     updated = SOLUTIONS_LINK.sub('',updated)
-    version = 'editorial-home-e93fb7520c10' if '<!-- home-feed:start -->' in original else 'editorial-home-1'
-    if path.relative_to(root).parts[0] == 'articles' and 'class="meta article-published"' in original:
-        version = article_style_version
-    updated,n = CSS.subn(lambda m:m[1]+'?v='+version+m[2],updated,count=1)
+    updated,n = CSS.subn(lambda m:m[1]+'?v='+style_version+m[2],updated,count=1)
     if n != 1: raise ValueError(f'{path}: missing editorial styles')
     updated,n = SCRIPT.subn(lambda m:m[1]+'?v='+script_version+m[2],updated,count=1)
     if n != 1: raise ValueError(f'{path}: missing editorial script')
@@ -56,8 +53,8 @@ def prepare_site_brand(root):
         if not (root / 'assets' / 'fonts' / file).is_file():
             raise FileNotFoundError(file)
     script_digest = hashlib.sha256((root / 'assets' / 'editorial.js').read_bytes()).hexdigest()[:12]
-    article_style_version = 'editorial-article-' + hashlib.sha256((root / 'assets' / 'editorial.css').read_bytes()).hexdigest()[:12]
-    count=sum(prepare_page(path,root,'language-'+script_digest,article_style_version) for path in sorted(root.rglob('index.html')))
+    style_version = 'editorial-' + hashlib.sha256((root / 'assets' / 'editorial.css').read_bytes()).hexdigest()[:12]
+    count=sum(prepare_page(path,root,'language-'+script_digest,style_version) for path in sorted(root.rglob('index.html')))
     if not count: raise ValueError('No editorial pages found')
     print(f'Google Sans wordmark and shared navigation checked on {count} editorial pages.')
     return count

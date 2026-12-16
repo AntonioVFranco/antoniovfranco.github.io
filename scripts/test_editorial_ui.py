@@ -120,6 +120,52 @@ def main():
                                 expect(active).to_have_css('color', active_text)
                         snapshots += 1
 
+        # Touch devices retain hover after taps; a pointer over the desktop
+        # switch also must not paint a frame. Keyboard focus uses an underline.
+        toggles = 0
+        for width in (390, 1024):
+            for initial in PALETTE:
+                with browser_context(browser, width, initial) as context:
+                    page = context.new_page()
+                    for lang in LANGUAGES:
+                        for route in (f'/{lang}/', f'/articles/designing-my-mathematics-study-environment/{lang}/'):
+                            page.goto(HOST + route, wait_until='domcontentloaded')
+                            switch = page.locator('.theme-switch')
+                            root_html = page.locator('html')
+                            expect(root_html).to_have_attribute('data-theme', initial)
+
+                            def assert_unframed():
+                                expect(switch).to_have_css('border-top-color', 'rgba(0, 0, 0, 0)')
+                                expect(switch).to_have_css('background-color', 'rgba(0, 0, 0, 0)')
+                                expect(switch).to_have_css('outline-style', 'none')
+                                expect(switch).to_have_css('box-shadow', 'none')
+
+                            assert_unframed()
+                            if width >= 600:
+                                switch.hover()
+                                assert_unframed()
+                            for target in ('light' if initial == 'dark' else 'dark', initial):
+                                if width < 600:
+                                    switch.tap()
+                                else:
+                                    switch.click()
+                                expect(root_html).to_have_attribute('data-theme', target)
+                                expect(switch).to_have_attribute('aria-pressed', str(target == 'light').lower())
+                                expect(switch.locator('.sun' if target == 'dark' else '.moon')).to_be_visible()
+                                expect(switch.locator('.moon' if target == 'dark' else '.sun')).to_be_hidden()
+                                assert_unframed()
+                            toggles += 1
+                    if width >= 600:
+                        switch.press('Tab')
+                        page.keyboard.press('Shift+Tab')
+                        assert switch.evaluate("(el)=>el===document.activeElement && el.matches(':focus-visible')")
+                        assert switch.evaluate("(el)=>getComputedStyle(el,'::after').borderBottomWidth") == '2px'
+                        assert_unframed()
+                        switch.press('Space')
+                        expect(root_html).to_have_attribute('data-theme', 'light' if initial == 'dark' else 'dark')
+                        assert_unframed()
+        print(f'PASS: {toggles} theme switch round trips without a frame; keyboard underline preserved.')
+
         # Check the text position, not just the full-width date row, in RTL too.
         dates = 0
         for theme in PALETTE:

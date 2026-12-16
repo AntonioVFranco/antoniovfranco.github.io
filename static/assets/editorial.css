@@ -85,7 +85,14 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
   border: 1px solid transparent; border-radius: .35rem; background: transparent; cursor: pointer;
 }
 .tool svg, .language summary svg, .search svg, .share-button svg { display: block; inline-size: 1.1rem; block-size: 1.1rem; flex-shrink: 0; }
-.tool:hover, .language > summary:hover, .language[open] > summary { border-color: var(--line); background: var(--surface); }
+.tool:not(.theme-switch):hover, .language > summary:hover, .language[open] > summary { border-color: var(--line); background: var(--surface); }
+/* Touch browsers can keep :hover after a tap. Keep the switch unframed. */
+.theme-switch { position: relative; -webkit-tap-highlight-color: transparent; }
+.theme-switch:focus-visible { outline: none; }
+.theme-switch:focus-visible::after {
+  content: ""; position: absolute; inset-inline: 33%; inset-block-end: .3rem;
+  border-block-end: 2px solid var(--focus); pointer-events: none;
+}
 [data-theme="dark"] .moon, [data-theme="light"] .sun { display: none; }
 .theme-switch, .share-button { display: none; }
 .js .theme-switch, .js .share-button { display: inline-flex; }
