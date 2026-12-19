@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Introduzindo o Shansu: como agentes escolhem tarefas quando descobrem tardiamente que um pré-requisito foi revogado | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-3560b6976a92">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+
+<link rel="canonical" href="https://antoniovfranco.com/articles/introducing-shansu/pt/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/introducing-shansu/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/introducing-shansu/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/introducing-shansu/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/introducing-shansu/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/introducing-shansu/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/introducing-shansu/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/introducing-shansu/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/introducing-shansu/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/introducing-shansu/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/introducing-shansu/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/introducing-shansu/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/introducing-shansu/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/introducing-shansu/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/introducing-shansu/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/introducing-shansu/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/introducing-shansu/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/introducing-shansu/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/pt/index.xml">
+<meta name="description" content="Neste estudo, comparei dois planejadores que recebiam em momentos diferentes o aviso de que um pré-requisito de execução havia sido revogado.">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="Agentes de IA">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Introduzindo o Shansu: como agentes escolhem tarefas quando descobrem tardiamente que um pré-requisito foi revogado">
+<meta property="og:description" content="Neste estudo, comparei dois planejadores que recebiam em momentos diferentes o aviso de que um pré-requisito de execução havia sido revogado.">
+<meta property="og:url" content="https://antoniovfranco.com/articles/introducing-shansu/pt/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/shansu-article-cover.jpg">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/shansu-article-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Ilustração: mascotes sobre fundo vermelho, com SHANSU escrito ao fundo.">
+<meta property="og:image:width" content="1220">
+<meta property="og:image:height" content="686">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Introduzindo o Shansu: como agentes escolhem tarefas quando descobrem tardiamente que um pré-requisito foi revogado">
+<meta name="twitter:description" content="Neste estudo, comparei dois planejadores que recebiam em momentos diferentes o aviso de que um pré-requisito de execução havia sido revogado.">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/shansu-article-cover.jpg">
+<meta name="twitter:image:alt" content="Ilustração: mascotes sobre fundo vermelho, com SHANSU escrito ao fundo.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/about/pt/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/introducing-shansu/pt/#webpage","url":"https://antoniovfranco.com/articles/introducing-shansu/pt/","name":"Introduzindo o Shansu: como agentes escolhem tarefas quando descobrem tardiamente que um pré-requisito foi revogado","inLanguage":"pt","description":"Neste estudo, comparei dois planejadores que recebiam em momentos diferentes o aviso de que um pré-requisito de execução havia sido revogado.","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/shansu-article-cover.jpg","contentUrl":"https://antoniovfranco.com/assets/shansu-article-cover.jpg","width":1220,"height":686,"caption":"Ilustração: mascotes sobre fundo vermelho, com SHANSU escrito ao fundo."},"mainEntity":{"@id":"https://antoniovfranco.com/articles/introducing-shansu/pt/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/introducing-shansu/pt/#article","url":"https://antoniovfranco.com/articles/introducing-shansu/pt/","headline":"Introduzindo o Shansu: como agentes escolhem tarefas quando descobrem tardiamente que um pré-requisito foi revogado","description":"Neste estudo, comparei dois planejadores que recebiam em momentos diferentes o aviso de que um pré-requisito de execução havia sido revogado.","inLanguage":"pt","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/shansu-article-cover.jpg","contentUrl":"https://antoniovfranco.com/assets/shansu-article-cover.jpg","width":1220,"height":686,"caption":"Ilustração: mascotes sobre fundo vermelho, com SHANSU escrito ao fundo."},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/introducing-shansu/pt/#webpage"},"datePublished":"2026-12-19","dateModified":"2026-12-19","articleSection":"Agentes de IA","articleBody":"Estou desenvolvendo o Shansu, um projeto de pesquisa que usa simulações para estudar como agentes coordenam tarefas em várias etapas. Quero entender o que os agentes fazem quando já não podem executar o plano original que lhes foi proposto: que trabalho conseguem aproveitar, o que precisam abandonar e de onde vale a pena retomá-lo. Neste estudo, comparei dois planejadores que recebiam em momentos diferentes o aviso de que um pré-requisito de execução havia sido revogado. Medi quanto progresso cada um conseguia entregar dentro do prazo da simulação e em quais decisões surgiu a diferença entre eles. O que os planejadores sabiam Em cada simulação, determinadas tarefas só contavam como concluídas se todos os seus pré-requisitos permanecessem válidos do início ao fim. O simulador podia revogar dois pré-requisitos, que chamei de X e Y. Uma tarefa que dependia de Y, por exemplo, não contava como concluída se Y já tivesse sido revogado quando o agente a iniciou. Os dois planejadores enfrentavam as mesmas tarefas, os mesmos prazos e as mesmas regras. Um deles tinha acesso antecipado ao registro de quais pré-requisitos haviam sido revogados enquanto o outro só recebia a notificação no horário previsto pelo simulador. A medida de progresso levava em conta quais entregas o simulador aceitava e quando elas eram concluídas. Uma entrega aceita mais cedo contribuía por mais tempo até o fim da simulação. Nos 18 pares sem atraso, os planejadores tiveram o mesmo progresso nas 72 trajetórias comparadas. Em 17 dos 30 pares com atraso que examinei, o planejador com acesso antecipado obteve mais progresso esperado. Em seis desses 17 pares, a primeira oportunidade de usar o aviso não explicou nenhuma parte da diferença de progresso. Para explicar esses seis pares, precisei examinar as demais decisões, inclusive as que os planejadores tomaram antes de saber da revogação. Por que a tarefa 2 foi escolhida em vez da 3 Em um dos cenários, o simulador revogou Y, mas manteve X válido. Os dois planejadores seguiram o mesmo caminho até a escolha da próxima tarefa. O que ainda não sabia da revogação de Y iniciou a tarefa 2. O que já sabia da revogação iniciou a tarefa 3. A escolha da tarefa antes do avisoAviso antecipadoAviso tardioAviso antecipadoO simulador revogou Y e manteve X válido.O planejador soube da revogação antes da escolha.Escolheu iniciar a tarefa 3.Aviso tardioO simulador revogou Y e manteve X válido.Escolheu iniciar a tarefa 2 sem saber da revogação.A notificação veio depois da escolha. Para medir a diferença entre essas escolhas, também consultei o que o cálculo do planejador informado previa caso ele tivesse iniciado a tarefa 2. No passo seguinte, o cálculo indicava que ele poderia interromper a tarefa 2 e iniciar a 3. Ele não fez essa troca na trajetória registrada: já havia começado pela tarefa 3. A comparação entre iniciar pela tarefa 2 e iniciar pela 3 explica metade da diferença esperada de progresso naquele par. A comparação no passo seguinte explica a outra metade. Em cinco dos seis pares, a primeira escolha que reduziu o progresso apareceu depois que um planejador soube da revogação e antes que o outro recebesse o aviso. No sexto, toda a diferença de progresso veio da escolha inicial, antes que qualquer um soubesse quais pré-requisitos seriam revogados. O caso é compatível com a hipótese de que o horário previsto para receber a notificação influencia o plano desde a primeira escolha. Não testei se essa explicação vale fora da simulação. O que registrar ao avaliar agentes Se você está testando como um agente reage à perda de um pré-requisito, registre quatro coisas: qual pré-requisito foi revogado, quando o agente soube disso, que tarefa ele escolheu antes e depois do aviso e quais outras tarefas ainda podia iniciar. Compare o progresso entregue ao longo da execução. Só a pontuação final não mostra se a diferença começou quando o agente escolheu a próxima tarefa ou numa decisão anterior. Usei planejadores exatos em cenários simulados. O estudo não mede como agentes em produção reagem a avisos atrasados. Os 30 pares pertencem à mesma matriz de desenvolvimento, e eu já conhecia as contagens agregadas quando defini como examinar as decisões. A análise localiza as diferenças nesses testes; ela não é uma avaliação cega.","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/introducing-shansu/pt/#shansu-section-1","name":"O que os planejadores sabiam"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/introducing-shansu/pt/#shansu-section-2","name":"Por que a tarefa 2 foi escolhida em vez da 3"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/introducing-shansu/pt/#shansu-section-3","name":"O que registrar ao avaliar agentes"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+
+
+
+<link rel="preload" as="image" href="/assets/shansu-article-cover.jpg"><link rel="stylesheet" href="/assets/shansu-timeline.css"><script src="/assets/shansu-timeline.js" defer></script><!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/about/pt/">
+<meta property="article:published_time" content="2026-12-19">
+<meta property="article:modified_time" content="2026-12-19">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../pt/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="Ver todos os artigos">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="Escolher idioma · Português"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">PT</span></summary>
+        <ul class="language-menu"><li><a href="/articles/introducing-shansu/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/introducing-shansu/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/introducing-shansu/pt/" data-lang-choice="pt" hreflang="pt" lang="pt" aria-current="page"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/introducing-shansu/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/introducing-shansu/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/introducing-shansu/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/introducing-shansu/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/introducing-shansu/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/introducing-shansu/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/introducing-shansu/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/introducing-shansu/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/introducing-shansu/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/introducing-shansu/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/introducing-shansu/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/introducing-shansu/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/introducing-shansu/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="Alternar tema claro" title="Alternar tema claro" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">Agentes de IA</span></div>
+  <h1>Introduzindo o Shansu: como agentes escolhem tarefas quando descobrem tardiamente que um pré-requisito foi revogado</h1>
+  <p class="article-byline">por Antonio V. Franco</p>
+  <p class="meta article-published"><time datetime="2026-12-19">19 de dezembro de 2026</time></p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">Ler artigo</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/introducing-shansu/pt/" data-copied="Link copiado" data-copy-label="Copiar link"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>Compartilhar</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/shansu-article-cover.jpg" width="1220" height="686" alt="Ilustração: mascotes sobre fundo vermelho, com SHANSU escrito ao fundo." fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+
+  <aside class="toc"><details><summary>Neste artigo</summary><nav aria-label="Neste artigo"><ul><li><a href="#shansu-section-1">O que os planejadores sabiam</a></li><li><a href="#shansu-section-2">Por que a tarefa 2 foi escolhida em vez da 3</a></li><li><a href="#shansu-section-3">O que registrar ao avaliar agentes</a></li></ul></nav></details></aside>
+  <article class="prose" id="article-text">
+<p>Estou desenvolvendo o Shansu, um projeto de pesquisa que usa simulações para estudar como agentes coordenam tarefas em várias etapas. Quero entender o que os agentes fazem quando já não podem executar o plano original que lhes foi proposto: que trabalho conseguem aproveitar, o que precisam abandonar e de onde vale a pena retomá-lo.</p>
+<p>Neste estudo, comparei dois planejadores que recebiam em momentos diferentes o aviso de que um pré-requisito de execução havia sido revogado. Medi quanto progresso cada um conseguia entregar dentro do prazo da simulação e em quais decisões surgiu a diferença entre eles.</p>
+<section id="shansu-section-1"><h2>O que os planejadores sabiam</h2>
+<p>Em cada simulação, determinadas tarefas só contavam como concluídas se todos os seus pré-requisitos permanecessem válidos do início ao fim. O simulador podia revogar dois pré-requisitos, que chamei de X e Y. Uma tarefa que dependia de Y, por exemplo, não contava como concluída se Y já tivesse sido revogado quando o agente a iniciou.</p>
+<p>Os dois planejadores enfrentavam as mesmas tarefas, os mesmos prazos e as mesmas regras. Um deles tinha acesso antecipado ao registro de quais pré-requisitos haviam sido revogados enquanto o outro só recebia a notificação no horário previsto pelo simulador.</p>
+<p>A medida de progresso levava em conta quais entregas o simulador aceitava e quando elas eram concluídas. Uma entrega aceita mais cedo contribuía por mais tempo até o fim da simulação.</p>
+<p>Nos 18 pares sem atraso, os planejadores tiveram o mesmo progresso nas 72 trajetórias comparadas. Em 17 dos 30 pares com atraso que examinei, o planejador com acesso antecipado obteve mais progresso esperado. Em seis desses 17 pares, a primeira oportunidade de usar o aviso não explicou nenhuma parte da diferença de progresso. Para explicar esses seis pares, precisei examinar as demais decisões, inclusive as que os planejadores tomaram antes de saber da revogação.</p>
+</section>
+<section id="shansu-section-2"><h2>Por que a tarefa 2 foi escolhida em vez da 3</h2>
+<p>Em um dos cenários, o simulador revogou Y, mas manteve X válido. Os dois planejadores seguiram o mesmo caminho até a escolha da próxima tarefa. O que ainda não sabia da revogação de Y iniciou a tarefa 2. O que já sabia da revogação iniciou a tarefa 3.</p>
+<aside class="shansu-timeline" aria-labelledby="shansu-timeline-title" data-shansu-timeline=""><h3 id="shansu-timeline-title">A escolha da tarefa antes do aviso</h3><fieldset aria-labelledby="shansu-timeline-title" hidden><div class="shansu-timeline-options"><label><input name="shansu-notice" type="radio" value="early" checked><span>Aviso antecipado</span></label><label><input name="shansu-notice" type="radio" value="late"><span>Aviso tardio</span></label></div></fieldset><div data-shansu-panel="early" data-shansu-announcement="Aviso antecipado: Escolheu iniciar a tarefa 3."><h4>Aviso antecipado</h4><ol><li>O simulador revogou Y e manteve X válido.</li><li>O planejador soube da revogação antes da escolha.</li><li>Escolheu iniciar a tarefa 3.</li></ol></div><div data-shansu-panel="late" data-shansu-announcement="Aviso tardio: Escolheu iniciar a tarefa 2 sem saber da revogação."><h4>Aviso tardio</h4><ol><li>O simulador revogou Y e manteve X válido.</li><li>Escolheu iniciar a tarefa 2 sem saber da revogação.</li><li>A notificação veio depois da escolha.</li></ol></div><p class="shansu-timeline-live" data-shansu-live="" role="status" aria-live="polite" aria-atomic="true"></p></aside>
+<p>Para medir a diferença entre essas escolhas, também consultei o que o cálculo do planejador informado previa caso ele tivesse iniciado a tarefa 2. No passo seguinte, o cálculo indicava que ele poderia interromper a tarefa 2 e iniciar a 3. Ele não fez essa troca na trajetória registrada: já havia começado pela tarefa 3.</p>
+<p>A comparação entre iniciar pela tarefa 2 e iniciar pela 3 explica metade da diferença esperada de progresso naquele par. A comparação no passo seguinte explica a outra metade.</p>
+<p>Em cinco dos seis pares, a primeira escolha que reduziu o progresso apareceu depois que um planejador soube da revogação e antes que o outro recebesse o aviso. No sexto, toda a diferença de progresso veio da escolha inicial, antes que qualquer um soubesse quais pré-requisitos seriam revogados.</p>
+<p>O caso é compatível com a hipótese de que o horário previsto para receber a notificação influencia o plano desde a primeira escolha. Não testei se essa explicação vale fora da simulação.</p>
+</section>
+<section id="shansu-section-3"><h2>O que registrar ao avaliar agentes</h2>
+<p>Se você está testando como um agente reage à perda de um pré-requisito, registre quatro coisas: qual pré-requisito foi revogado, quando o agente soube disso, que tarefa ele escolheu antes e depois do aviso e quais outras tarefas ainda podia iniciar. Compare o progresso entregue ao longo da execução. Só a pontuação final não mostra se a diferença começou quando o agente escolheu a próxima tarefa ou numa decisão anterior.</p>
+<p>Usei planejadores exatos em cenários simulados. O estudo não mede como agentes em produção reagem a avisos atrasados.</p>
+<p>Os 30 pares pertencem à mesma matriz de desenvolvimento, e eu já conhecia as contagens agregadas quando defini como examinar as decisões. A análise localiza as diferenças nesses testes; ela não é uma avaliação cega.</p>
+</section>
+</article></div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/pt/">Privacidade</a></div>
+</div></footer>
+</body></html>

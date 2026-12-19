@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>介绍 Shansu：智能体得知前置条件已被撤销太晚时，如何选择任务 | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-3560b6976a92">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+
+<link rel="canonical" href="https://antoniovfranco.com/articles/introducing-shansu/zh/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/introducing-shansu/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/introducing-shansu/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/introducing-shansu/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/introducing-shansu/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/introducing-shansu/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/introducing-shansu/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/introducing-shansu/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/introducing-shansu/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/introducing-shansu/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/introducing-shansu/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/introducing-shansu/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/introducing-shansu/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/introducing-shansu/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/introducing-shansu/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/introducing-shansu/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/introducing-shansu/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/introducing-shansu/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/zh/index.xml">
+<meta name="description" content="在这项研究中，我比较了两种规划器。">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="人工智能智能体">
+<meta property="og:type" content="article">
+<meta property="og:title" content="介绍 Shansu：智能体得知前置条件已被撤销太晚时，如何选择任务">
+<meta property="og:description" content="在这项研究中，我比较了两种规划器。">
+<meta property="og:url" content="https://antoniovfranco.com/articles/introducing-shansu/zh/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/shansu-article-cover.jpg">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/shansu-article-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="红色背景上的吉祥物插画，带有 SHANSU 字样。">
+<meta property="og:image:width" content="1220">
+<meta property="og:image:height" content="686">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="介绍 Shansu：智能体得知前置条件已被撤销太晚时，如何选择任务">
+<meta name="twitter:description" content="在这项研究中，我比较了两种规划器。">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/shansu-article-cover.jpg">
+<meta name="twitter:image:alt" content="红色背景上的吉祥物插画，带有 SHANSU 字样。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/about/zh/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/introducing-shansu/zh/#webpage","url":"https://antoniovfranco.com/articles/introducing-shansu/zh/","name":"介绍 Shansu：智能体得知前置条件已被撤销太晚时，如何选择任务","inLanguage":"zh","description":"在这项研究中，我比较了两种规划器。","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/shansu-article-cover.jpg","contentUrl":"https://antoniovfranco.com/assets/shansu-article-cover.jpg","width":1220,"height":686,"caption":"红色背景上的吉祥物插画，带有 SHANSU 字样。"},"mainEntity":{"@id":"https://antoniovfranco.com/articles/introducing-shansu/zh/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/introducing-shansu/zh/#article","url":"https://antoniovfranco.com/articles/introducing-shansu/zh/","headline":"介绍 Shansu：智能体得知前置条件已被撤销太晚时，如何选择任务","description":"在这项研究中，我比较了两种规划器。","inLanguage":"zh","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/shansu-article-cover.jpg","contentUrl":"https://antoniovfranco.com/assets/shansu-article-cover.jpg","width":1220,"height":686,"caption":"红色背景上的吉祥物插画，带有 SHANSU 字样。"},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/introducing-shansu/zh/#webpage"},"datePublished":"2026-12-19","dateModified":"2026-12-19","articleSection":"人工智能智能体","articleBody":"我正在开发 Shansu。这是一个用模拟来研究智能体如何协调多阶段任务的项目。我想弄清楚，原定计划已经无法执行时，智能体会怎么做：哪些已完成的工作还能利用，哪些必须放弃，又该从哪里接着做。 在这项研究中，我比较了两种规划器。执行任务所需的一个前置条件被撤销后，两种规划器在不同时间收到通知。我衡量了它们在模拟期限内各自完成了多少有效进展，并追查差异出现在哪些决策上。 两种规划器各自知道什么 在每次模拟中，有些任务只有在全部前置条件从开始到结束始终有效时，才算完成。模拟器可以撤销两个前置条件，我将它们记作 X 和 Y。以依赖 Y 的任务为例，如果智能体开始这项任务时 Y 已被撤销，这项任务就不计为完成。 两种规划器面对相同的任务、期限和规则。其中一种能提前查看哪些前置条件已被撤销的记录，另一种则要等到模拟器预定的时刻才收到通知。 进展指标同时考虑模拟器接受了哪些交付成果以及它们的完成时间。一项交付成果越早被接受，它对进展指标的贡献就持续得越久，直到模拟结束。 在通知没有延迟的 18 组配对中，两种规划器在比较的 72 条轨迹上取得了相同的进展。在我检查的 30 组有延迟的配对中，有 17 组是提前获得信息的规划器取得了更高的预期进展。在这 17 组中，有 6 组的第一次利用通知的机会完全无法解释进展差异。要解释这 6 组，我还需要检查其他决策，包括规划器得知撤销之前做出的选择。 为什么选择了任务 2，而不是任务 3 在一个场景中，模拟器撤销了 Y，但 X 仍然有效。两种规划器一直走在同一条路径上，直到必须选择下一项任务。还不知道 Y 已被撤销的规划器开始了任务 2，已经知道的则开始了任务 3。 通知前的任务选择提前通知延迟通知提前通知模拟器撤销了 Y，X 仍然有效。规划器在选择前得知了撤销。规划器选择开始任务 3。延迟通知模拟器撤销了 Y，X 仍然有效。规划器在不知撤销的情况下选择开始任务 2。通知在选择后才到达。 为了衡量这两个选择之间的差异，我还查看了提前获知消息的规划器在假设自己先开始任务 2 时得出的计算结果。计算显示，它可以在下一步中断任务 2，转而开始任务 3。不过，记录下来的实际轨迹里没有发生这次切换：它一开始就选择了任务 3。 在这组配对中，比较先做任务 2 和先做任务 3，解释了预期进展差异的一半。另有一半来自对下一步选择的比较。 在这 6 组配对中的 5 组里，第一个降低进展的选择出现在一种规划器已经得知撤销，而另一种还没收到通知的这段时间内。第 6 组的进展差异则全部来自最初的选择，当时两种规划器都还不知道哪些前置条件会被撤销。 这个案例与以下假设相符：规划器预计何时收到撤销通知，可能从第一次选择起就影响其计划。我没有检验这种解释在模拟之外是否也成立。 评估智能体时要记录什么 如果你在测试智能体如何应对前置条件失效，可以记录四件事：哪个前置条件被撤销、智能体何时得知、它在收到通知前后分别选择了什么任务，以及当时还有哪些任务可做。随后比较整个执行过程中的有效进展。只看最终得分，无法判断差异是从选择下一项任务时开始的，还是更早的决策造成的。 我使用的是模拟场景中的精确规划器。这项研究没有测量生产环境中的智能体如何应对延迟通知。 这 30 组配对都来自同一个开发测试矩阵。在确定如何逐项检查决策时，我已经知道汇总计数。分析能指出这些测试中差异发生的位置，但不是盲评。","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/introducing-shansu/zh/#shansu-section-1","name":"两种规划器各自知道什么"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/introducing-shansu/zh/#shansu-section-2","name":"为什么选择了任务 2，而不是任务 3"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/introducing-shansu/zh/#shansu-section-3","name":"评估智能体时要记录什么"}],"translationOfWork":{"@id":"https://antoniovfranco.com/articles/introducing-shansu/pt/#article"}}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+
+
+
+<link rel="preload" as="image" href="/assets/shansu-article-cover.jpg"><link rel="stylesheet" href="/assets/shansu-timeline.css"><script src="/assets/shansu-timeline.js" defer></script><!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/about/zh/">
+<meta property="article:published_time" content="2026-12-19">
+<meta property="article:modified_time" content="2026-12-19">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../zh/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="浏览所有文章">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="选择语言 · 简体中文"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">ZH</span></summary>
+        <ul class="language-menu"><li><a href="/articles/introducing-shansu/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/introducing-shansu/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/introducing-shansu/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/introducing-shansu/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/introducing-shansu/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/introducing-shansu/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/introducing-shansu/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/introducing-shansu/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/introducing-shansu/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/introducing-shansu/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/introducing-shansu/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/introducing-shansu/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/introducing-shansu/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/introducing-shansu/zh/" data-lang-choice="zh" hreflang="zh" lang="zh" aria-current="page"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/introducing-shansu/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/introducing-shansu/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="切换浅色主题" title="切换浅色主题" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">人工智能智能体</span></div>
+  <h1>介绍 Shansu：智能体得知前置条件已被撤销太晚时，如何选择任务</h1>
+  <p class="article-byline">作者：Antonio V. Franco</p>
+  <p class="meta article-published"><time datetime="2026-12-19">2026年12月19日</time></p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">阅读文章</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/introducing-shansu/zh/" data-copied="链接已复制" data-copy-label="复制链接"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>分享</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/shansu-article-cover.jpg" width="1220" height="686" alt="红色背景上的吉祥物插画，带有 SHANSU 字样。" fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+
+  <aside class="toc"><details><summary>本文内容</summary><nav aria-label="本文内容"><ul><li><a href="#shansu-section-1">两种规划器各自知道什么</a></li><li><a href="#shansu-section-2">为什么选择了任务 2，而不是任务 3</a></li><li><a href="#shansu-section-3">评估智能体时要记录什么</a></li></ul></nav></details></aside>
+  <article class="prose" id="article-text">
+<p>我正在开发 Shansu。这是一个用模拟来研究智能体如何协调多阶段任务的项目。我想弄清楚，原定计划已经无法执行时，智能体会怎么做：哪些已完成的工作还能利用，哪些必须放弃，又该从哪里接着做。</p>
+<p>在这项研究中，我比较了两种规划器。执行任务所需的一个前置条件被撤销后，两种规划器在不同时间收到通知。我衡量了它们在模拟期限内各自完成了多少有效进展，并追查差异出现在哪些决策上。</p>
+<section id="shansu-section-1"><h2>两种规划器各自知道什么</h2>
+<p>在每次模拟中，有些任务只有在全部前置条件从开始到结束始终有效时，才算完成。模拟器可以撤销两个前置条件，我将它们记作 X 和 Y。以依赖 Y 的任务为例，如果智能体开始这项任务时 Y 已被撤销，这项任务就不计为完成。</p>
+<p>两种规划器面对相同的任务、期限和规则。其中一种能提前查看哪些前置条件已被撤销的记录，另一种则要等到模拟器预定的时刻才收到通知。</p>
+<p>进展指标同时考虑模拟器接受了哪些交付成果以及它们的完成时间。一项交付成果越早被接受，它对进展指标的贡献就持续得越久，直到模拟结束。</p>
+<p>在通知没有延迟的 18 组配对中，两种规划器在比较的 72 条轨迹上取得了相同的进展。在我检查的 30 组有延迟的配对中，有 17 组是提前获得信息的规划器取得了更高的预期进展。在这 17 组中，有 6 组的第一次利用通知的机会完全无法解释进展差异。要解释这 6 组，我还需要检查其他决策，包括规划器得知撤销之前做出的选择。</p>
+</section>
+<section id="shansu-section-2"><h2>为什么选择了任务 2，而不是任务 3</h2>
+<p>在一个场景中，模拟器撤销了 Y，但 X 仍然有效。两种规划器一直走在同一条路径上，直到必须选择下一项任务。还不知道 Y 已被撤销的规划器开始了任务 2，已经知道的则开始了任务 3。</p>
+<aside class="shansu-timeline" aria-labelledby="shansu-timeline-title" data-shansu-timeline=""><h3 id="shansu-timeline-title">通知前的任务选择</h3><fieldset aria-labelledby="shansu-timeline-title" hidden><div class="shansu-timeline-options"><label><input name="shansu-notice" type="radio" value="early" checked><span>提前通知</span></label><label><input name="shansu-notice" type="radio" value="late"><span>延迟通知</span></label></div></fieldset><div data-shansu-panel="early" data-shansu-announcement="提前通知: 规划器选择开始任务 3。"><h4>提前通知</h4><ol><li>模拟器撤销了 Y，X 仍然有效。</li><li>规划器在选择前得知了撤销。</li><li>规划器选择开始任务 3。</li></ol></div><div data-shansu-panel="late" data-shansu-announcement="延迟通知: 规划器在不知撤销的情况下选择开始任务 2。"><h4>延迟通知</h4><ol><li>模拟器撤销了 Y，X 仍然有效。</li><li>规划器在不知撤销的情况下选择开始任务 2。</li><li>通知在选择后才到达。</li></ol></div><p class="shansu-timeline-live" data-shansu-live="" role="status" aria-live="polite" aria-atomic="true"></p></aside>
+<p>为了衡量这两个选择之间的差异，我还查看了提前获知消息的规划器在假设自己先开始任务 2 时得出的计算结果。计算显示，它可以在下一步中断任务 2，转而开始任务 3。不过，记录下来的实际轨迹里没有发生这次切换：它一开始就选择了任务 3。</p>
+<p>在这组配对中，比较先做任务 2 和先做任务 3，解释了预期进展差异的一半。另有一半来自对下一步选择的比较。</p>
+<p>在这 6 组配对中的 5 组里，第一个降低进展的选择出现在一种规划器已经得知撤销，而另一种还没收到通知的这段时间内。第 6 组的进展差异则全部来自最初的选择，当时两种规划器都还不知道哪些前置条件会被撤销。</p>
+<p>这个案例与以下假设相符：规划器预计何时收到撤销通知，可能从第一次选择起就影响其计划。我没有检验这种解释在模拟之外是否也成立。</p>
+</section>
+<section id="shansu-section-3"><h2>评估智能体时要记录什么</h2>
+<p>如果你在测试智能体如何应对前置条件失效，可以记录四件事：哪个前置条件被撤销、智能体何时得知、它在收到通知前后分别选择了什么任务，以及当时还有哪些任务可做。随后比较整个执行过程中的有效进展。只看最终得分，无法判断差异是从选择下一项任务时开始的，还是更早的决策造成的。</p>
+<p>我使用的是模拟场景中的精确规划器。这项研究没有测量生产环境中的智能体如何应对延迟通知。</p>
+<p>这 30 组配对都来自同一个开发测试矩阵。在确定如何逐项检查决策时，我已经知道汇总计数。分析能指出这些测试中差异发生的位置，但不是盲评。</p>
+</section>
+</article></div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/zh/">隐私</a></div>
+</div></footer>
+</body></html>

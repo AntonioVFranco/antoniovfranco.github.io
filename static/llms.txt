@@ -10,6 +10,7 @@
 - [متى يتداخل مربعان؟](https://antoniovfranco.com/articles/%D9%85%D8%AA%D9%89-%D9%8A%D8%AA%D8%AF%D8%A7%D8%AE%D9%84-%D9%85%D8%B1%D8%A8%D8%B9%D8%A7%D9%86/ar/): كيف يمكن لفارق صغير بين الإحداثيات أن يحدد صلاحية حل هندسي.
 - [الذكاء الاصطناعي والحوسبة الكمومية والبُعد الرابع: ما الذي يمكننا اختباره؟](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ar/): مقترح بحثي يستخدم الذكاء الاصطناعي ومحاكاة الحوسبة الكمومية لدراسة كيفية تمييز الإشارات من الضوضاء. المقال يطرح فرضية ولا يعرض نتائج تجريبية.
 - [كيف صممت بيئة دراسة الرياضيات باستخدام ChatGPT وIntelligent UI](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ar/): تطوير منهج تفاعلي للدراسة خلال استعدادي لاختبار Qualifier في IIT Madras.
+- [تقديم Shansu: كيف يختار الوكلاء مهامهم عندما يتأخر علمهم بإلغاء متطلب مسبق](https://antoniovfranco.com/articles/introducing-shansu/ar/): في هذه الدراسة، قارنتُ بين مخطِّطَين وصلهما في وقتين مختلفين إشعارٌ بإلغاء متطلب مسبق للتنفيذ.
 - [UniverseAmplun Beta 0.1: من استكشاف الفضاء إلى رصد السماء](https://antoniovfranco.com/articles/universeamplun-beta-01/ar/): محاكي فلكي يجمع الملاحة الفضائية ورصد السماء وحساب جداول المواقع الفلكية في تطبيق Android واحد.
 - [ما الذي تكشفه مراقبة المحيط عن الإشارة؟](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/ar/): كيف تساعد القياسات المكمّلة على التعرّف إلى الأنماط، وما الذي لا يكشفه متوسط التعرّف الصحيح عن كل هدف على حدة؟
 
@@ -17,6 +18,7 @@
 
 - [KI, Quantencomputing und die vierte Dimension: Was lässt sich testen?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/de/): Antonio V. Franco skizziert, wie KI und simuliertes Quantencomputing helfen könnten, Signale von Rauschen zu unterscheiden. Ein Forschungsvorhaben, keine Ergebnisse.
 - [Wie ich meine Lernumgebung für Mathematik mit ChatGPT und Intelligent UI gestaltet habe](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/de/): Die Entwicklung einer interaktiven Lernmethode während meiner Vorbereitung auf den Qualifier am IIT Madras.
+- [Shansu: Wie Agenten Aufgaben auswählen, wenn sie erst spät vom Wegfall einer Voraussetzung erfahren](https://antoniovfranco.com/articles/introducing-shansu/de/): In dieser Studie verglich ich zwei Planer, die zu unterschiedlichen Zeitpunkten erfuhren, dass eine Voraussetzung für die Ausführung entfallen war.
 - [UniverseAmplun Beta 0.1: von der Erkundung des Weltraums zur Himmelsbeobachtung](https://antoniovfranco.com/articles/universeamplun-beta-01/de/): Ein Astronomiesimulator, der Weltraumnavigation, Himmelsbeobachtung und Ephemeridenberechnungen in einer Android-App vereint.
 - [Wann überlappen sich zwei Quadrate?](https://antoniovfranco.com/articles/wann-ueberlappen-sich-zwei-quadrate/de/): Wie ein kleiner Unterschied zwischen Koordinaten darüber entscheiden kann, ob eine geometrische Lösung gültig ist.
 - [Was Beobachtungen im Umfeld über ein Signal verraten können](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/de/): Wie ergänzende Messungen helfen können, Muster zu erkennen, und was die mittlere Erkennungsrate über einzelne Ziele offenlässt.
@@ -26,6 +28,7 @@
 - [Πότε επικαλύπτονται δύο τετράγωνα;](https://antoniovfranco.com/articles/%CF%80%CF%8C%CF%84%CE%B5-%CE%B5%CF%80%CE%B9%CE%BA%CE%B1%CE%BB%CF%8D%CF%80%CF%84%CE%BF%CE%BD%CF%84%CE%B1%CE%B9-%CE%B4%CF%8D%CE%BF-%CF%84%CE%B5%CF%84%CF%81%CE%AC%CE%B3%CF%89%CE%BD%CE%B1/el/): Πώς μια μικρή διαφορά στις συντεταγμένες μπορεί να καθορίσει αν μια γεωμετρική λύση είναι έγκυρη.
 - [Τεχνητή νοημοσύνη, κβαντική υπολογιστική και η τέταρτη διάσταση: τι μπορούμε να ελέγξουμε;](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/el/): Ερευνητική πρόταση για τη διάκριση σήματος από θόρυβο με τεχνητή νοημοσύνη και προσομοίωση κβαντικών κυκλωμάτων. Δεν παρουσιάζονται πειραματικά αποτελέσματα.
 - [Πώς σχεδίασα το περιβάλλον μελέτης μαθηματικών με το ChatGPT και το Intelligent UI](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/el/): Η ανάπτυξη μιας διαδραστικής μεθόδου μελέτης κατά την προετοιμασία μου για το Qualifier του IIT Madras.
+- [Γνωριμία με το Shansu: πώς επιλέγουν εργασίες οι πράκτορες όταν μαθαίνουν αργά ότι μια προϋπόθεση έπαψε να ισχύει](https://antoniovfranco.com/articles/introducing-shansu/el/): Στη μελέτη αυτή συνέκρινα δύο συστήματα σχεδιασμού που ενημερώνονταν σε διαφορετικές χρονικές στιγμές ότι μια προϋπόθεση εκτέλεσης είχε πάψει να ισχύει.
 - [UniverseAmplun Beta 0.1: από την εξερεύνηση του διαστήματος στην παρατήρηση του ουρανού](https://antoniovfranco.com/articles/universeamplun-beta-01/el/): Ένας προσομοιωτής αστρονομίας που συνδυάζει την πλοήγηση στο διάστημα, την παρατήρηση του ουρανού και τον υπολογισμό εφημερίδων σε μία εφαρμογή Android.
 - [Τι μπορούν να μας πουν για ένα σήμα οι μετρήσεις γύρω του](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/el/): Πώς οι συμπληρωματικές μετρήσεις μπορούν να διευκολύνουν την αναγνώριση προτύπων και τι δεν δείχνει η μέση ανάκτηση για κάθε στόχο.
 
@@ -33,6 +36,7 @@
 
 - [AI, quantum computing, and the fourth dimension: what can we test?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/en/): Antonio V. Franco proposes using AI and simulated quantum circuits to study how to tell a signal from noise. The article presents a hypothesis, not experimental results.
 - [How I Designed My Mathematics Study Environment with ChatGPT and Intelligent UI](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/en/): Developing an interactive study method while preparing for the IIT Madras Qualifier.
+- [Introducing Shansu: how agents choose tasks when they learn late that a prerequisite was revoked](https://antoniovfranco.com/articles/introducing-shansu/en/): In this study, I compared two planners that learned at different times that a prerequisite for carrying out a task had been revoked.
 - [UniverseAmplun Beta 0.1: from exploring space to observing the sky](https://antoniovfranco.com/articles/universeamplun-beta-01/en/): An astronomy simulator that brings spaceflight, sky observation and ephemeris calculations together in one Android app.
 - [What looking around a signal can tell us about it](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/en/): How complementary measurements can help identify patterns, and what average recovery does not tell us about individual targets.
 - [When do two squares overlap?](https://antoniovfranco.com/articles/when-do-two-squares-overlap/en/): How a small difference in coordinates can determine whether a geometric solution is valid.
@@ -42,6 +46,7 @@
 - [IA, computación cuántica y la cuarta dimensión: ¿qué podemos poner a prueba?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/es/): Antonio V. Franco propone usar IA y circuitos cuánticos simulados para estudiar cómo distinguir una señal del ruido. El artículo plantea una hipótesis, sin resultados experimentales.
 - [¿Cuándo se superponen dos cuadrados?](https://antoniovfranco.com/articles/cuando-se-superponen-dos-cuadrados/es/): Cómo una pequeña diferencia entre coordenadas puede determinar la validez de una solución geométrica.
 - [Cómo diseñé mi entorno de estudio de matemáticas con ChatGPT y la Intelligent UI](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/es/): El desarrollo de un método de estudio interactivo durante mi preparación para el Qualifier del IIT Madras.
+- [Presentación de Shansu: cómo eligen tareas los agentes cuando se enteran tarde de que se revocó un requisito previo](https://antoniovfranco.com/articles/introducing-shansu/es/): En este estudio comparé dos planificadores que se enteraban en momentos distintos de que se había revocado un requisito previo para ejecutar una tarea.
 - [UniverseAmplun Beta 0.1: de la exploración espacial a la observación del cielo](https://antoniovfranco.com/articles/universeamplun-beta-01/es/): Un simulador astronómico que reúne navegación espacial, observación del cielo y cálculo de efemérides en una aplicación para Android.
 - [Lo que observar alrededor de una señal puede revelar sobre ella](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/es/): Cómo pueden ayudar las mediciones complementarias a identificar patrones y qué no nos dice la recuperación media sobre cada objetivo.
 
@@ -50,6 +55,7 @@
 - [دو مربع چه زمانی هم‌پوشانی دارند؟](https://antoniovfranco.com/articles/%D8%AF%D9%88-%D9%85%D8%B1%D8%A8%D8%B9-%DA%86%D9%87-%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D9%87%D9%85%D9%BE%D9%88%D8%B4%D8%A7%D9%86%DB%8C-%D8%AF%D8%A7%D8%B1%D9%86%D8%AF/fa/): چگونه تفاوتی کوچک در مختصات می‌تواند تعیین کند که یک راه‌حل هندسی معتبر است یا خیر.
 - [هوش مصنوعی، رایانش کوانتومی و بُعد چهارم: چه چیزی را می‌توانیم بیازماییم؟](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fa/): پیشنهادی پژوهشی برای تشخیص سیگنال از نویز با هوش مصنوعی و مدارهای کوانتومی شبیه‌سازی‌شده. مقاله یک فرضیه را طرح می‌کند و نتیجهٔ آزمایشی ارائه نمی‌دهد.
 - [چگونه محیط مطالعهٔ ریاضی‌ام را با ChatGPT و Intelligent UI طراحی کردم](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/fa/): شکل‌دادن به یک روش تعاملی مطالعه در دوران آمادگی من برای آزمون Qualifier مؤسسهٔ فناوری هند در مدرس.
+- [معرفی Shansu: عامل‌ها چگونه وظیفهٔ بعدی را انتخاب می‌کنند وقتی دیر از لغو یک پیش‌نیاز باخبر می‌شوند](https://antoniovfranco.com/articles/introducing-shansu/fa/): در این مطالعه دو برنامه‌ریز را مقایسه کردم که خبر لغو یکی از پیش‌نیازهای اجرا را در زمان‌های متفاوت می‌گرفتند.
 - [UniverseAmplun Beta 0.1: از کاوش فضا تا رصد آسمان](https://antoniovfranco.com/articles/universeamplun-beta-01/fa/): شبیه‌ساز نجومی که ناوبری فضایی، رصد آسمان و محاسبهٔ زیج را در یک برنامهٔ اندرویدی گرد هم می‌آورد.
 - [مشاهدهٔ پیرامون دربارهٔ یک سیگنال چه چیزی نشان می‌دهد؟](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/fa/): اندازه‌گیری‌های مکمل چگونه می‌توانند به شناسایی الگوها کمک کنند و میانگین بازیابی چه چیزی را دربارهٔ تک‌تک هدف‌ها نشان نمی‌دهد؟
 
@@ -57,6 +63,7 @@
 
 - [IA, informatique quantique et quatrième dimension : que pouvons-nous tester ?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/fr/): Antonio V. Franco propose d’étudier la distinction entre signal et bruit avec l’IA et des circuits quantiques simulés. L’article pose une hypothèse, sans résultats expérimentaux.
 - [Comment j’ai conçu mon environnement d’étude des mathématiques avec ChatGPT et l’Intelligent UI](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/fr/): Le développement d’une méthode d’étude interactive pendant ma préparation au Qualifier de l’IIT Madras.
+- [Présentation de Shansu : comment les agents choisissent leurs tâches quand ils apprennent tardivement qu’un prérequis a été révoqué](https://antoniovfranco.com/articles/introducing-shansu/fr/): Dans cette étude, j’ai comparé deux planificateurs qui n’apprenaient pas au même moment qu’un prérequis d’exécution avait été révoqué.
 - [Quand deux carrés se chevauchent-ils ?](https://antoniovfranco.com/articles/quand-deux-carres-se-chevauchent-ils/fr/): Comment une petite différence entre les coordonnées peut déterminer la validité d'une solution géométrique.
 - [UniverseAmplun Beta 0.1 : de l’exploration de l’espace à l’observation du ciel](https://antoniovfranco.com/articles/universeamplun-beta-01/fr/): Un simulateur astronomique qui réunit navigation spatiale, observation du ciel et calcul d’éphémérides dans une application Android.
 - [Ce qu’observer autour d’un signal peut nous apprendre sur lui](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/fr/): Comment les mesures complémentaires peuvent faciliter l’identification des motifs, et ce que le taux moyen de récupération ne révèle pas sur chaque cible.
@@ -66,6 +73,7 @@
 - [दो वर्ग कब एक-दूसरे पर चढ़ते हैं?](https://antoniovfranco.com/articles/%E0%A4%A6%E0%A5%8B-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%97-%E0%A4%95%E0%A4%AC-%E0%A4%8F%E0%A4%95-%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A5%87-%E0%A4%AA%E0%A4%B0-%E0%A4%9A%E0%A4%A2%E0%A4%BC%E0%A4%A4%E0%A5%87-%E0%A4%B9%E0%A5%88%E0%A4%82/hi/): निर्देशांकों में एक छोटा-सा अंतर कैसे तय कर सकता है कि कोई ज्यामितीय समाधान मान्य है या नहीं।
 - [एआई, क्वांटम कंप्यूटिंग और चौथा आयाम: हम क्या परख सकते हैं?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/hi/): कृत्रिम बुद्धिमत्ता और सिमुलेट किए गए क्वांटम सर्किटों से संकेत और शोर के बीच अंतर करने का शोध प्रस्ताव। लेख एक परिकल्पना रखता है, प्रयोग के परिणाम नहीं।
 - [मैंने ChatGPT और Intelligent UI के साथ गणित की पढ़ाई का अपना माहौल कैसे बनाया](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/hi/): IIT Madras के Qualifier की तैयारी के दौरान पढ़ाई का एक इंटरैक्टिव तरीका विकसित करने का अनुभव।
+- [Shansu का परिचय: किसी पूर्वशर्त के रद्द होने की खबर देर से मिले तो एजेंट अपना अगला काम कैसे चुनते हैं](https://antoniovfranco.com/articles/introducing-shansu/hi/): इस अध्ययन में मैंने दो योजनाकारों की तुलना की। दोनों को किसी काम के लिए ज़रूरी पूर्वशर्त रद्द होने की सूचना अलग-अलग समय पर मिली। मैंने मापा कि सिमुलेशन की समय-सीमा के भीतर दोनों कितनी प्रगति कर पाए और किन फ़ैसलों पर उनके बीच अंतर पैदा हुआ।
 - [UniverseAmplun Beta 0.1: अंतरिक्ष की खोज से आकाश के अवलोकन तक](https://antoniovfranco.com/articles/universeamplun-beta-01/hi/): एक खगोलीय सिम्युलेटर, जो अंतरिक्ष में नेविगेशन, आकाश का अवलोकन और पंचांग की गणना एक Android ऐप में समेटता है।
 - [आसपास के माप किसी संकेत के बारे में क्या बता सकते हैं](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/hi/): पूरक माप पैटर्न की पहचान में कैसे मदद कर सकते हैं और पहचान की औसत दर हर लक्ष्य के बारे में क्या नहीं बताती।
 
@@ -73,6 +81,7 @@
 
 - [IA, informatica quantistica e quarta dimensione: che cosa possiamo verificare?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/it/): Antonio V. Franco propone di studiare come distinguere un segnale dal rumore con l’IA e circuiti quantistici simulati. L’articolo presenta un’ipotesi, non risultati sperimentali.
 - [Come ho progettato il mio ambiente di studio della matematica con ChatGPT e Intelligent UI](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/it/): Lo sviluppo di un metodo di studio interattivo durante la mia preparazione al Qualifier dell’IIT Madras.
+- [Introduzione a Shansu: come gli agenti scelgono le attività quando scoprono in ritardo che un prerequisito è stato revocato](https://antoniovfranco.com/articles/introducing-shansu/it/): In questo studio ho confrontato due pianificatori che ricevevano in momenti diversi la notifica della revoca di un prerequisito necessario per l’esecuzione.
 - [Quando due quadrati si sovrappongono?](https://antoniovfranco.com/articles/quando-si-sovrappongono-due-quadrati/it/): Come una piccola differenza tra le coordinate può determinare la validità di una soluzione geometrica.
 - [UniverseAmplun Beta 0.1: dall’esplorazione dello spazio all’osservazione del cielo](https://antoniovfranco.com/articles/universeamplun-beta-01/it/): Un simulatore astronomico che riunisce navigazione spaziale, osservazione del cielo e calcolo delle effemeridi in un’app per Android.
 - [Che cosa può rivelare di un segnale osservare ciò che lo circonda](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/it/): Come le misure complementari possono aiutare a identificare gli schemi e che cosa il recupero medio non rivela sui singoli bersagli.
@@ -82,6 +91,7 @@
 - [2つの正方形はいつ重なり合うのか？](https://antoniovfranco.com/articles/%E4%BA%8C%E3%81%A4%E3%81%AE%E6%AD%A3%E6%96%B9%E5%BD%A2%E3%81%8C%E9%87%8D%E3%81%AA%E3%82%8B%E3%81%AE%E3%81%AF%E3%81%84%E3%81%A4%E3%81%8B/ja/): 座標のわずかな違いが、幾何学的な解の妥当性を左右する仕組み。
 - [AI、量子コンピューティング、第四次元：何を検証できるか？](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ja/): AIと量子回路のシミュレーションを使い、信号とノイズをどう見分けるかを調べる研究提案。実験結果ではなく、仮説と検証の進め方を紹介します。
 - [ChatGPTとIntelligent UIで数学の学習環境をどう設計したか](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ja/): IITマドラスのQualifierに向けた準備の中で、対話型の学習方法を組み立てる。
+- [Shansuの紹介：前提条件の取り消しを知るのが遅れたとき、エージェントはどうタスクを選ぶか](https://antoniovfranco.com/articles/introducing-shansu/ja/): 今回の研究では、実行に必要な前提条件が取り消されたという通知を、異なる時点で受け取る2つのプランナーを比較しました。
 - [UniverseAmplun Beta 0.1：宇宙探査から天体観測へ](https://antoniovfranco.com/articles/universeamplun-beta-01/ja/): 宇宙の航行、空の観測、天体暦の計算を一つにまとめたAndroid向け天文シミュレーター。
 - [周囲を観測すると、信号について何がわかるのか](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/ja/): 補完的な測定はどうパターンの識別に役立つのか。そして、平均識別率からは個々の対象について何が見えないのか。
 
@@ -90,12 +100,14 @@
 - [두 정사각형은 언제 겹치는가?](https://antoniovfranco.com/articles/%EB%91%90-%EC%A0%95%EC%82%AC%EA%B0%81%ED%98%95%EC%9D%80-%EC%96%B8%EC%A0%9C-%EA%B2%B9%EC%B9%A0%EA%B9%8C/ko/): 좌표의 작은 차이가 기하학적 해의 유효성을 결정하는 방식.
 - [인공지능, 양자 컴퓨팅, 그리고 제4차원: 무엇을 검증할 수 있을까?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ko/): 인공지능과 양자 회로 시뮬레이션으로 신호를 잡음과 구별하는 방법을 살펴보는 연구 제안입니다. 실험 결과가 아니라 가설과 검증 계획을 소개합니다.
 - [ChatGPT와 Intelligent UI로 나만의 수학 학습 환경을 설계한 방법](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ko/): IIT 마드라스 Qualifier를 준비하며 대화형 학습 방법을 만든 과정.
+- [Shansu 소개: 선행 조건이 취소된 사실을 뒤늦게 알게 된 에이전트는 어떻게 작업을 선택하는가](https://antoniovfranco.com/articles/introducing-shansu/ko/): 이번 연구에서는 실행에 필요한 선행 조건이 취소됐다는 알림을 서로 다른 시점에 받는 두 계획기를 비교했습니다.
 - [UniverseAmplun Beta 0.1: 우주 탐사에서 하늘 관측까지](https://antoniovfranco.com/articles/universeamplun-beta-01/ko/): 우주 항행과 하늘 관측, 천체력 계산을 한데 모은 안드로이드용 천문 시뮬레이터.
 - [주변을 관측하면 신호에 대해 무엇을 알 수 있을까](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/ko/): 보완 측정이 패턴 식별에 어떤 도움을 주는지, 그리고 평균 복원률이 개별 표적에 대해 알려 주지 않는 것은 무엇인지 살펴봤다.
 
 ## Articles (pt)
 
 - [IA, computação quântica e a quarta dimensão: o que podemos testar?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/pt/): Antonio V. Franco propõe usar IA e circuitos quânticos simulados para estudar como distinguir um sinal do ruído. O artigo apresenta uma hipótese, não resultados de experimentos.
+- [Introduzindo o Shansu: como agentes escolhem tarefas quando descobrem tardiamente que um pré-requisito foi revogado](https://antoniovfranco.com/articles/introducing-shansu/pt/): Neste estudo, comparei dois planejadores que recebiam em momentos diferentes o aviso de que um pré-requisito de execução havia sido revogado.
 - [O que observar ao redor pode revelar sobre um sinal](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/pt/): Como medidas complementares podem favorecer a identificação de padrões e o que a recuperação média não revela sobre cada alvo.
 
 ## Articles (pt-BR)
@@ -109,6 +121,7 @@
 - [Когда два квадрата перекрываются?](https://antoniovfranco.com/articles/%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%B4%D0%B2%D0%B0-%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D1%8E%D1%82%D1%81%D1%8F/ru/): Как небольшое различие координат может определить допустимость геометрического решения.
 - [ИИ, квантовые вычисления и четвёртое измерение: что мы можем проверить?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/ru/): Предлагается исследовать, как отличить сигнал от шума с помощью ИИ и моделирования квантовых схем. В статье изложена гипотеза, а не результаты экспериментов.
 - [Как я спроектировал среду для изучения математики с ChatGPT и Intelligent UI](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/ru/): Как я разрабатывал интерактивную методику занятий во время подготовки к Qualifier IIT Madras.
+- [Знакомство с Shansu: как агенты выбирают задачи, когда поздно узнают об отмене необходимого условия](https://antoniovfranco.com/articles/introducing-shansu/ru/): В этом исследовании я сравнил два планировщика, которые в разное время узнавали об отмене условия, необходимого для выполнения задачи.
 - [UniverseAmplun Beta 0.1: от исследования космоса к наблюдению за небом](https://antoniovfranco.com/articles/universeamplun-beta-01/ru/): Астрономический симулятор объединяет навигацию в космосе, наблюдение за небом и расчёт эфемерид в одном приложении для Android.
 - [Что измерения вокруг сигнала могут о нём рассказать](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/ru/): Как дополнительные измерения помогают распознавать шаблоны и чего средняя доля распознавания не говорит об отдельных целях.
 
@@ -117,6 +130,7 @@
 - [Yapay zekâ, kuantum hesaplama ve dördüncü boyut: Neyi test edebiliriz?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/tr/): Yapay zekâ ve kuantum devresi simülasyonlarıyla sinyali gürültüden ayırmayı inceleyen bir araştırma önerisi. Makale deney sonuçlarını değil, bir hipotezi sunuyor.
 - [ChatGPT ve Intelligent UI ile matematik çalışma ortamımı nasıl tasarladım?](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/tr/): IIT Madras Qualifier sınavına hazırlanırken geliştirdiğim etkileşimli çalışma yöntemi.
 - [İki kare ne zaman örtüşür?](https://antoniovfranco.com/articles/iki-kare-ne-zaman-ortusur/tr/): Koordinatlardaki küçük bir fark, geometrik bir çözümün geçerliliğini nasıl belirleyebilir?
+- [Shansu ile tanışın: Ajanlar bir ön koşulun iptal edildiğini geç öğrendiklerinde görevleri nasıl seçiyor?](https://antoniovfranco.com/articles/introducing-shansu/tr/): Bu çalışmada, bir görevin yürütülmesi için gereken ön koşullardan birinin iptal edildiğini farklı zamanlarda öğrenen iki planlayıcıyı karşılaştırdım.
 - [UniverseAmplun Beta 0.1: Uzay keşfinden gökyüzü gözlemine](https://antoniovfranco.com/articles/universeamplun-beta-01/tr/): Uzayda gezinmeyi, gökyüzü gözlemini ve efemeris hesaplarını bir araya getiren bir Android astronomi simülatörü.
 - [Çevreyi gözlemlemek bir sinyal hakkında ne gösterebilir?](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/tr/): Tamamlayıcı ölçümlerin örüntü tespitini nasıl iyileştirebileceği ve ortalama doğru tespit oranının tek tek hedefler hakkında ne söylemediği.
 
@@ -125,12 +139,14 @@
 - [Коли два квадрати перекриваються?](https://antoniovfranco.com/articles/%D0%BA%D0%BE%D0%BB%D0%B8-%D0%B4%D0%B2%D0%B0-%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82%D0%B8-%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%80%D0%B8%D0%B2%D0%B0%D1%8E%D1%82%D1%8C%D1%81%D1%8F/uk/): Як невелика різниця в координатах може визначати, чи є геометричний розв’язок допустимим.
 - [ШІ, квантові обчислення і четвертий вимір: що ми можемо перевірити?](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/uk/): Пропозиція дослідити, як відрізняти сигнал від шуму за допомогою ШІ та моделювання квантових схем. У статті викладено гіпотезу, а не результати експериментів.
 - [Як я спроєктував середовище для вивчення математики з ChatGPT та Intelligent UI](https://antoniovfranco.com/articles/designing-my-mathematics-study-environment/uk/): Розробка інтерактивної методики навчання під час моєї підготовки до Qualifier в IIT Madras.
+- [Знайомство з Shansu: як агенти обирають завдання, коли із запізненням дізнаються, що одна з передумов втратила чинність](https://antoniovfranco.com/articles/introducing-shansu/uk/): У цьому дослідженні я порівняв два планувальники, які в різний час отримували повідомлення про те, що одна з передумов виконання втратила чинність.
 - [UniverseAmplun Beta 0.1: від дослідження космосу до спостереження за небом](https://antoniovfranco.com/articles/universeamplun-beta-01/uk/): Астрономічний симулятор, який поєднує навігацію в космосі, спостереження за небом і обчислення ефемерид в одному застосунку для Android.
 - [Що вимірювання навколо сигналу можуть про нього розповісти](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/uk/): Як додаткові вимірювання допомагають розпізнавати шаблони і чого середній показник розпізнавання не каже про окремі цілі.
 
 ## Articles (zh)
 
 - [人工智能、量子计算与第四维度：我们可以检验什么？](https://antoniovfranco.com/articles/ai-quantum-computing-fourth-dimension/zh/): 这是一项研究提案：利用人工智能和量子电路模拟，研究如何区分信号与噪声。文章提出的是假设与验证计划，不是实验结果。
+- [介绍 Shansu：智能体得知前置条件已被撤销太晚时，如何选择任务](https://antoniovfranco.com/articles/introducing-shansu/zh/): 在这项研究中，我比较了两种规划器。
 - [观察周围，能告诉我们什么关于信号的信息？](https://antoniovfranco.com/articles/what-looking-around-can-reveal-about-a-signal/zh/): 补充测量如何帮助识别模式，以及平均恢复率为什么不足以说明每个目标的表现。
 
 ## Articles (zh-CN)

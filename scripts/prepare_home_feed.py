@@ -34,6 +34,7 @@ def build_story(root, item, order):
     first = url.path.split('/')[2]
     known = {
         'universeamplun-beta-01': 'astronomy',
+        'introducing-shansu': 'ai-agents',
         'designing-my-mathematics-study-environment': 'mathematics',
         'ai-quantum-computing-fourth-dimension': 'ai-consciousness',
         'what-looking-around-can-reveal-about-a-signal': 'ai-consciousness',
