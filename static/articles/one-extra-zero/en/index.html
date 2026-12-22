@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>One Extra Zero | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-3560b6976a92">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+
+<link rel="canonical" href="https://antoniovfranco.com/articles/one-extra-zero/en/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/one-extra-zero/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/one-extra-zero/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/one-extra-zero/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/one-extra-zero/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/one-extra-zero/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/one-extra-zero/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/one-extra-zero/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/one-extra-zero/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/one-extra-zero/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/one-extra-zero/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/one-extra-zero/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/one-extra-zero/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/one-extra-zero/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/one-extra-zero/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/one-extra-zero/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/one-extra-zero/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/one-extra-zero/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/en/index.xml">
+<meta name="description" content="A study of credit assignment in reinforcement learning and the effect of an extra discount during training.">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="Reinforcement Learning">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One Extra Zero">
+<meta property="og:description" content="A study of credit assignment in reinforcement learning and the effect of an extra discount during training.">
+<meta property="og:url" content="https://antoniovfranco.com/articles/one-extra-zero/en/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Blue branching trajectories in a soft, fibrous texture, with the title One Extra Zero.">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="One Extra Zero">
+<meta name="twitter:description" content="A study of credit assignment in reinforcement learning and the effect of an extra discount during training.">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta name="twitter:image:alt" content="Blue branching trajectories in a soft, fibrous texture, with the title One Extra Zero.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/en/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#webpage","url":"https://antoniovfranco.com/articles/one-extra-zero/en/","name":"One Extra Zero","inLanguage":"en","description":"A study of credit assignment in reinforcement learning and the effect of an extra discount during training.","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","contentUrl":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","width":1920,"height":1080,"caption":"Blue branching trajectories in a soft, fibrous texture, with the title One Extra Zero."},"mainEntity":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#article","url":"https://antoniovfranco.com/articles/one-extra-zero/en/","headline":"One Extra Zero","description":"A study of credit assignment in reinforcement learning and the effect of an extra discount during training.","inLanguage":"en","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","contentUrl":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","width":1920,"height":1080,"caption":"Blue branching trajectories in a soft, fibrous texture, with the title One Extra Zero."},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#webpage"},"datePublished":"2026-12-22","dateModified":"2026-12-22","articleSection":"Reinforcement Learning","articleBody":"One action pays 10 in 60% of trials. Another pays 4 every time. If both take the same amount of time to produce an outcome, the first has a higher expected return. In one of my experiments, by the end of training, the model chose the first action just 0.13% of the time. To get that result, I kept the payout probabilities, reward amounts and time to receive them the same. I introduced just one pending event, with a reward of zero, that belonged to another operation. The calculation treated that event as an extra time step and applied another discount to the reward for the first action. I called the study One Extra Zero. I wanted to know when an error like this could reverse the preference between two actions and what that would mean for training. I built a synthetic environment where I could work out the best decision mathematically before running the experiments. What is each action worth? Consider two actions, A and B. Action A pays 10 with probability p and zero otherwise. Action B pays 4 for certain. In both cases, the reward arrives one step after the decision. Before accounting for time, the expected return is 10p for A and 4 for B. In reinforcement learning, I can assign a lower value to a reward that takes longer to arrive. To do that, I multiply the reward by a discount factor for each step between the decision and its outcome. I chose a discount factor of 0.5 to make its effect easy to follow. Since both actions take one step to produce an outcome, I apply the discount once to each. Action Expected return after one discount step A 0.5 × 10p = 5p B 0.5 × 4 = 2 To find the payout probability above which A is worth choosing, I need to find where the expected returns of the two actions are equal. 5p = 2 p = 0.4 Above a 40% chance of a payout, A offers the higher expected return. Below 40%, B is the better choice. At exactly 40%, the two actions have the same value. Now consider what happens when I add an intermediate event with a reward of zero to A's log. The method that processes events in insertion order encounters the zero before reaching the payout and applies a second discount. Action Return calculated after insertion A 0.5 × 0 + 0.5² × 10p = 2.5p B 0.5 × 4 = 2 Setting the two action values equal again gives me a different break-even point. 2.5p = 2 p = 0.8 Under this calculation, A has to pay out in more than 80% of trials to be better than B. For the training experiments, I chose p = 0.6, exactly halfway through the range in which the two calculations favor different actions. Calculation method Value of A Value of B Better action Correct discount 3 2 A Extra discount on A 1.5 2 B The extra discount halves the value assigned to A. If the model learns the values it receives during training correctly, that very success can lead it to choose the action with the lower expected return in the original problem. A step that never happenedThe calculations tie at 0.4 with one discount and at 0.8 with the extra discount. The starting example uses p = 0.6. Probability p that A pays 10 Probability p that A pays 100.6Value of A with one discount3Value of B2Value of A with the extra discount1.5Best action with one discountABest action with the extra discountBWhere did the extra step come from? When a decision and its outcome appear in sequence, their positions in the log can tell me how many steps elapsed between them. The difficulty starts when more than one operation is in progress. While I wait for the outcome of A, I might receive an update about another operation that was already pending. If I record events as they arrive, that update appears between the decision to take A and its payout. The log preserves the order in which events arrived. The error comes from using that same order to work out how many steps elapsed between choosing A and receiving its reward. In the experiment, I designed the pending event so that it neither contributed to the outcome of A nor added a step to its path. I knew that because I had defined the rules of the environment. I could then compare two ways to assign credit to the decision. In the first, I processed events in insertion order and applied a discount for each additional position in the log. In the second, I counted only the steps on the path from the decision to its outcome. The pending event stayed in the log. I could preserve the fact that it happened without counting it as a step between A and its payout. That distinction is why removing every zero from a sequence of rewards would also be a mistake. If A really had to wait another step to receive the payout, the second discount would be correct. A step with no immediate reward can still take time and belong to the path I am evaluating. I therefore need to know where the zero came from before deciding whether it should affect the calculation. When two paths share a beginning Another credit assignment question I had to consider was how to handle trajectories that share an initial sequence of decisions and then branch apart. I call that common stretch a shared prefix. If I have an observed reward and want to distribute its credit across parts of a trajectory, I need to specify how to treat decisions in that prefix. An allocation rule can keep me from counting the same credit in full more than once when I combine the paths. To calculate the expected return of a decision, I need a different piece of information: the probability of each possible outcome. For A, there are two outcomes. With probability p, I receive 10. With probability 1 − p, I receive zero. Before discounting, the expected return is: 10 × p + 0 × (1 − p) = 10p Representing those two outcomes as branches does not mean each has a 50% chance of occurring. When p = 0.6, taking a simple average of the payouts of 10 and zero would give 5. Weighting them by their probabilities gives 6. I can check whether an allocation rule conserves the credit I decided to distribute. To check whether the value assigned to the action matches its expected return, I also need the outcome distribution and the discount for each path. One of those checks can pass while the other fails. When does the error change our choice? The calculations above let me study the extra discount before training any models. With a discount factor of 0.5, both methods prefer B when A pays out with a probability below 40%. Above 80%, both prefer A. Between those two values, the methods favor opposite actions. At each boundary, one method assigns the same value to both actions. I could therefore have chosen a payout probability where both methods favored the same action even though one calculated A's value incorrectly. An evaluation that looked only at which action was chosen could miss the error. The size of the effect also depends on the discount factor. If I write the discount factor as the Greek letter γ, with 0 \u003c γ ≤ 1, the correct calculation compares these values: A = 10γp B = 4γ Setting the expressions equal lets me cancel the common factor γ. The break-even point remains at p = 0.4. When I apply an extra discount only to A, the comparison becomes: A = 10γ²p B = 4γ The new break-even point is: p = 0.4 / γ As γ approaches 1, the two break-even points move closer together. When γ equals 1, the extra zero no longer affects the return in this problem. If γ is below 0.4, even a guaranteed payout of 10 will not put A ahead of B in the calculation with the extra discount. There is another important detail in the experiment design: I introduced the extra discount only for A. If I did the same to B, the values of both actions would fall by the same proportion and the preferred action would not change. These mathematical relationships helped me choose the training conditions and recognize cases in which a model could learn to make the right decision despite receiving incorrect values. What happens during training? I began with diagnostic controls in four stages of 208, 768, 1,440 and 3,888. I then ran two training studies, one with a tabular representation and one with a neural network. In both studies, I compared credit assignment by event insertion order with credit assignment based on the path of each decision. I also kept a clean scenario without the unrelated event to see whether the methods produced the same results when they were supposed to count the same number of steps. I used paired random seeds to compare the methods within each study. That let me calculate the difference within each pair before estimating the observed effect. One of the measures I tracked was the probability that the model would choose A, which I write as P(A). This is distinct from p, the probability that A pays 10. I kept p at 0.6 throughout the tests. The model had to learn how often to choose A under that payout distribution. Tabular study on CPU With a tabular representation, action values are stored in a table. I started here to examine the effect of credit assignment without introducing value approximation by a neural network. I used 32 paired seeds, with 1,376,256 training episodes and 688,128 evaluation episodes. At the end of training, the probability of choosing A was 13.18% with insertion-order credit and 93.78% with path-based credit assignment. I also measured regret, which in this problem is the loss in expected return relative to the best available decision. With p = 0.6, A is worth 3 and B is worth 2. Each time I choose B, I give up one unit of expected return. If I choose A with probability P(A), my expected return is: 3 × P(A) + 2 × (1 − P(A)) = 2 + P(A) Since the best expected return available is 3, I can calculate expected regret as follows: 3 − (2 + P(A)) = 1 − P(A) This lets me interpret the difference in how often the models choose A in the problem's own units of return. The paired reduction in regret with path-based credit assignment was 0.805963, with an interval of [0.799752; 0.812038]. Neural network study on GPU In the second study, I used a neural network to learn the values that guided the choice between A and B. I worked with 16 paired seeds and 96 parameter settings. I ran 5,505,024 training episodes and 1,376,256 evaluation episodes. At the end of training, the probability of choosing A was 0.13% with insertion-order credit and 99.83% with path-based credit assignment. The paired reduction in regret was 0.997008, with an interval of [0.996434; 0.997535]. The model trained with the extra discount chose B in almost every final evaluation. That was what I expected given the values of 1.5 for A and 2 for B. In the clean scenario, the two methods produced exactly the same results. How preference changes during trainingSynthetic experiments with p = 0.6 and an extra discount only on A. Compare the rules within each panel. The studies use different models, budgets and units; the axes do not measure hardware speed.Tabular study on CPU: training epoch, P(A)0%25%50%75%100%02565127681024 Insertion order (dashed line): 13.18%Path-based (solid line): 93.78% Exact values at the measured pointsTabular study on CPU: P(A)Measurement point (training epoch)Insertion order (dashed line)Path-based (solid line)050.0%50.0%149.92187906884400%50.1562330746482700%249.88656446817957300%50.413085042197300%449.81247112888196300%50.7475636662014100%849.5798115419381900%51.3015436577841200%1649.12191461829348300%52.3698341281041100%3248.2033948538227800%54.7009900873986300%6446.00466218821726600%58.2659030976310200%12842.18306831850392500%65.0380582173728600%25635.2242032127412500%76.0690921802893800%51224.94110096214858200%86.8716945246103200%102413.1806545640180600%93.7769482411671400%Neural network study on GPU: optimizer update, P(A)0%25%50%75%100%064128192256 Insertion order (dashed line): 0.13%Path-based (solid line): 99.83% Exact values at the measured pointsNeural network study on GPU: P(A)Measurement point (optimizer update)Insertion order (dashed line)Path-based (solid line)048.19959215819835700%48.19959215819835700%147.1027676016092300%48.16143829375505400%246.0293846204876900%48.2571359723806400%443.8334723934531200%48.3149193227291100%838.8957649469375600%47.85382747650146500%1629.0654415264725700%47.1436856314539900%3212.80870656482875300%50.6757015362381900%644.13620008621364800%88.6310532689094500%1280.6871366203995421500%99.0766793489456200%2560.12808276187570300%99.8288393020629900%What can I conclude from the results? In both studies, I was able to make training favor the action with the lower expected return by introducing an unwarranted discount. When I assigned credit using the steps on the path of each decision, the models switched to favoring A. The exact agreement in the clean scenario is an important control. Without the event I introduced, the two credit calculations produced the same result. In the neural network study, the final probabilities were closer to 0% and 100% than in the tabular study. I cannot attribute the difference to the GPU, because I also changed the model representation and the training budget. The experiments do not isolate the effects of those changes or compare the performance of the two kinds of hardware. I also did not measure how often this error occurs in real systems. I built an environment where I knew the origin of each event and deliberately chose a payout probability in the range where the unwarranted discount changes the preference between the actions. In a real system, identifying which operation an event belongs to may be the hardest part of the problem. When I prefer not to assign credit In the experiment, I knew that the pending update did not belong to A. If I had only the event sequence, all I would see is a decision, a zero and a payout. That sequence allows for two interpretations: A really had to wait an extra step to receive its reward, or an update from another operation arrived during the wait. Each interpretation calls for a different discount calculation. When the log does not tell me which operation an event belongs to, I prefer to leave that credit unassigned until I can establish the connection between the decision and its outcome. I also need to know what counts as a unit of time in the problem. If elapsed time matters to the objective, waiting may carry a cost even if no new event from the operation is recorded during that interval. Path-based credit assignment solves the problem I examined as long as the path contains the information needed to count the relevant steps. When the links are incomplete or there are several plausible ways to interpret the passage of time, picking one arbitrarily can introduce a different error. What I examined in AReaL As part of the study, I reviewed AReaL's source code to understand how its configuration and rollout contract describe trajectory data, from the actions taken to the record of outcomes used in training. I consulted a cached copy of revision d185980…, examining lines 353 to 432, 464 to 520 and 670 to 773. I also examined the configuration and the rollout contract. My review was limited to the source code. I did not run AReaL during the study or identify a bug in the platform. I introduced the behavior that reversed the preference in the synthetic environment I built for One Extra Zero. This study is independent of AReaL and is not an extension of the platform. Notebooks and execution environments I prepared notebooks so engineers, researchers and students can follow the calculations, examine the controls and run the CPU and GPU experiments in compatible environments. Explore the notebooks in this GitHub repository: github.com/AntonioVFranco/one-extra-zero GitHub can display static versions of the notebooks. To run their cells, open the files in Jupyter, Colab, Kaggle or another compatible environment. The CPU notebooks let readers follow the calculations without starting another training run. The tabular notebook defaults to TRAIN=False; in the GPU notebook, RUN=False keeps the preview available without starting training or allocating a GPU. Readers can examine the results before enabling execution. In the neural network study, I used PyTorch with CUDA in an environment that exposed exactly two NVIDIA T4 GPUs. I trained exclusively on cuda:0. The second GPU was available but was not used for training. To make the study easier to access for engineers, researchers and students in different countries, I made the notebooks available in the same 16 languages as my blog: English Hindi Portuguese Spanish Italian French German Greek Turkish Persian Arabic Russian Ukrainian Simplified Chinese Japanese Korean There is one check I would run first when adapting this experiment to another environment. I would record a decision and its outcome, calculate the return, then repeat the calculation after inserting an event between them that I knew belonged to another operation. If the time between the decision and its outcome had not changed, neither should the value assigned to the decision. In One Extra Zero, I could see the difference between 3 and 1.5 with a simple calculation before training any models. The millions of episodes came later, to see what the models would learn to do with the values I gave them. For projects and work: contact@antoniovfranco.com","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#one-extra-zero-section-1","name":"What is each action worth?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#one-extra-zero-section-2","name":"Where did the extra step come from?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#one-extra-zero-section-3","name":"When does the error change our choice?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#one-extra-zero-section-4","name":"What happens during training?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#one-extra-zero-section-5","name":"What can I conclude from the results?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#one-extra-zero-section-6","name":"What I examined in AReaL"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/en/#one-extra-zero-section-7","name":"Notebooks and execution environments"}],"translationOfWork":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/pt/#article"},"citation":["https://github.com/AntonioVFranco/one-extra-zero","https://github.com/areal-project/AReaL/commit/d185980d952fe52e74a9235895f2c6aab3acf397","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L353-L432","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L464-L520","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L670-L773"],"about":[{"@type":"Thing","name":"Reinforcement Learning"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+
+
+
+<link rel="preload" as="image" href="/assets/one-extra-zero-cover.png"><link rel="stylesheet" href="/assets/one-extra-zero.css"><script src="/assets/one-extra-zero.js" defer></script><link rel="stylesheet" href="/assets/article-contact-card.css">
+<!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/en/">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:modified_time" content="2026-12-22">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../en/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="Browse all articles">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="Choose language · English"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">EN</span></summary>
+        <ul class="language-menu"><li><a href="/articles/one-extra-zero/en/" data-lang-choice="en" hreflang="en" lang="en" aria-current="page"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/one-extra-zero/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/one-extra-zero/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/one-extra-zero/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/one-extra-zero/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/one-extra-zero/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/one-extra-zero/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/one-extra-zero/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/one-extra-zero/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/one-extra-zero/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/one-extra-zero/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/one-extra-zero/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/one-extra-zero/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/one-extra-zero/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/one-extra-zero/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/one-extra-zero/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="Toggle light theme" title="Toggle light theme" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">Reinforcement Learning</span></div>
+  <h1>One Extra Zero</h1>
+  <p class="article-byline">by Antonio V. Franco</p>
+  <p class="meta article-published"><time datetime="2026-12-22">December 22, 2026</time></p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">Read article</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/one-extra-zero/en/" data-copied="Link copied" data-copy-label="Copy link"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>Share</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/one-extra-zero-cover.png" width="1920" height="1080" alt="Blue branching trajectories in a soft, fibrous texture, with the title One Extra Zero." fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+
+  <aside class="toc"><details><summary>In this article</summary><nav aria-label="In this article"><ul><li><a href="#one-extra-zero-section-1">What is each action worth?</a></li><li><a href="#one-extra-zero-section-2">Where did the extra step come from?</a></li><li><a href="#one-extra-zero-section-3">When does the error change our choice?</a></li><li><a href="#one-extra-zero-section-4">What happens during training?</a></li><li><a href="#one-extra-zero-section-5">What can I conclude from the results?</a></li><li><a href="#one-extra-zero-section-6">What I examined in AReaL</a></li><li><a href="#one-extra-zero-section-7">Notebooks and execution environments</a></li></ul></nav></details></aside>
+  <article class="prose" id="article-text"><p>One action pays 10 in 60% of trials. Another pays 4 every time. If both take the same amount of time to produce an outcome, the first has a higher expected return. In one of my experiments, by the end of training, the model chose the first action just 0.13% of the time.</p>
+<p>To get that result, I kept the payout probabilities, reward amounts and time to receive them the same. I introduced just one pending event, with a reward of zero, that belonged to another operation. The calculation treated that event as an extra time step and applied another discount to the reward for the first action.</p>
+<p>I called the study <em>One Extra Zero</em>. I wanted to know when an error like this could reverse the preference between two actions and what that would mean for training. I built a synthetic environment where I could work out the best decision mathematically before running the experiments.</p>
+<section id="one-extra-zero-section-1"><h2>What is each action worth?</h2>
+<p>Consider two actions, A and B.</p>
+<p>Action A pays 10 with probability <em>p</em> and zero otherwise. Action B pays 4 for certain. In both cases, the reward arrives one step after the decision.</p>
+<p>Before accounting for time, the expected return is 10p for A and 4 for B.</p>
+<p>In reinforcement learning, I can assign a lower value to a reward that takes longer to arrive. To do that, I multiply the reward by a discount factor for each step between the decision and its outcome.</p>
+<p>I chose a discount factor of 0.5 to make its effect easy to follow. Since both actions take one step to produce an outcome, I apply the discount once to each.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>Expected return after one discount step</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>0.5 × 10p = 5p</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>0.5 × 4 = 2</td>
+</tr>
+</tbody>
+</table>
+<p>To find the payout probability above which A is worth choosing, I need to find where the expected returns of the two actions are equal.</p>
+<p><strong>5p = 2</strong></p>
+<p><strong>p = 0.4</strong></p>
+<p>Above a 40% chance of a payout, A offers the higher expected return. Below 40%, B is the better choice. At exactly 40%, the two actions have the same value.</p>
+<p>Now consider what happens when I add an intermediate event with a reward of zero to A's log. The method that processes events in insertion order encounters the zero before reaching the payout and applies a second discount.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>Return calculated after insertion</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>0.5 × 0 + 0.5² × 10p = 2.5p</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>0.5 × 4 = 2</td>
+</tr>
+</tbody>
+</table>
+<p>Setting the two action values equal again gives me a different break-even point.</p>
+<p><strong>2.5p = 2</strong></p>
+<p><strong>p = 0.8</strong></p>
+<p>Under this calculation, A has to pay out in more than 80% of trials to be better than B.</p>
+<p>For the training experiments, I chose <em>p</em> = 0.6, exactly halfway through the range in which the two calculations favor different actions.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Calculation method</th>
+<th>Value of A</th>
+<th>Value of B</th>
+<th>Better action</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Correct discount</td>
+<td>3</td>
+<td>2</td>
+<td>A</td>
+</tr>
+<tr class="even">
+<td>Extra discount on A</td>
+<td>1.5</td>
+<td>2</td>
+<td>B</td>
+</tr>
+</tbody>
+</table>
+<p>The extra discount halves the value assigned to A. If the model learns the values it receives during training correctly, that very success can lead it to choose the action with the lower expected return in the original problem.</p>
+<section class="oez-card" lang="en" data-oez-threshold data-a="A" data-b="B" data-tie="Tie" aria-labelledby="oez-threshold-title">
+<h2 id="oez-threshold-title">A step that never happened</h2><p>The calculations tie at 0.4 with one discount and at 0.8 with the extra discount. The starting example uses p = 0.6.</p>
+<p hidden><label for="oez-p">Probability p that A pays 10</label><input id="oez-p" type="range" min="0" max="100" step="1" value="60"></p>
+<dl aria-live="polite" aria-atomic="true"><dt>Probability p that A pays 10</dt><dd data-oez-value="0">0.6</dd><dt>Value of A with one discount</dt><dd data-oez-value="1">3</dd><dt>Value of B</dt><dd data-oez-value="2">2</dd><dt>Value of A with the extra discount</dt><dd data-oez-value="3">1.5</dd><dt>Best action with one discount</dt><dd data-oez-value="4">A</dd><dt>Best action with the extra discount</dt><dd data-oez-value="5">B</dd></dl></section></section><section id="one-extra-zero-section-2"><h2>Where did the extra step come from?</h2>
+<p>When a decision and its outcome appear in sequence, their positions in the log can tell me how many steps elapsed between them.</p>
+<p>The difficulty starts when more than one operation is in progress.</p>
+<p>While I wait for the outcome of A, I might receive an update about another operation that was already pending. If I record events as they arrive, that update appears between the decision to take A and its payout.</p>
+<p>The log preserves the order in which events arrived. The error comes from using that same order to work out how many steps elapsed between choosing A and receiving its reward.</p>
+<p>In the experiment, I designed the pending event so that it neither contributed to the outcome of A nor added a step to its path. I knew that because I had defined the rules of the environment.</p>
+<p>I could then compare two ways to assign credit to the decision. In the first, I processed events in insertion order and applied a discount for each additional position in the log. In the second, I counted only the steps on the path from the decision to its outcome.</p>
+<p>The pending event stayed in the log. I could preserve the fact that it happened without counting it as a step between A and its payout.</p>
+<p>That distinction is why removing every zero from a sequence of rewards would also be a mistake.</p>
+<p>If A really had to wait another step to receive the payout, the second discount would be correct. A step with no immediate reward can still take time and belong to the path I am evaluating.</p>
+<p>I therefore need to know where the zero came from before deciding whether it should affect the calculation.</p>
+<h3 id="when-two-paths-share-a-beginning">When two paths share a beginning</h3>
+<p>Another credit assignment question I had to consider was how to handle trajectories that share an initial sequence of decisions and then branch apart. I call that common stretch a shared prefix.</p>
+<p>If I have an observed reward and want to distribute its credit across parts of a trajectory, I need to specify how to treat decisions in that prefix. An allocation rule can keep me from counting the same credit in full more than once when I combine the paths.</p>
+<p>To calculate the expected return of a decision, I need a different piece of information: the probability of each possible outcome.</p>
+<p>For A, there are two outcomes. With probability <em>p</em>, I receive 10. With probability 1 − p, I receive zero.</p>
+<p>Before discounting, the expected return is:</p>
+<p><strong>10 × p + 0 × (1 − p) = 10p</strong></p>
+<p>Representing those two outcomes as branches does not mean each has a 50% chance of occurring.</p>
+<p>When <em>p</em> = 0.6, taking a simple average of the payouts of 10 and zero would give 5. Weighting them by their probabilities gives 6.</p>
+<p>I can check whether an allocation rule conserves the credit I decided to distribute. To check whether the value assigned to the action matches its expected return, I also need the outcome distribution and the discount for each path.</p>
+<p>One of those checks can pass while the other fails.</p>
+</section><section id="one-extra-zero-section-3"><h2>When does the error change our choice?</h2>
+<p>The calculations above let me study the extra discount before training any models.</p>
+<p>With a discount factor of 0.5, both methods prefer B when A pays out with a probability below 40%. Above 80%, both prefer A.</p>
+<p>Between those two values, the methods favor opposite actions. At each boundary, one method assigns the same value to both actions.</p>
+<p>I could therefore have chosen a payout probability where both methods favored the same action even though one calculated A's value incorrectly. An evaluation that looked only at which action was chosen could miss the error.</p>
+<p>The size of the effect also depends on the discount factor.</p>
+<p>If I write the discount factor as the Greek letter γ, with 0 &lt; γ ≤ 1, the correct calculation compares these values:</p>
+<p><strong>A = 10γp</strong></p>
+<p><strong>B = 4γ</strong></p>
+<p>Setting the expressions equal lets me cancel the common factor γ. The break-even point remains at <em>p</em> = 0.4.</p>
+<p>When I apply an extra discount only to A, the comparison becomes:</p>
+<p><strong>A = 10γ²p</strong></p>
+<p><strong>B = 4γ</strong></p>
+<p>The new break-even point is:</p>
+<p><strong>p = 0.4 / γ</strong></p>
+<p>As γ approaches 1, the two break-even points move closer together. When γ equals 1, the extra zero no longer affects the return in this problem.</p>
+<p>If γ is below 0.4, even a guaranteed payout of 10 will not put A ahead of B in the calculation with the extra discount.</p>
+<p>There is another important detail in the experiment design: I introduced the extra discount only for A. If I did the same to B, the values of both actions would fall by the same proportion and the preferred action would not change.</p>
+<p>These mathematical relationships helped me choose the training conditions and recognize cases in which a model could learn to make the right decision despite receiving incorrect values.</p>
+</section><section id="one-extra-zero-section-4"><h2>What happens during training?</h2>
+<p>I began with diagnostic controls in four stages of 208, 768, 1,440 and 3,888. I then ran two training studies, one with a tabular representation and one with a neural network.</p>
+<p>In both studies, I compared credit assignment by event insertion order with credit assignment based on the path of each decision. I also kept a clean scenario without the unrelated event to see whether the methods produced the same results when they were supposed to count the same number of steps.</p>
+<p>I used paired random seeds to compare the methods within each study. That let me calculate the difference within each pair before estimating the observed effect.</p>
+<p>One of the measures I tracked was the probability that the model would choose A, which I write as P(A). This is distinct from <em>p</em>, the probability that A pays 10.</p>
+<p>I kept <em>p</em> at 0.6 throughout the tests. The model had to learn how often to choose A under that payout distribution.</p>
+<h3 id="tabular-study-on-cpu">Tabular study on CPU</h3>
+<p>With a tabular representation, action values are stored in a table. I started here to examine the effect of credit assignment without introducing value approximation by a neural network.</p>
+<p>I used 32 paired seeds, with 1,376,256 training episodes and 688,128 evaluation episodes.</p>
+<p>At the end of training, the probability of choosing A was 13.18% with insertion-order credit and 93.78% with path-based credit assignment.</p>
+<p>I also measured regret, which in this problem is the loss in expected return relative to the best available decision.</p>
+<p>With <em>p</em> = 0.6, A is worth 3 and B is worth 2. Each time I choose B, I give up one unit of expected return.</p>
+<p>If I choose A with probability P(A), my expected return is:</p>
+<p><strong>3 × P(A) + 2 × (1 − P(A)) = 2 + P(A)</strong></p>
+<p>Since the best expected return available is 3, I can calculate expected regret as follows:</p>
+<p><strong>3 − (2 + P(A)) = 1 − P(A)</strong></p>
+<p>This lets me interpret the difference in how often the models choose A in the problem's own units of return.</p>
+<p>The paired reduction in regret with path-based credit assignment was <strong>0.805963</strong>, with an interval of <strong>[0.799752; 0.812038]</strong>.</p>
+<h3 id="neural-network-study-on-gpu">Neural network study on GPU</h3>
+<p>In the second study, I used a neural network to learn the values that guided the choice between A and B.</p>
+<p>I worked with 16 paired seeds and 96 parameter settings. I ran 5,505,024 training episodes and 1,376,256 evaluation episodes.</p>
+<p>At the end of training, the probability of choosing A was 0.13% with insertion-order credit and 99.83% with path-based credit assignment.</p>
+<p>The paired reduction in regret was <strong>0.997008</strong>, with an interval of <strong>[0.996434; 0.997535]</strong>.</p>
+<p>The model trained with the extra discount chose B in almost every final evaluation. That was what I expected given the values of 1.5 for A and 2 for B.</p>
+<p>In the clean scenario, the two methods produced exactly the same results.</p>
+<section class="oez-card" lang="en" aria-labelledby="oez-charts-title"><h2 id="oez-charts-title">How preference changes during training</h2><p>Synthetic experiments with p = 0.6 and an extra discount only on A. Compare the rules within each panel. The studies use different models, budgets and units; the axes do not measure hardware speed.</p><div class="oez-grid"><figure><figcaption><strong>Tabular study on CPU</strong>: training epoch, P(A)</figcaption><svg aria-hidden="true" viewBox="0 0 324 198"><line x1="36" x2="306" y1="168.0" y2="168.0" opacity=".25" stroke="currentColor"/><text x="17" y="172.0">0%</text><line x1="36" x2="306" y1="130.5" y2="130.5" opacity=".25" stroke="currentColor"/><text x="17" y="134.5">25%</text><line x1="36" x2="306" y1="93.0" y2="93.0" opacity=".25" stroke="currentColor"/><text x="17" y="97.0">50%</text><line x1="36" x2="306" y1="55.5" y2="55.5" opacity=".25" stroke="currentColor"/><text x="17" y="59.5">75%</text><line x1="36" x2="306" y1="18.0" y2="18.0" opacity=".25" stroke="currentColor"/><text x="17" y="22.0">100%</text><text x="36.0" y="187">0</text><text x="103.5" y="187">256</text><text x="171.0" y="187">512</text><text x="238.5" y="187">768</text><text x="306.0" y="187">1024</text><g class="oez-i"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,93.00 36.26,93.12 36.53,93.17 37.05,93.28 38.11,93.63 40.22,94.32 44.44,95.69 52.88,98.99 69.75,104.73 103.50,115.16 171.00,130.59 306.00,148.23" stroke-dasharray="5 3"/><circle cx="36.00" cy="93.00" r="2" fill="currentColor"/><circle cx="36.26" cy="93.12" r="2" fill="currentColor"/><circle cx="36.53" cy="93.17" r="2" fill="currentColor"/><circle cx="37.05" cy="93.28" r="2" fill="currentColor"/><circle cx="38.11" cy="93.63" r="2" fill="currentColor"/><circle cx="40.22" cy="94.32" r="2" fill="currentColor"/><circle cx="44.44" cy="95.69" r="2" fill="currentColor"/><circle cx="52.88" cy="98.99" r="2" fill="currentColor"/><circle cx="69.75" cy="104.73" r="2" fill="currentColor"/><circle cx="103.50" cy="115.16" r="2" fill="currentColor"/><circle cx="171.00" cy="130.59" r="2" fill="currentColor"/><circle cx="306.00" cy="148.23" r="2" fill="currentColor"/></g><g class="oez-p"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,93.00 36.26,92.77 36.53,92.38 37.05,91.88 38.11,91.05 40.22,89.45 44.44,85.95 52.88,80.60 69.75,70.44 103.50,53.90 171.00,37.69 306.00,27.33"/><circle cx="36.00" cy="93.00" r="2" fill="currentColor"/><circle cx="36.26" cy="92.77" r="2" fill="currentColor"/><circle cx="36.53" cy="92.38" r="2" fill="currentColor"/><circle cx="37.05" cy="91.88" r="2" fill="currentColor"/><circle cx="38.11" cy="91.05" r="2" fill="currentColor"/><circle cx="40.22" cy="89.45" r="2" fill="currentColor"/><circle cx="44.44" cy="85.95" r="2" fill="currentColor"/><circle cx="52.88" cy="80.60" r="2" fill="currentColor"/><circle cx="69.75" cy="70.44" r="2" fill="currentColor"/><circle cx="103.50" cy="53.90" r="2" fill="currentColor"/><circle cx="171.00" cy="37.69" r="2" fill="currentColor"/><circle cx="306.00" cy="27.33" r="2" fill="currentColor"/></g></svg>
+<p><span class="oez-i">Insertion order (dashed line): 13.18%</span><br><span class="oez-p">Path-based (solid line): 93.78%</span></p>
+<details open><summary>Exact values at the measured points</summary><div class="oez-scroll"><table><caption>Tabular study on CPU: P(A)</caption><thead><tr><th scope="col">Measurement point (training epoch)</th><th scope="col">Insertion order (dashed line)</th><th scope="col">Path-based (solid line)</th></tr></thead><tbody><tr><th scope="row">0</th><td>50.0%</td><td>50.0%</td></tr><tr><th scope="row">1</th><td>49.92187906884400%</td><td>50.1562330746482700%</td></tr><tr><th scope="row">2</th><td>49.88656446817957300%</td><td>50.413085042197300%</td></tr><tr><th scope="row">4</th><td>49.81247112888196300%</td><td>50.7475636662014100%</td></tr><tr><th scope="row">8</th><td>49.5798115419381900%</td><td>51.3015436577841200%</td></tr><tr><th scope="row">16</th><td>49.12191461829348300%</td><td>52.3698341281041100%</td></tr><tr><th scope="row">32</th><td>48.2033948538227800%</td><td>54.7009900873986300%</td></tr><tr><th scope="row">64</th><td>46.00466218821726600%</td><td>58.2659030976310200%</td></tr><tr><th scope="row">128</th><td>42.18306831850392500%</td><td>65.0380582173728600%</td></tr><tr><th scope="row">256</th><td>35.2242032127412500%</td><td>76.0690921802893800%</td></tr><tr><th scope="row">512</th><td>24.94110096214858200%</td><td>86.8716945246103200%</td></tr><tr><th scope="row">1024</th><td>13.1806545640180600%</td><td>93.7769482411671400%</td></tr></tbody></table></div></details></figure><figure><figcaption><strong>Neural network study on GPU</strong>: optimizer update, P(A)</figcaption><svg aria-hidden="true" viewBox="0 0 324 198"><line x1="36" x2="306" y1="168.0" y2="168.0" opacity=".25" stroke="currentColor"/><text x="17" y="172.0">0%</text><line x1="36" x2="306" y1="130.5" y2="130.5" opacity=".25" stroke="currentColor"/><text x="17" y="134.5">25%</text><line x1="36" x2="306" y1="93.0" y2="93.0" opacity=".25" stroke="currentColor"/><text x="17" y="97.0">50%</text><line x1="36" x2="306" y1="55.5" y2="55.5" opacity=".25" stroke="currentColor"/><text x="17" y="59.5">75%</text><line x1="36" x2="306" y1="18.0" y2="18.0" opacity=".25" stroke="currentColor"/><text x="17" y="22.0">100%</text><text x="36.0" y="187">0</text><text x="103.5" y="187">64</text><text x="171.0" y="187">128</text><text x="238.5" y="187">192</text><text x="306.0" y="187">256</text><g class="oez-i"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,95.70 37.05,97.35 38.11,98.96 40.22,102.25 44.44,109.66 52.88,124.40 69.75,148.79 103.50,161.80 171.00,166.97 306.00,167.81" stroke-dasharray="5 3"/><circle cx="36.00" cy="95.70" r="2" fill="currentColor"/><circle cx="37.05" cy="97.35" r="2" fill="currentColor"/><circle cx="38.11" cy="98.96" r="2" fill="currentColor"/><circle cx="40.22" cy="102.25" r="2" fill="currentColor"/><circle cx="44.44" cy="109.66" r="2" fill="currentColor"/><circle cx="52.88" cy="124.40" r="2" fill="currentColor"/><circle cx="69.75" cy="148.79" r="2" fill="currentColor"/><circle cx="103.50" cy="161.80" r="2" fill="currentColor"/><circle cx="171.00" cy="166.97" r="2" fill="currentColor"/><circle cx="306.00" cy="167.81" r="2" fill="currentColor"/></g><g class="oez-p"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,95.70 37.05,95.76 38.11,95.61 40.22,95.53 44.44,96.22 52.88,97.28 69.75,91.99 103.50,35.05 171.00,19.38 306.00,18.26"/><circle cx="36.00" cy="95.70" r="2" fill="currentColor"/><circle cx="37.05" cy="95.76" r="2" fill="currentColor"/><circle cx="38.11" cy="95.61" r="2" fill="currentColor"/><circle cx="40.22" cy="95.53" r="2" fill="currentColor"/><circle cx="44.44" cy="96.22" r="2" fill="currentColor"/><circle cx="52.88" cy="97.28" r="2" fill="currentColor"/><circle cx="69.75" cy="91.99" r="2" fill="currentColor"/><circle cx="103.50" cy="35.05" r="2" fill="currentColor"/><circle cx="171.00" cy="19.38" r="2" fill="currentColor"/><circle cx="306.00" cy="18.26" r="2" fill="currentColor"/></g></svg>
+<p><span class="oez-i">Insertion order (dashed line): 0.13%</span><br><span class="oez-p">Path-based (solid line): 99.83%</span></p>
+<details open><summary>Exact values at the measured points</summary><div class="oez-scroll"><table><caption>Neural network study on GPU: P(A)</caption><thead><tr><th scope="col">Measurement point (optimizer update)</th><th scope="col">Insertion order (dashed line)</th><th scope="col">Path-based (solid line)</th></tr></thead><tbody><tr><th scope="row">0</th><td>48.19959215819835700%</td><td>48.19959215819835700%</td></tr><tr><th scope="row">1</th><td>47.1027676016092300%</td><td>48.16143829375505400%</td></tr><tr><th scope="row">2</th><td>46.0293846204876900%</td><td>48.2571359723806400%</td></tr><tr><th scope="row">4</th><td>43.8334723934531200%</td><td>48.3149193227291100%</td></tr><tr><th scope="row">8</th><td>38.8957649469375600%</td><td>47.85382747650146500%</td></tr><tr><th scope="row">16</th><td>29.0654415264725700%</td><td>47.1436856314539900%</td></tr><tr><th scope="row">32</th><td>12.80870656482875300%</td><td>50.6757015362381900%</td></tr><tr><th scope="row">64</th><td>4.13620008621364800%</td><td>88.6310532689094500%</td></tr><tr><th scope="row">128</th><td>0.6871366203995421500%</td><td>99.0766793489456200%</td></tr><tr><th scope="row">256</th><td>0.12808276187570300%</td><td>99.8288393020629900%</td></tr></tbody></table></div></details></figure></div></section></section><section id="one-extra-zero-section-5"><h2>What can I conclude from the results?</h2>
+<p>In both studies, I was able to make training favor the action with the lower expected return by introducing an unwarranted discount. When I assigned credit using the steps on the path of each decision, the models switched to favoring A.</p>
+<p>The exact agreement in the clean scenario is an important control. Without the event I introduced, the two credit calculations produced the same result.</p>
+<p>In the neural network study, the final probabilities were closer to 0% and 100% than in the tabular study.</p>
+<p>I cannot attribute the difference to the GPU, because I also changed the model representation and the training budget. The experiments do not isolate the effects of those changes or compare the performance of the two kinds of hardware.</p>
+<p>I also did not measure how often this error occurs in real systems. I built an environment where I knew the origin of each event and deliberately chose a payout probability in the range where the unwarranted discount changes the preference between the actions.</p>
+<p>In a real system, identifying which operation an event belongs to may be the hardest part of the problem.</p>
+<h3 id="when-i-prefer-not-to-assign-credit">When I prefer not to assign credit</h3>
+<p>In the experiment, I knew that the pending update did not belong to A. If I had only the event sequence, all I would see is a decision, a zero and a payout.</p>
+<p>That sequence allows for two interpretations: A really had to wait an extra step to receive its reward, or an update from another operation arrived during the wait.</p>
+<p>Each interpretation calls for a different discount calculation.</p>
+<p>When the log does not tell me which operation an event belongs to, I prefer to leave that credit unassigned until I can establish the connection between the decision and its outcome.</p>
+<p>I also need to know what counts as a unit of time in the problem. If elapsed time matters to the objective, waiting may carry a cost even if no new event from the operation is recorded during that interval.</p>
+<p>Path-based credit assignment solves the problem I examined as long as the path contains the information needed to count the relevant steps.</p>
+<p>When the links are incomplete or there are several plausible ways to interpret the passage of time, picking one arbitrarily can introduce a different error.</p>
+</section><section id="one-extra-zero-section-6"><h2>What I examined in AReaL</h2>
+<p>As part of the study, I reviewed AReaL's source code to understand how its configuration and <em>rollout</em> contract describe trajectory data, from the actions taken to the record of outcomes used in training.</p>
+<p>I consulted a cached copy of revision <code><a href="https://github.com/areal-project/AReaL/commit/d185980d952fe52e74a9235895f2c6aab3acf397">d185980…</a></code>, examining lines <a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L353-L432">353 to 432</a>, <a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L464-L520">464 to 520</a> and <a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L670-L773">670 to 773</a>. I also examined the configuration and the <em>rollout</em> contract.</p>
+<p>My review was limited to the source code. I did not run AReaL during the study or identify a bug in the platform.</p>
+<p>I introduced the behavior that reversed the preference in the synthetic environment I built for <em>One Extra Zero</em>. This study is independent of AReaL and is not an extension of the platform.</p>
+</section><section id="one-extra-zero-section-7"><h2>Notebooks and execution environments</h2>
+<p>I prepared notebooks so engineers, researchers and students can follow the calculations, examine the controls and run the CPU and GPU experiments in compatible environments.</p>
+<p>Explore the notebooks in this GitHub repository:</p>
+<p><a href="https://github.com/AntonioVFranco/one-extra-zero">github.com/AntonioVFranco/one-extra-zero</a></p>
+<p>GitHub can display static versions of the notebooks. To run their cells, open the files in Jupyter, Colab, Kaggle or another compatible environment.</p>
+<p>The CPU notebooks let readers follow the calculations without starting another training run. The tabular notebook defaults to <code>TRAIN=False</code>; in the GPU notebook, <code>RUN=False</code> keeps the preview available without starting training or allocating a GPU. Readers can examine the results before enabling execution.</p>
+<p>In the neural network study, I used PyTorch with CUDA in an environment that exposed exactly two NVIDIA T4 GPUs. I trained exclusively on <code>cuda:0</code>. The second GPU was available but was not used for training.</p>
+<p>To make the study easier to access for engineers, researchers and students in different countries, I made the notebooks available in the same 16 languages as my blog:</p>
+<ol type="1">
+<li>English</li>
+<li>Hindi</li>
+<li>Portuguese</li>
+<li>Spanish</li>
+<li>Italian</li>
+<li>French</li>
+<li>German</li>
+<li>Greek</li>
+<li>Turkish</li>
+<li>Persian</li>
+<li>Arabic</li>
+<li>Russian</li>
+<li>Ukrainian</li>
+<li>Simplified Chinese</li>
+<li>Japanese</li>
+<li>Korean</li>
+</ol>
+<p>There is one check I would run first when adapting this experiment to another environment. I would record a decision and its outcome, calculate the return, then repeat the calculation after inserting an event between them that I knew belonged to another operation.</p>
+<p>If the time between the decision and its outcome had not changed, neither should the value assigned to the decision.</p>
+<p>In <em>One Extra Zero</em>, I could see the difference between 3 and 1.5 with a simple calculation before training any models. The millions of episodes came later, to see what the models would learn to do with the values I gave them.</p>
+</section>
+<p class="article-contact">For projects and work:<br>
+<bdi dir="ltr"><!--email_off-->contact@antoniovfranco.com<!--/email_off--></bdi></p></article></div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/en/">Privacy</a></div>
+</div></footer>
+</body></html>

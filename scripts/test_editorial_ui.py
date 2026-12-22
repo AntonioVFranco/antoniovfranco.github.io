@@ -247,6 +247,68 @@ def main():
             page.goto(f'{HOST}/articles/designing-my-mathematics-study-environment/pt/')
             assert page.locator('[data-study-quiz]').is_hidden()
             assert page.locator('[data-study-fallback]').is_visible()
+        # Optional on older snapshots; a partial rollout cannot bypass these checks.
+        oez_path = root / 'articles' / 'one-extra-zero'
+        if oez_path.exists():
+            with browser_context(browser, 390, 'dark') as context:
+                page = context.new_page()
+                for lang in LANGUAGES:
+                    resp = page.goto(f'{HOST}/articles/one-extra-zero/{lang}/')
+                    assert resp and resp.ok, lang
+                    expect(page.locator('h1')).to_have_text('One Extra Zero')
+                    expect(page.locator('.oez-card')).to_have_count(2)
+                    expect(page.locator('html')).to_have_attribute('dir', 'rtl' if lang in {'ar', 'fa'} else 'ltr')
+                    expect(page.locator('.oez-grid figure').nth(0).locator('tbody tr')).to_have_count(12)
+                    expect(page.locator('.oez-grid figure').nth(1).locator('tbody tr')).to_have_count(10)
+            for lang in ('pt', 'ar', 'fa'):
+                for width in (320, 390, 1024):
+                    for js in (True, False):
+                        with browser_context(browser, width, 'dark', js=js) as context:
+                            page = context.new_page()
+                            errors = []
+                            page.on('pageerror', lambda error: errors.append(str(error)))
+                            page.goto(f'{HOST}/articles/one-extra-zero/{lang}/')
+                            label = (lang, width, js)
+                            assert page.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth'), label
+                            for card in page.locator('.oez-card').all():
+                                rect = card.bounding_box()
+                                assert rect and rect['width'] <= width + 1, label
+                            slider = page.locator('#oez-p')
+                            cell = lambda i: page.locator(f'[data-oez-value="{i}"]')
+                            figures = page.locator('.oez-grid figure')
+                            for index,count in enumerate((12,10)):
+                                table = figures.nth(index).locator('table')
+                                expect(table).to_be_visible()
+                                expect(table.locator('tbody tr')).to_have_count(count)
+                            if not js:
+                                expect(slider).to_be_hidden()
+                                assert float(cell(1).inner_text()) == 3, label
+                            else:
+                                expect(slider).to_be_visible()
+                                assert slider.bounding_box()['height'] >= 44, label
+                                expect(slider).to_have_attribute('min', '0')
+                                expect(slider).to_have_attribute('max', '100')
+                                expect(slider).to_have_attribute('step', '1')
+                                expect(slider).to_have_value('60')
+                                cf = page.locator('[data-oez-threshold]')
+                                a,b,tie = (cf.get_attribute('data-'+x) for x in ('a','b','tie'))
+                                slider.press('Home')
+                                expect(slider).to_have_value('0')
+                                for i in (4,5): expect(cell(i)).to_have_text(b)
+                                slider.press('End')
+                                expect(slider).to_have_value('100')
+                                for i in (4,5): expect(cell(i)).to_have_text(a)
+                                # Vertical arrows change native slider value independently of RTL.
+                                for _ in range(20): slider.press('ArrowDown')
+                                expect(slider).to_have_value('80')
+                                expect(cell(4)).to_have_text(a)
+                                expect(cell(5)).to_have_text(tie)
+                                for _ in range(40): slider.press('ArrowDown')
+                                expect(slider).to_have_value('40')
+                                expect(cell(4)).to_have_text(tie)
+                                expect(cell(5)).to_have_text(b)
+                            assert not errors, (label, errors)
+            print('PASS: One Extra Zero 16 locales and 18 mobile/RTL/keyboard/no-JS combinations.')
     print(f'PASS: {snapshots} locale–width–theme combinations; keyboard, filters, redirects, quiz and no-JS fallback.')
 
 if __name__ == '__main__':

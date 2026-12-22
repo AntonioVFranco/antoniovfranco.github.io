@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>One Extra Zero | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-3560b6976a92">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+
+<link rel="canonical" href="https://antoniovfranco.com/articles/one-extra-zero/zh/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/one-extra-zero/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/one-extra-zero/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/one-extra-zero/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/one-extra-zero/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/one-extra-zero/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/one-extra-zero/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/one-extra-zero/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/one-extra-zero/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/one-extra-zero/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/one-extra-zero/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/one-extra-zero/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/one-extra-zero/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/one-extra-zero/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/one-extra-zero/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/one-extra-zero/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/one-extra-zero/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/one-extra-zero/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/zh/index.xml">
+<meta name="description" content="一项关于强化学习中信用分配的研究，考察训练时多做一次折扣会带来什么影响。">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="强化学习">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One Extra Zero">
+<meta property="og:description" content="一项关于强化学习中信用分配的研究，考察训练时多做一次折扣会带来什么影响。">
+<meta property="og:url" content="https://antoniovfranco.com/articles/one-extra-zero/zh/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="柔软绒毛质感的蓝色分支轨迹，以及标题 One Extra Zero。">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="One Extra Zero">
+<meta name="twitter:description" content="一项关于强化学习中信用分配的研究，考察训练时多做一次折扣会带来什么影响。">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta name="twitter:image:alt" content="柔软绒毛质感的蓝色分支轨迹，以及标题 One Extra Zero。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/about/zh/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#webpage","url":"https://antoniovfranco.com/articles/one-extra-zero/zh/","name":"One Extra Zero","inLanguage":"zh","description":"一项关于强化学习中信用分配的研究，考察训练时多做一次折扣会带来什么影响。","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","contentUrl":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","width":1920,"height":1080,"caption":"柔软绒毛质感的蓝色分支轨迹，以及标题 One Extra Zero。"},"mainEntity":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#article","url":"https://antoniovfranco.com/articles/one-extra-zero/zh/","headline":"One Extra Zero","description":"一项关于强化学习中信用分配的研究，考察训练时多做一次折扣会带来什么影响。","inLanguage":"zh","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","contentUrl":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","width":1920,"height":1080,"caption":"柔软绒毛质感的蓝色分支轨迹，以及标题 One Extra Zero。"},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#webpage"},"datePublished":"2026-12-22","dateModified":"2026-12-22","articleSection":"强化学习","articleBody":"一个动作有 60% 的概率得到 10，另一个动作每次都能得到 4。如果两者得到结果的时间相同，第一个动作的期望回报更高。可在我的一项实验中，训练结束后，模型选择第一个动作的概率只有 0.13%。 在这项实验里，我没有改变支付概率、奖励金额或收取奖励所需的时间。我只插入了一条属于另一项操作的待处理事件，奖励为零。计算方法把这条事件当成了额外经过的一步，于是对第一个动作的奖励又打了一次折扣。 我把这项研究称为 One Extra Zero。我想知道，什么情况下，这样一个错误就足以让两个动作的优先顺序反转，以及反转会如何影响模型训练。为此，我搭建了一个合成环境，让自己在实验开始前就能从数学上确定哪项决策最好。 两个动作各值多少？ 考虑两个动作，A 和 B。 动作 A 以概率 p 支付 10，其余情况下支付零。动作 B 则一定支付 4。两者的奖励都在决策之后一步到达。 不考虑时间时，A 的期望回报是 10p，B 的期望回报是 4。 在强化学习中，我可以给来得较晚的奖励赋予更低的价值。决策与结果每相隔一步，我就把奖励乘以一次折扣因子。 我选用 0.5 作为折扣因子，方便看清折扣是怎样影响计算的。两个动作都在一步之后产生结果，所以各打一次折扣。 动作 折扣一步后的期望回报 A 0.5 × 10p = 5p B 0.5 × 4 = 2 要找出支付概率高到什么程度才值得选 A，我得先找出两个动作期望回报相等的点。 5p = 2 p = 0.4 支付概率高于 40% 时，A 的期望回报更高；低于 40% 时，选 B 更好；恰好为 40% 时，两个动作价值相同。 现在看看，如果在 A 的记录里插入一条奖励为零的中间事件，会发生什么。按写入顺序遍历事件的算法在真正的支付之前读到这个零，于是又打了一次折扣。 动作 插入事件后算出的回报 A 0.5 × 0 + 0.5² × 10p = 2.5p B 0.5 × 4 = 2 再次令两个动作的价值相等，就得到另一个临界点。 2.5p = 2 p = 0.8 按这种算法，A 必须在超过 80% 的尝试中支付，才能胜过 B。 在训练实验中，我选了 p = 0.6。它恰好位于两种算法会选出不同动作的区间正中。 计算方法 A 的价值 B 的价值 更好的动作 正确折扣 3 2 A 对 A 多打一次折扣 1.5 2 B 额外的折扣把 A 的价值减半。模型即便准确学会了训练时收到的价值，也可能恰恰因此学会选择原问题中期望回报较低的动作。 并未发生的那一步按公式计算，打一次折扣时，两项行动在 p = 0.4 时并列；加上一次额外折扣后，并列点为 p = 0.8。初始值为 p = 0.6。 A 支付 10 的概率 p A 支付 10 的概率 p0.6打一次折扣时 A 的价值3B 的价值2多打一次折扣时 A 的价值1.5只打一次折扣时的最佳动作A多打一次折扣时的最佳动作B多出来的一步从哪儿来？ 如果一项决策紧接着出现对应的结果，就可以利用事件在记录中的位置，数出两者之间经过了几步。 麻烦出现在不止一项操作同时进行的时候。 等待 A 的结果时，我可能收到另一项尚未完成的操作的更新。如果按到达顺序写入事件，这条更新就会出现在选择 A 的决策和对应的支付之间。 记录忠实反映了事件的到达顺序。错误在于我又用同一个顺序，来计算选择 A 和收到奖励之间过了几步。 在实验中，我特意规定，这条待处理事件既不参与 A 的结果，也不在 A 的路径上增加一步。我知道它们之间的关系，因为环境规则就是我定的。 这样，我就可以比较两种把信用分配给决策的方法。第一种按写入顺序查看事件，记录上每多一个位置，就多打一次折扣。第二种只计算从该决策通向对应结果的路径上实际经过的步数。 待处理事件仍然保留在记录里。可以如实记下它发生过，而不把它算进 A 与其支付之间的步数。 这也解释了为什么从奖励序列中删掉所有零同样不对。 如果 A 确实得多等一步才能收到支付，第二次折扣就应该保留。没有立即产生奖励的一步也可能花费时间，而且属于我正在评估的路径。 所以，只有先弄清这个零从哪儿来，我才能决定它该不该影响计算。 当两条路径有相同的起点 研究中，我还得考虑另一类信用分配问题：有些轨迹最初做了一连串相同的决策，到某一点才分叉。我把这段共同的轨迹称为共享前缀。 如果已经观测到一项奖励，想把它的信用分配给轨迹的不同部分，就得先确定共享前缀中的决策该怎么算。合并各条路径时，可以用分配规则避免把同一份信用完整计入多次。 但要计算一项决策的期望回报，还需要另一种信息：每个可能结果发生的概率。 以 A 为例，它有两个结果。以概率 p 得到 10，以概率 1 − p 得到零。 折扣前，它的期望回报为： 10 × p + 0 × (1 − p) = 10p 把这两个结果画成两个分支，并不意味着两者各有 50% 的概率发生。 当 p = 0.6 时，对 10 和零直接取算术平均值，会得到 5；按问题中给定的概率加权，结果是 6。 我可以检查一种分配规则是否守恒，也就是分出去的信用总量是否与原先决定分配的量相同。但如果要检查赋给动作的价值是否等于其期望回报，我还得知道各结果的概率分布和每条路径适用的折扣。 其中一项检查通过，并不意味着另一项也会通过。 什么情况下，计算错误会改变我们的选择？ 上面的计算让我可以在训练任何模型之前，先研究多打一次折扣会产生什么影响。 当折扣因子为 0.5 时，如果 A 的支付概率低于 40%，两种算法都更看好 B；高于 80% 时，两种算法都更看好 A。 只有在这两个数值之间，两种算法的偏好才会相反。在两个边界上，各有一种算法会算出两个动作价值相同。 换句话说，我完全可以选一个支付概率，使两种算法都偏向同一个动作，尽管有一种把 A 的价值算错了。如果评估只看最终选了哪个动作，就可能漏掉这个错误。 折扣因子也会影响误差的大小。 用希腊字母 γ 表示折扣因子，且 0 \u003c γ ≤ 1，正确的算法比较这两个值： A = 10γp B = 4γ 令两式相等，约去公因子 γ，临界点仍为 p = 0.4。 如果只给 A 多打一次折扣，比较的值就变成： A = 10γ²p B = 4γ 新的临界点是： p = 0.4 / γ γ 越接近 1，两个临界点就越接近。当 γ 等于 1 时，这个问题中多出的零不再改变回报。 如果 γ 小于 0.4，那么即使 A 保证支付 10，按多打一次折扣的算法，它也比不上 B。 实验还有一个重要的条件：我只给 A 增加了折扣。如果也对 B 做同样的处理，两者的价值会按相同比例下降，原有的优先顺序不会变。 这些数学关系帮我选定了训练条件，也让我能预先看出哪些情况下，即便价值算错，模型仍可能学会做正确的决策。 训练时发生了什么？ 我先做了四个阶段的诊断对照，数量分别为 208、768、1,440 和 3,888。随后进行了两项训练研究：一项用表格表示动作价值，另一项用神经网络。 在两项研究中，我都比较了按事件写入顺序分配信用与按决策路径分配信用的方法。我还保留了一个没有无关事件的对照场景，检查两种方法在理应数出相同步数时，结果是否相同。 每项研究中，我都用成对的随机种子比较两种方法。这样，我可以先算出每一对结果的差，再估计观察到的效应。 我跟踪的一个指标是模型选择 A 的概率，记为 P(A)。它不同于 p：后者是 A 支付 10 的概率。 在测试中，我把 p 固定为 0.6。模型要学的是，在这组支付分布下，该多频繁地选择 A。 在 CPU 上进行的表格研究 采用表格表示时，我把动作价值存放在一张表里。我从这种方法开始，是为了先不引入神经网络对价值的近似，单独考察信用分配的影响。 我使用了 32 个成对的随机种子，进行了 1,376,256 个训练回合和 688,128 个评估回合。 训练结束时，按写入顺序计算信用的模型选择 A 的概率为 13.18%；按路径分配信用的模型为 93.78%。 我还测量了遗憾值（regret）。在这个问题中，它表示相对于最优决策，损失了多少期望回报。 当 p = 0.6 时，A 值 3，B 值 2。每选择一次 B，我就少获得一个单位的期望回报。 如果我以概率 P(A) 选择 A，期望回报就是： 3 × P(A) + 2 × (1 − P(A)) = 2 + P(A) 最高的期望回报是 3，所以期望遗憾值可以这样算： 3 − (2 + P(A)) = 1 − P(A) 这样，我就能用这个问题本身的回报单位，解释两个模型选择 A 的频率相差多少。 按路径分配信用后，成对比较得到的遗憾值降幅为 0.805963，区间为 [0.799752; 0.812038]。 在 GPU 上进行的神经网络研究 第二项研究使用神经网络来学习动作价值，模型据此在 A 和 B 之间选择。 我使用了 16 个成对的随机种子和 96 组参数，进行了 5,505,024 个训练回合和 1,376,256 个评估回合。 训练结束时，按写入顺序计算信用的模型选择 A 的概率为 0.13%；按路径分配信用的模型为 99.83%。 成对比较得到的遗憾值降幅为 0.997008，区间为 [0.996434; 0.997535]。 采用额外折扣训练的模型，在最终评估中几乎每次都选了 B。按照它得到的价值，A 是 1.5，B 是 2，这正是我预期会看到的行为。 在没有无关事件的对照场景中，两种方法的结果完全相同。 训练过程中，模型的偏好如何变化合成实验中，p = 0.6，且仅对 A 多打一次折扣。请在每张图内比较两种规则。两项研究的模型、训练预算和单位不同；坐标轴不表示硬件速度。CPU 表格研究: 训练轮次, P(A)0%25%50%75%100%02565127681024 按写入顺序（虚线）: 13.18%按路径（实线）: 93.78% 各测量点的确切数值CPU 表格研究: P(A)测量点 (训练轮次)按写入顺序（虚线）按路径（实线）050.0%50.0%149.92187906884400%50.1562330746482700%249.88656446817957300%50.413085042197300%449.81247112888196300%50.7475636662014100%849.5798115419381900%51.3015436577841200%1649.12191461829348300%52.3698341281041100%3248.2033948538227800%54.7009900873986300%6446.00466218821726600%58.2659030976310200%12842.18306831850392500%65.0380582173728600%25635.2242032127412500%76.0690921802893800%51224.94110096214858200%86.8716945246103200%102413.1806545640180600%93.7769482411671400%GPU 神经网络研究: 优化器更新次数, P(A)0%25%50%75%100%064128192256 按写入顺序（虚线）: 0.13%按路径（实线）: 99.83% 各测量点的确切数值GPU 神经网络研究: P(A)测量点 (优化器更新次数)按写入顺序（虚线）按路径（实线）048.19959215819835700%48.19959215819835700%147.1027676016092300%48.16143829375505400%246.0293846204876900%48.2571359723806400%443.8334723934531200%48.3149193227291100%838.8957649469375600%47.85382747650146500%1629.0654415264725700%47.1436856314539900%3212.80870656482875300%50.6757015362381900%644.13620008621364800%88.6310532689094500%1280.6871366203995421500%99.0766793489456200%2560.12808276187570300%99.8288393020629900%从这些结果能得出什么结论？ 在两项研究中，引入本不该有的折扣后，我都让训练偏向了期望回报较低的动作。改为根据每个决策自身路径上的步数分配信用后，模型便开始偏向 A。 没有无关事件时，两种方法的结果完全一致，这是一个重要的对照。只要去掉我引入的事件，两种信用计算方法就会得到同样的结果。 与表格研究相比，神经网络研究最终得到的概率更接近 0% 和 100%。 我不能把这个差异归因于 GPU，因为模型表示和训练预算也变了。这些实验无法分离每项改动的作用，也无法比较两种硬件的性能。 我也没有测量这类错误在真实系统中有多常见。我搭建的环境允许我知道每一条事件的来源，而且我有意把支付概率设在不当折扣会改变动作偏好的区间里。 在真实系统中，找出一条事件究竟属于哪项操作，可能才是问题中最难的部分。 什么时候我会暂时不分配信用？ 在实验里，我知道待处理的更新不属于 A。如果手里只有事件序列，我看到的只会是一项决策、一个零和一笔支付。 这个序列有两种解释：A 的确多等了一步才收到奖励，或者等待期间恰好收到另一项操作的更新。 两种解释需要采用不同的折扣计算。 如果记录不足以判断某条事件属于哪项操作，我宁可先不分配这份信用，等确定该决策和结果之间的关联后再算。 我还得知道问题采用的时间单位。如果目标考虑实际经过的时间，那么即使等待期间没有记录来自该操作的新事件，等待本身也可能有成本。 按路径计算信用能够解决我研究的这个问题，但前提是：路径保留了数出相关步数所需的信息。 如果关联不完整，或对时间流逝有不止一种合理的解释，随意选定一种可能会给计算带来另一个错误。 我在 AReaL 中查看了什么？ 研究期间，我阅读了 AReaL 的源代码，想弄清它的配置和 rollout 契约如何描述一条轨迹的数据：从执行动作，到记录用于训练的结果。 我查阅了修订版 d185980… 的缓存副本，阅读了第 353 至 432、464 至 520 和 670 至 773 行的代码，还查看了配置和 rollout 契约。 我的审阅仅限于源代码。我没有在研究中运行 AReaL，也没有发现平台存在某个缺陷。 导致偏好反转的行为，是我在为 One Extra Zero 搭建的合成环境里主动引入的。研究独立于 AReaL，不是该平台的扩展。 Notebook 与运行环境 我准备了 Notebook，让工程师、研究人员和学生可以跟着做计算、查看对照，并在兼容环境中运行 CPU 和 GPU 实验。 欢迎在这个 GitHub 仓库查看 Notebook： github.com/AntonioVFranco/one-extra-zero 可以在 GitHub 上静态浏览 Notebook。若要运行其中的单元格，需要在 Jupyter、Colab、Kaggle 或其他兼容环境中打开文件。 CPU Notebook 无需重新训练就能跟着查看计算。表格实验的 Notebook 默认设为 TRAIN=False；GPU Notebook 中，RUN=False 保留预览，不会启动训练，也不会分配 GPU。读者可以先查看结果，再决定是否开启运行。 在神经网络研究中，我使用了 PyTorch 和 CUDA，运行环境里恰好能看到两块 NVIDIA T4 GPU。训练全部在 cuda:0 上进行。第二块 GPU 虽然可用，但没有用于训练。 为了让不同国家的工程师、研究人员和学生更方便地查阅这项研究，我提供了与博客相同的 16 种语言的 Notebook： 英语 印地语 葡萄牙语 西班牙语 意大利语 法语 德语 希腊语 土耳其语 波斯语 阿拉伯语 俄语 乌克兰语 简体中文 日语 韩语 如果要把这项实验移植到另一个环境，我会先做一项检查。先记录一项决策及其结果，算出回报；然后在两条记录之间插入一条已知属于另一项操作的事件，再算一次。 如果从决策到结果所花的时间没有变，这项决策的价值也应该不变。 在 One Extra Zero 中，任何模型都还没开始训练时，我就能用一道简单的算式看出 3 和 1.5 的差别。后来的几百万个回合，是为了观察模型在收到这些价值之后，会学到怎样的决策。 项目与工作联系： contact@antoniovfranco.com","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#one-extra-zero-section-1","name":"两个动作各值多少？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#one-extra-zero-section-2","name":"多出来的一步从哪儿来？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#one-extra-zero-section-3","name":"什么情况下，计算错误会改变我们的选择？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#one-extra-zero-section-4","name":"训练时发生了什么？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#one-extra-zero-section-5","name":"从这些结果能得出什么结论？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#one-extra-zero-section-6","name":"我在 AReaL 中查看了什么？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/zh/#one-extra-zero-section-7","name":"Notebook 与运行环境"}],"translationOfWork":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/pt/#article"},"citation":["https://github.com/AntonioVFranco/one-extra-zero","https://github.com/areal-project/AReaL/commit/d185980d952fe52e74a9235895f2c6aab3acf397","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L353-L432","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L464-L520","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L670-L773"],"about":[{"@type":"Thing","name":"强化学习"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+
+
+
+<link rel="preload" as="image" href="/assets/one-extra-zero-cover.png"><link rel="stylesheet" href="/assets/one-extra-zero.css"><script src="/assets/one-extra-zero.js" defer></script><link rel="stylesheet" href="/assets/article-contact-card.css">
+<!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/about/zh/">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:modified_time" content="2026-12-22">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../zh/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="浏览所有文章">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="选择语言 · 简体中文"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">ZH</span></summary>
+        <ul class="language-menu"><li><a href="/articles/one-extra-zero/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/one-extra-zero/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/one-extra-zero/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/one-extra-zero/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/one-extra-zero/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/one-extra-zero/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/one-extra-zero/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/one-extra-zero/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/one-extra-zero/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/one-extra-zero/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/one-extra-zero/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/one-extra-zero/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/one-extra-zero/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/one-extra-zero/zh/" data-lang-choice="zh" hreflang="zh" lang="zh" aria-current="page"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/one-extra-zero/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/one-extra-zero/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="切换浅色主题" title="切换浅色主题" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">强化学习</span></div>
+  <h1>One Extra Zero</h1>
+  <p class="article-byline">作者：Antonio V. Franco</p>
+  <p class="meta article-published"><time datetime="2026-12-22">2026年12月22日</time></p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">阅读文章</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/one-extra-zero/zh/" data-copied="链接已复制" data-copy-label="复制链接"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>分享</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/one-extra-zero-cover.png" width="1920" height="1080" alt="柔软绒毛质感的蓝色分支轨迹，以及标题 One Extra Zero。" fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+
+  <aside class="toc"><details><summary>本文内容</summary><nav aria-label="本文内容"><ul><li><a href="#one-extra-zero-section-1">两个动作各值多少？</a></li><li><a href="#one-extra-zero-section-2">多出来的一步从哪儿来？</a></li><li><a href="#one-extra-zero-section-3">什么情况下，计算错误会改变我们的选择？</a></li><li><a href="#one-extra-zero-section-4">训练时发生了什么？</a></li><li><a href="#one-extra-zero-section-5">从这些结果能得出什么结论？</a></li><li><a href="#one-extra-zero-section-6">我在 AReaL 中查看了什么？</a></li><li><a href="#one-extra-zero-section-7">Notebook 与运行环境</a></li></ul></nav></details></aside>
+  <article class="prose" id="article-text"><p>一个动作有 60% 的概率得到 10，另一个动作每次都能得到 4。如果两者得到结果的时间相同，第一个动作的期望回报更高。可在我的一项实验中，训练结束后，模型选择第一个动作的概率只有 0.13%。</p>
+<p>在这项实验里，我没有改变支付概率、奖励金额或收取奖励所需的时间。我只插入了一条属于另一项操作的待处理事件，奖励为零。计算方法把这条事件当成了额外经过的一步，于是对第一个动作的奖励又打了一次折扣。</p>
+<p>我把这项研究称为 <em>One Extra Zero</em>。我想知道，什么情况下，这样一个错误就足以让两个动作的优先顺序反转，以及反转会如何影响模型训练。为此，我搭建了一个合成环境，让自己在实验开始前就能从数学上确定哪项决策最好。</p>
+<section id="one-extra-zero-section-1"><h2>两个动作各值多少？</h2>
+<p>考虑两个动作，A 和 B。</p>
+<p>动作 A 以概率 <em>p</em> 支付 10，其余情况下支付零。动作 B 则一定支付 4。两者的奖励都在决策之后一步到达。</p>
+<p>不考虑时间时，A 的期望回报是 10p，B 的期望回报是 4。</p>
+<p>在强化学习中，我可以给来得较晚的奖励赋予更低的价值。决策与结果每相隔一步，我就把奖励乘以一次折扣因子。</p>
+<p>我选用 0.5 作为折扣因子，方便看清折扣是怎样影响计算的。两个动作都在一步之后产生结果，所以各打一次折扣。</p>
+<table>
+<thead>
+<tr class="header">
+<th>动作</th>
+<th>折扣一步后的期望回报</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>0.5 × 10p = 5p</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>0.5 × 4 = 2</td>
+</tr>
+</tbody>
+</table>
+<p>要找出支付概率高到什么程度才值得选 A，我得先找出两个动作期望回报相等的点。</p>
+<p><strong>5p = 2</strong></p>
+<p><strong>p = 0.4</strong></p>
+<p>支付概率高于 40% 时，A 的期望回报更高；低于 40% 时，选 B 更好；恰好为 40% 时，两个动作价值相同。</p>
+<p>现在看看，如果在 A 的记录里插入一条奖励为零的中间事件，会发生什么。按写入顺序遍历事件的算法在真正的支付之前读到这个零，于是又打了一次折扣。</p>
+<table>
+<thead>
+<tr class="header">
+<th>动作</th>
+<th>插入事件后算出的回报</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>0.5 × 0 + 0.5² × 10p = 2.5p</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>0.5 × 4 = 2</td>
+</tr>
+</tbody>
+</table>
+<p>再次令两个动作的价值相等，就得到另一个临界点。</p>
+<p><strong>2.5p = 2</strong></p>
+<p><strong>p = 0.8</strong></p>
+<p>按这种算法，A 必须在超过 80% 的尝试中支付，才能胜过 B。</p>
+<p>在训练实验中，我选了 <em>p</em> = 0.6。它恰好位于两种算法会选出不同动作的区间正中。</p>
+<table>
+<thead>
+<tr class="header">
+<th>计算方法</th>
+<th>A 的价值</th>
+<th>B 的价值</th>
+<th>更好的动作</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>正确折扣</td>
+<td>3</td>
+<td>2</td>
+<td>A</td>
+</tr>
+<tr class="even">
+<td>对 A 多打一次折扣</td>
+<td>1.5</td>
+<td>2</td>
+<td>B</td>
+</tr>
+</tbody>
+</table>
+<p>额外的折扣把 A 的价值减半。模型即便准确学会了训练时收到的价值，也可能恰恰因此学会选择原问题中期望回报较低的动作。</p>
+<section class="oez-card" lang="zh" data-oez-threshold data-a="A" data-b="B" data-tie="并列" aria-labelledby="oez-threshold-title">
+<h2 id="oez-threshold-title">并未发生的那一步</h2><p>按公式计算，打一次折扣时，两项行动在 p = 0.4 时并列；加上一次额外折扣后，并列点为 p = 0.8。初始值为 p = 0.6。</p>
+<p hidden><label for="oez-p">A 支付 10 的概率 p</label><input id="oez-p" type="range" min="0" max="100" step="1" value="60"></p>
+<dl aria-live="polite" aria-atomic="true"><dt>A 支付 10 的概率 p</dt><dd data-oez-value="0">0.6</dd><dt>打一次折扣时 A 的价值</dt><dd data-oez-value="1">3</dd><dt>B 的价值</dt><dd data-oez-value="2">2</dd><dt>多打一次折扣时 A 的价值</dt><dd data-oez-value="3">1.5</dd><dt>只打一次折扣时的最佳动作</dt><dd data-oez-value="4">A</dd><dt>多打一次折扣时的最佳动作</dt><dd data-oez-value="5">B</dd></dl></section></section><section id="one-extra-zero-section-2"><h2>多出来的一步从哪儿来？</h2>
+<p>如果一项决策紧接着出现对应的结果，就可以利用事件在记录中的位置，数出两者之间经过了几步。</p>
+<p>麻烦出现在不止一项操作同时进行的时候。</p>
+<p>等待 A 的结果时，我可能收到另一项尚未完成的操作的更新。如果按到达顺序写入事件，这条更新就会出现在选择 A 的决策和对应的支付之间。</p>
+<p>记录忠实反映了事件的到达顺序。错误在于我又用同一个顺序，来计算选择 A 和收到奖励之间过了几步。</p>
+<p>在实验中，我特意规定，这条待处理事件既不参与 A 的结果，也不在 A 的路径上增加一步。我知道它们之间的关系，因为环境规则就是我定的。</p>
+<p>这样，我就可以比较两种把信用分配给决策的方法。第一种按写入顺序查看事件，记录上每多一个位置，就多打一次折扣。第二种只计算从该决策通向对应结果的路径上实际经过的步数。</p>
+<p>待处理事件仍然保留在记录里。可以如实记下它发生过，而不把它算进 A 与其支付之间的步数。</p>
+<p>这也解释了为什么从奖励序列中删掉所有零同样不对。</p>
+<p>如果 A 确实得多等一步才能收到支付，第二次折扣就应该保留。没有立即产生奖励的一步也可能花费时间，而且属于我正在评估的路径。</p>
+<p>所以，只有先弄清这个零从哪儿来，我才能决定它该不该影响计算。</p>
+<h3 id="当两条路径有相同的起点">当两条路径有相同的起点</h3>
+<p>研究中，我还得考虑另一类信用分配问题：有些轨迹最初做了一连串相同的决策，到某一点才分叉。我把这段共同的轨迹称为共享前缀。</p>
+<p>如果已经观测到一项奖励，想把它的信用分配给轨迹的不同部分，就得先确定共享前缀中的决策该怎么算。合并各条路径时，可以用分配规则避免把同一份信用完整计入多次。</p>
+<p>但要计算一项决策的期望回报，还需要另一种信息：每个可能结果发生的概率。</p>
+<p>以 A 为例，它有两个结果。以概率 <em>p</em> 得到 10，以概率 1 − p 得到零。</p>
+<p>折扣前，它的期望回报为：</p>
+<p><strong>10 × p + 0 × (1 − p) = 10p</strong></p>
+<p>把这两个结果画成两个分支，并不意味着两者各有 50% 的概率发生。</p>
+<p>当 <em>p</em> = 0.6 时，对 10 和零直接取算术平均值，会得到 5；按问题中给定的概率加权，结果是 6。</p>
+<p>我可以检查一种分配规则是否守恒，也就是分出去的信用总量是否与原先决定分配的量相同。但如果要检查赋给动作的价值是否等于其期望回报，我还得知道各结果的概率分布和每条路径适用的折扣。</p>
+<p>其中一项检查通过，并不意味着另一项也会通过。</p>
+</section><section id="one-extra-zero-section-3"><h2>什么情况下，计算错误会改变我们的选择？</h2>
+<p>上面的计算让我可以在训练任何模型之前，先研究多打一次折扣会产生什么影响。</p>
+<p>当折扣因子为 0.5 时，如果 A 的支付概率低于 40%，两种算法都更看好 B；高于 80% 时，两种算法都更看好 A。</p>
+<p>只有在这两个数值之间，两种算法的偏好才会相反。在两个边界上，各有一种算法会算出两个动作价值相同。</p>
+<p>换句话说，我完全可以选一个支付概率，使两种算法都偏向同一个动作，尽管有一种把 A 的价值算错了。如果评估只看最终选了哪个动作，就可能漏掉这个错误。</p>
+<p>折扣因子也会影响误差的大小。</p>
+<p>用希腊字母 γ 表示折扣因子，且 0 &lt; γ ≤ 1，正确的算法比较这两个值：</p>
+<p><strong>A = 10γp</strong></p>
+<p><strong>B = 4γ</strong></p>
+<p>令两式相等，约去公因子 γ，临界点仍为 <em>p</em> = 0.4。</p>
+<p>如果只给 A 多打一次折扣，比较的值就变成：</p>
+<p><strong>A = 10γ²p</strong></p>
+<p><strong>B = 4γ</strong></p>
+<p>新的临界点是：</p>
+<p><strong>p = 0.4 / γ</strong></p>
+<p>γ 越接近 1，两个临界点就越接近。当 γ 等于 1 时，这个问题中多出的零不再改变回报。</p>
+<p>如果 γ 小于 0.4，那么即使 A 保证支付 10，按多打一次折扣的算法，它也比不上 B。</p>
+<p>实验还有一个重要的条件：我只给 A 增加了折扣。如果也对 B 做同样的处理，两者的价值会按相同比例下降，原有的优先顺序不会变。</p>
+<p>这些数学关系帮我选定了训练条件，也让我能预先看出哪些情况下，即便价值算错，模型仍可能学会做正确的决策。</p>
+</section><section id="one-extra-zero-section-4"><h2>训练时发生了什么？</h2>
+<p>我先做了四个阶段的诊断对照，数量分别为 208、768、1,440 和 3,888。随后进行了两项训练研究：一项用表格表示动作价值，另一项用神经网络。</p>
+<p>在两项研究中，我都比较了按事件写入顺序分配信用与按决策路径分配信用的方法。我还保留了一个没有无关事件的对照场景，检查两种方法在理应数出相同步数时，结果是否相同。</p>
+<p>每项研究中，我都用成对的随机种子比较两种方法。这样，我可以先算出每一对结果的差，再估计观察到的效应。</p>
+<p>我跟踪的一个指标是模型选择 A 的概率，记为 P(A)。它不同于 <em>p</em>：后者是 A 支付 10 的概率。</p>
+<p>在测试中，我把 <em>p</em> 固定为 0.6。模型要学的是，在这组支付分布下，该多频繁地选择 A。</p>
+<h3 id="在-cpu-上进行的表格研究">在 CPU 上进行的表格研究</h3>
+<p>采用表格表示时，我把动作价值存放在一张表里。我从这种方法开始，是为了先不引入神经网络对价值的近似，单独考察信用分配的影响。</p>
+<p>我使用了 32 个成对的随机种子，进行了 1,376,256 个训练回合和 688,128 个评估回合。</p>
+<p>训练结束时，按写入顺序计算信用的模型选择 A 的概率为 13.18%；按路径分配信用的模型为 93.78%。</p>
+<p>我还测量了遗憾值（<em>regret</em>）。在这个问题中，它表示相对于最优决策，损失了多少期望回报。</p>
+<p>当 <em>p</em> = 0.6 时，A 值 3，B 值 2。每选择一次 B，我就少获得一个单位的期望回报。</p>
+<p>如果我以概率 P(A) 选择 A，期望回报就是：</p>
+<p><strong>3 × P(A) + 2 × (1 − P(A)) = 2 + P(A)</strong></p>
+<p>最高的期望回报是 3，所以期望遗憾值可以这样算：</p>
+<p><strong>3 − (2 + P(A)) = 1 − P(A)</strong></p>
+<p>这样，我就能用这个问题本身的回报单位，解释两个模型选择 A 的频率相差多少。</p>
+<p>按路径分配信用后，成对比较得到的遗憾值降幅为 <strong>0.805963</strong>，区间为 <strong>[0.799752; 0.812038]</strong>。</p>
+<h3 id="在-gpu-上进行的神经网络研究">在 GPU 上进行的神经网络研究</h3>
+<p>第二项研究使用神经网络来学习动作价值，模型据此在 A 和 B 之间选择。</p>
+<p>我使用了 16 个成对的随机种子和 96 组参数，进行了 5,505,024 个训练回合和 1,376,256 个评估回合。</p>
+<p>训练结束时，按写入顺序计算信用的模型选择 A 的概率为 0.13%；按路径分配信用的模型为 99.83%。</p>
+<p>成对比较得到的遗憾值降幅为 <strong>0.997008</strong>，区间为 <strong>[0.996434; 0.997535]</strong>。</p>
+<p>采用额外折扣训练的模型，在最终评估中几乎每次都选了 B。按照它得到的价值，A 是 1.5，B 是 2，这正是我预期会看到的行为。</p>
+<p>在没有无关事件的对照场景中，两种方法的结果完全相同。</p>
+<section class="oez-card" lang="zh" aria-labelledby="oez-charts-title"><h2 id="oez-charts-title">训练过程中，模型的偏好如何变化</h2><p>合成实验中，p = 0.6，且仅对 A 多打一次折扣。请在每张图内比较两种规则。两项研究的模型、训练预算和单位不同；坐标轴不表示硬件速度。</p><div class="oez-grid"><figure><figcaption><strong>CPU 表格研究</strong>: 训练轮次, P(A)</figcaption><svg aria-hidden="true" viewBox="0 0 324 198"><line x1="36" x2="306" y1="168.0" y2="168.0" opacity=".25" stroke="currentColor"/><text x="17" y="172.0">0%</text><line x1="36" x2="306" y1="130.5" y2="130.5" opacity=".25" stroke="currentColor"/><text x="17" y="134.5">25%</text><line x1="36" x2="306" y1="93.0" y2="93.0" opacity=".25" stroke="currentColor"/><text x="17" y="97.0">50%</text><line x1="36" x2="306" y1="55.5" y2="55.5" opacity=".25" stroke="currentColor"/><text x="17" y="59.5">75%</text><line x1="36" x2="306" y1="18.0" y2="18.0" opacity=".25" stroke="currentColor"/><text x="17" y="22.0">100%</text><text x="36.0" y="187">0</text><text x="103.5" y="187">256</text><text x="171.0" y="187">512</text><text x="238.5" y="187">768</text><text x="306.0" y="187">1024</text><g class="oez-i"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,93.00 36.26,93.12 36.53,93.17 37.05,93.28 38.11,93.63 40.22,94.32 44.44,95.69 52.88,98.99 69.75,104.73 103.50,115.16 171.00,130.59 306.00,148.23" stroke-dasharray="5 3"/><circle cx="36.00" cy="93.00" r="2" fill="currentColor"/><circle cx="36.26" cy="93.12" r="2" fill="currentColor"/><circle cx="36.53" cy="93.17" r="2" fill="currentColor"/><circle cx="37.05" cy="93.28" r="2" fill="currentColor"/><circle cx="38.11" cy="93.63" r="2" fill="currentColor"/><circle cx="40.22" cy="94.32" r="2" fill="currentColor"/><circle cx="44.44" cy="95.69" r="2" fill="currentColor"/><circle cx="52.88" cy="98.99" r="2" fill="currentColor"/><circle cx="69.75" cy="104.73" r="2" fill="currentColor"/><circle cx="103.50" cy="115.16" r="2" fill="currentColor"/><circle cx="171.00" cy="130.59" r="2" fill="currentColor"/><circle cx="306.00" cy="148.23" r="2" fill="currentColor"/></g><g class="oez-p"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,93.00 36.26,92.77 36.53,92.38 37.05,91.88 38.11,91.05 40.22,89.45 44.44,85.95 52.88,80.60 69.75,70.44 103.50,53.90 171.00,37.69 306.00,27.33"/><circle cx="36.00" cy="93.00" r="2" fill="currentColor"/><circle cx="36.26" cy="92.77" r="2" fill="currentColor"/><circle cx="36.53" cy="92.38" r="2" fill="currentColor"/><circle cx="37.05" cy="91.88" r="2" fill="currentColor"/><circle cx="38.11" cy="91.05" r="2" fill="currentColor"/><circle cx="40.22" cy="89.45" r="2" fill="currentColor"/><circle cx="44.44" cy="85.95" r="2" fill="currentColor"/><circle cx="52.88" cy="80.60" r="2" fill="currentColor"/><circle cx="69.75" cy="70.44" r="2" fill="currentColor"/><circle cx="103.50" cy="53.90" r="2" fill="currentColor"/><circle cx="171.00" cy="37.69" r="2" fill="currentColor"/><circle cx="306.00" cy="27.33" r="2" fill="currentColor"/></g></svg>
+<p><span class="oez-i">按写入顺序（虚线）: 13.18%</span><br><span class="oez-p">按路径（实线）: 93.78%</span></p>
+<details open><summary>各测量点的确切数值</summary><div class="oez-scroll"><table><caption>CPU 表格研究: P(A)</caption><thead><tr><th scope="col">测量点 (训练轮次)</th><th scope="col">按写入顺序（虚线）</th><th scope="col">按路径（实线）</th></tr></thead><tbody><tr><th scope="row">0</th><td>50.0%</td><td>50.0%</td></tr><tr><th scope="row">1</th><td>49.92187906884400%</td><td>50.1562330746482700%</td></tr><tr><th scope="row">2</th><td>49.88656446817957300%</td><td>50.413085042197300%</td></tr><tr><th scope="row">4</th><td>49.81247112888196300%</td><td>50.7475636662014100%</td></tr><tr><th scope="row">8</th><td>49.5798115419381900%</td><td>51.3015436577841200%</td></tr><tr><th scope="row">16</th><td>49.12191461829348300%</td><td>52.3698341281041100%</td></tr><tr><th scope="row">32</th><td>48.2033948538227800%</td><td>54.7009900873986300%</td></tr><tr><th scope="row">64</th><td>46.00466218821726600%</td><td>58.2659030976310200%</td></tr><tr><th scope="row">128</th><td>42.18306831850392500%</td><td>65.0380582173728600%</td></tr><tr><th scope="row">256</th><td>35.2242032127412500%</td><td>76.0690921802893800%</td></tr><tr><th scope="row">512</th><td>24.94110096214858200%</td><td>86.8716945246103200%</td></tr><tr><th scope="row">1024</th><td>13.1806545640180600%</td><td>93.7769482411671400%</td></tr></tbody></table></div></details></figure><figure><figcaption><strong>GPU 神经网络研究</strong>: 优化器更新次数, P(A)</figcaption><svg aria-hidden="true" viewBox="0 0 324 198"><line x1="36" x2="306" y1="168.0" y2="168.0" opacity=".25" stroke="currentColor"/><text x="17" y="172.0">0%</text><line x1="36" x2="306" y1="130.5" y2="130.5" opacity=".25" stroke="currentColor"/><text x="17" y="134.5">25%</text><line x1="36" x2="306" y1="93.0" y2="93.0" opacity=".25" stroke="currentColor"/><text x="17" y="97.0">50%</text><line x1="36" x2="306" y1="55.5" y2="55.5" opacity=".25" stroke="currentColor"/><text x="17" y="59.5">75%</text><line x1="36" x2="306" y1="18.0" y2="18.0" opacity=".25" stroke="currentColor"/><text x="17" y="22.0">100%</text><text x="36.0" y="187">0</text><text x="103.5" y="187">64</text><text x="171.0" y="187">128</text><text x="238.5" y="187">192</text><text x="306.0" y="187">256</text><g class="oez-i"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,95.70 37.05,97.35 38.11,98.96 40.22,102.25 44.44,109.66 52.88,124.40 69.75,148.79 103.50,161.80 171.00,166.97 306.00,167.81" stroke-dasharray="5 3"/><circle cx="36.00" cy="95.70" r="2" fill="currentColor"/><circle cx="37.05" cy="97.35" r="2" fill="currentColor"/><circle cx="38.11" cy="98.96" r="2" fill="currentColor"/><circle cx="40.22" cy="102.25" r="2" fill="currentColor"/><circle cx="44.44" cy="109.66" r="2" fill="currentColor"/><circle cx="52.88" cy="124.40" r="2" fill="currentColor"/><circle cx="69.75" cy="148.79" r="2" fill="currentColor"/><circle cx="103.50" cy="161.80" r="2" fill="currentColor"/><circle cx="171.00" cy="166.97" r="2" fill="currentColor"/><circle cx="306.00" cy="167.81" r="2" fill="currentColor"/></g><g class="oez-p"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,95.70 37.05,95.76 38.11,95.61 40.22,95.53 44.44,96.22 52.88,97.28 69.75,91.99 103.50,35.05 171.00,19.38 306.00,18.26"/><circle cx="36.00" cy="95.70" r="2" fill="currentColor"/><circle cx="37.05" cy="95.76" r="2" fill="currentColor"/><circle cx="38.11" cy="95.61" r="2" fill="currentColor"/><circle cx="40.22" cy="95.53" r="2" fill="currentColor"/><circle cx="44.44" cy="96.22" r="2" fill="currentColor"/><circle cx="52.88" cy="97.28" r="2" fill="currentColor"/><circle cx="69.75" cy="91.99" r="2" fill="currentColor"/><circle cx="103.50" cy="35.05" r="2" fill="currentColor"/><circle cx="171.00" cy="19.38" r="2" fill="currentColor"/><circle cx="306.00" cy="18.26" r="2" fill="currentColor"/></g></svg>
+<p><span class="oez-i">按写入顺序（虚线）: 0.13%</span><br><span class="oez-p">按路径（实线）: 99.83%</span></p>
+<details open><summary>各测量点的确切数值</summary><div class="oez-scroll"><table><caption>GPU 神经网络研究: P(A)</caption><thead><tr><th scope="col">测量点 (优化器更新次数)</th><th scope="col">按写入顺序（虚线）</th><th scope="col">按路径（实线）</th></tr></thead><tbody><tr><th scope="row">0</th><td>48.19959215819835700%</td><td>48.19959215819835700%</td></tr><tr><th scope="row">1</th><td>47.1027676016092300%</td><td>48.16143829375505400%</td></tr><tr><th scope="row">2</th><td>46.0293846204876900%</td><td>48.2571359723806400%</td></tr><tr><th scope="row">4</th><td>43.8334723934531200%</td><td>48.3149193227291100%</td></tr><tr><th scope="row">8</th><td>38.8957649469375600%</td><td>47.85382747650146500%</td></tr><tr><th scope="row">16</th><td>29.0654415264725700%</td><td>47.1436856314539900%</td></tr><tr><th scope="row">32</th><td>12.80870656482875300%</td><td>50.6757015362381900%</td></tr><tr><th scope="row">64</th><td>4.13620008621364800%</td><td>88.6310532689094500%</td></tr><tr><th scope="row">128</th><td>0.6871366203995421500%</td><td>99.0766793489456200%</td></tr><tr><th scope="row">256</th><td>0.12808276187570300%</td><td>99.8288393020629900%</td></tr></tbody></table></div></details></figure></div></section></section><section id="one-extra-zero-section-5"><h2>从这些结果能得出什么结论？</h2>
+<p>在两项研究中，引入本不该有的折扣后，我都让训练偏向了期望回报较低的动作。改为根据每个决策自身路径上的步数分配信用后，模型便开始偏向 A。</p>
+<p>没有无关事件时，两种方法的结果完全一致，这是一个重要的对照。只要去掉我引入的事件，两种信用计算方法就会得到同样的结果。</p>
+<p>与表格研究相比，神经网络研究最终得到的概率更接近 0% 和 100%。</p>
+<p>我不能把这个差异归因于 GPU，因为模型表示和训练预算也变了。这些实验无法分离每项改动的作用，也无法比较两种硬件的性能。</p>
+<p>我也没有测量这类错误在真实系统中有多常见。我搭建的环境允许我知道每一条事件的来源，而且我有意把支付概率设在不当折扣会改变动作偏好的区间里。</p>
+<p>在真实系统中，找出一条事件究竟属于哪项操作，可能才是问题中最难的部分。</p>
+<h3 id="什么时候我会暂时不分配信用">什么时候我会暂时不分配信用？</h3>
+<p>在实验里，我知道待处理的更新不属于 A。如果手里只有事件序列，我看到的只会是一项决策、一个零和一笔支付。</p>
+<p>这个序列有两种解释：A 的确多等了一步才收到奖励，或者等待期间恰好收到另一项操作的更新。</p>
+<p>两种解释需要采用不同的折扣计算。</p>
+<p>如果记录不足以判断某条事件属于哪项操作，我宁可先不分配这份信用，等确定该决策和结果之间的关联后再算。</p>
+<p>我还得知道问题采用的时间单位。如果目标考虑实际经过的时间，那么即使等待期间没有记录来自该操作的新事件，等待本身也可能有成本。</p>
+<p>按路径计算信用能够解决我研究的这个问题，但前提是：路径保留了数出相关步数所需的信息。</p>
+<p>如果关联不完整，或对时间流逝有不止一种合理的解释，随意选定一种可能会给计算带来另一个错误。</p>
+</section><section id="one-extra-zero-section-6"><h2>我在 AReaL 中查看了什么？</h2>
+<p>研究期间，我阅读了 AReaL 的源代码，想弄清它的配置和 <em>rollout</em> 契约如何描述一条轨迹的数据：从执行动作，到记录用于训练的结果。</p>
+<p>我查阅了修订版 <code><a href="https://github.com/areal-project/AReaL/commit/d185980d952fe52e74a9235895f2c6aab3acf397">d185980…</a></code> 的缓存副本，阅读了第 <a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L353-L432">353 至 432</a>、<a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L464-L520">464 至 520</a> 和 <a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L670-L773">670 至 773</a> 行的代码，还查看了配置和 <em>rollout</em> 契约。</p>
+<p>我的审阅仅限于源代码。我没有在研究中运行 AReaL，也没有发现平台存在某个缺陷。</p>
+<p>导致偏好反转的行为，是我在为 <em>One Extra Zero</em> 搭建的合成环境里主动引入的。研究独立于 AReaL，不是该平台的扩展。</p>
+</section><section id="one-extra-zero-section-7"><h2>Notebook 与运行环境</h2>
+<p>我准备了 Notebook，让工程师、研究人员和学生可以跟着做计算、查看对照，并在兼容环境中运行 CPU 和 GPU 实验。</p>
+<p>欢迎在这个 GitHub 仓库查看 Notebook：</p>
+<p><a href="https://github.com/AntonioVFranco/one-extra-zero">github.com/AntonioVFranco/one-extra-zero</a></p>
+<p>可以在 GitHub 上静态浏览 Notebook。若要运行其中的单元格，需要在 Jupyter、Colab、Kaggle 或其他兼容环境中打开文件。</p>
+<p>CPU Notebook 无需重新训练就能跟着查看计算。表格实验的 Notebook 默认设为 <code>TRAIN=False</code>；GPU Notebook 中，<code>RUN=False</code> 保留预览，不会启动训练，也不会分配 GPU。读者可以先查看结果，再决定是否开启运行。</p>
+<p>在神经网络研究中，我使用了 PyTorch 和 CUDA，运行环境里恰好能看到两块 NVIDIA T4 GPU。训练全部在 <code>cuda:0</code> 上进行。第二块 GPU 虽然可用，但没有用于训练。</p>
+<p>为了让不同国家的工程师、研究人员和学生更方便地查阅这项研究，我提供了与博客相同的 16 种语言的 Notebook：</p>
+<ol type="1">
+<li>英语</li>
+<li>印地语</li>
+<li>葡萄牙语</li>
+<li>西班牙语</li>
+<li>意大利语</li>
+<li>法语</li>
+<li>德语</li>
+<li>希腊语</li>
+<li>土耳其语</li>
+<li>波斯语</li>
+<li>阿拉伯语</li>
+<li>俄语</li>
+<li>乌克兰语</li>
+<li>简体中文</li>
+<li>日语</li>
+<li>韩语</li>
+</ol>
+<p>如果要把这项实验移植到另一个环境，我会先做一项检查。先记录一项决策及其结果，算出回报；然后在两条记录之间插入一条已知属于另一项操作的事件，再算一次。</p>
+<p>如果从决策到结果所花的时间没有变，这项决策的价值也应该不变。</p>
+<p>在 <em>One Extra Zero</em> 中，任何模型都还没开始训练时，我就能用一道简单的算式看出 3 和 1.5 的差别。后来的几百万个回合，是为了观察模型在收到这些价值之后，会学到怎样的决策。</p>
+</section>
+<p class="article-contact">项目与工作联系：<br>
+<bdi dir="ltr"><!--email_off-->contact@antoniovfranco.com<!--/email_off--></bdi></p></article></div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/zh/">隐私</a></div>
+</div></footer>
+</body></html>

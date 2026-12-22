@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ja" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>One Extra Zero | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-3560b6976a92">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+
+<link rel="canonical" href="https://antoniovfranco.com/articles/one-extra-zero/ja/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/one-extra-zero/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/one-extra-zero/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/one-extra-zero/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/one-extra-zero/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/one-extra-zero/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/one-extra-zero/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/one-extra-zero/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/one-extra-zero/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/one-extra-zero/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/one-extra-zero/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/one-extra-zero/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/one-extra-zero/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/one-extra-zero/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/one-extra-zero/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/one-extra-zero/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/one-extra-zero/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/one-extra-zero/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/ja/index.xml">
+<meta name="description" content="強化学習の信用割当と、訓練中に割引が一回余分にかかるとどうなるかを調べた研究。">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="強化学習">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One Extra Zero">
+<meta property="og:description" content="強化学習の信用割当と、訓練中に割引が一回余分にかかるとどうなるかを調べた研究。">
+<meta property="og:url" content="https://antoniovfranco.com/articles/one-extra-zero/ja/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="柔らかな繊維の質感で枝分かれする青い軌跡と、One Extra Zero のタイトル。">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="One Extra Zero">
+<meta name="twitter:description" content="強化学習の信用割当と、訓練中に割引が一回余分にかかるとどうなるかを調べた研究。">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta name="twitter:image:alt" content="柔らかな繊維の質感で枝分かれする青い軌跡と、One Extra Zero のタイトル。">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/about/ja/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#webpage","url":"https://antoniovfranco.com/articles/one-extra-zero/ja/","name":"One Extra Zero","inLanguage":"ja","description":"強化学習の信用割当と、訓練中に割引が一回余分にかかるとどうなるかを調べた研究。","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","contentUrl":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","width":1920,"height":1080,"caption":"柔らかな繊維の質感で枝分かれする青い軌跡と、One Extra Zero のタイトル。"},"mainEntity":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#article","url":"https://antoniovfranco.com/articles/one-extra-zero/ja/","headline":"One Extra Zero","description":"強化学習の信用割当と、訓練中に割引が一回余分にかかるとどうなるかを調べた研究。","inLanguage":"ja","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","contentUrl":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","width":1920,"height":1080,"caption":"柔らかな繊維の質感で枝分かれする青い軌跡と、One Extra Zero のタイトル。"},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#webpage"},"datePublished":"2026-12-22","dateModified":"2026-12-22","articleSection":"強化学習","articleBody":"ある行動では、試行の 60% で報酬 10 が得られる。もう一方の行動では、毎回 4 が得られる。結果が出るまでの時間が同じなら、前者の期待収益のほうが大きい。ところが私の実験の一つでは、訓練後のモデルが前者を選ぶ確率はわずか 0.13% だった。 この実験では、報酬が支払われる確率も、その額も、受け取るまでの時間も変えていない。別の処理に属する、報酬ゼロの保留イベントを一つ挿入しただけだ。計算方法はこのイベントを時間が一ステップ進んだものと見なし、前者の報酬をもう一回割り引いた。 私はこの研究を One Extra Zero と名付けた。こうした誤りがどんな条件で二つの行動の優先順位を逆転させるのか、そしてモデルの訓練にどう影響するのかを知りたかった。そこで、実験前に最善の選択を数学的に求められる合成環境を作った。 二つの行動にはそれぞれどれだけの価値があるか？ A と B という二つの行動を考える。 A は確率 p で 10、それ以外の試行ではゼロを支払う。B は必ず 4 を支払う。どちらも、選択から一ステップ後に報酬を受け取る。 時間を考慮する前の期待収益は、A が 10p、B が 4 である。 強化学習では、受け取るまでに時間のかかる報酬の価値を低く見積もることができる。そのために、選択と結果の間に何ステップあるかを数え、そのたびに報酬に割引率を掛ける。 計算への影響を追いやすいよう、割引率には 0.5 を選んだ。どちらも結果が出るまで一ステップなので、割引はそれぞれ一回だけかける。 行動 一ステップ分の割引を適用した期待収益 A 0.5 × 10p = 5p B 0.5 × 4 = 2 どの確率から A を選ぶほうが得になるかを求めるには、二つの期待収益が等しくなる点を探せばよい。 5p = 2 p = 0.4 報酬が支払われる確率が 40% を上回ると A の期待収益のほうが大きい。40% を下回るなら B がよい。ちょうど 40% なら二つの行動の価値は等しい。 では、A の記録の途中に報酬ゼロのイベントを一つ挿入するとどうなるか。記録に追加された順にイベントをたどる方法では、支払いにたどり着く前にこのゼロを通るため、割引をもう一回かける。 行動 イベント挿入後に計算された収益 A 0.5 × 0 + 0.5² × 10p = 2.5p B 0.5 × 4 = 2 もう一度、二つの行動の価値を等しく置くと、別の境目が得られる。 2.5p = 2 p = 0.8 この計算で A が B を上回るには、80% を超える試行で A が報酬を支払う必要がある。 訓練実験では p = 0.6 を選んだ。二つの計算方法が異なる行動を選ぶ区間の、ちょうど真ん中に当たる。 計算方法 A の価値 B の価値 よりよい行動 正しい割引 3 2 A A への追加割引 1.5 2 B 余分な割引で A の価値は半分になる。モデルは訓練中に与えられた価値を正確に学ぶからこそ、元の問題では期待収益の低い行動を選ぶようになることがある。 実際には経過しなかった一ステップ計算上、割引が一回なら p = 0.4、もう一回かけると p = 0.8 で二つの行動の価値が等しくなる。初期値は p = 0.6。 A が 10 を支払う確率 p A が 10 を支払う確率 p0.6割引一回での A の価値3B の価値2追加割引をかけた A の価値1.5割引一回での最善の行動A追加割引をかけた場合の最善の行動B余分な一ステップはどこから来たか？ ある選択とその結果が続けて記録されていれば、記録上の位置から、両者の間に何ステップ経過したかを数えられる。 難しくなるのは、複数の処理が同時に進んでいる場合だ。 A の結果を待っている間に、すでに保留されていた別の処理から更新が届くことがある。到着順にイベントを記録すれば、その更新は A を選んだ記録と、それに対応する支払いの間に入る。 記録の並びは、イベントが到着した順番としては正しい。誤りは、その同じ順番で、A を選んでから報酬が届くまでのステップ数を数えることにある。 実験では、この保留イベントが A の結果に関与せず、その経路にもステップを加えないようにした。環境のルールは私が定めたので、この関係は実験前からわかっていた。 そこで、選択に信用を割り当てる二つの方法を比較できた。一つ目は、イベントを記録への追加順にたどり、記録上で位置が一つ増えるたびに割引をかける方法だ。二つ目は、選択から結果につながる経路上のステップだけを数える。 保留イベントは記録に残したままでよい。その発生を記録することと、A の選択から支払いまでのステップに含めることは別だ。 この区別から、報酬の列に現れるゼロをすべて取り除くのも誤りだとわかる。 A が本当にもう一ステップ待たないと支払いを受けられないなら、二回目の割引は正しい。報酬がその場で得られないステップも、時間を使う以上、評価対象の経路に含まれることがある。 だから、ゼロがどこから来たかを確かめてから、そのゼロを計算に反映させるかどうかを決める必要がある。 二つの経路が途中まで同じ場合 研究中には、信用割当をめぐる別の問題も考える必要があった。最初はいくつかの選択を共有し、ある地点で分岐する軌跡がある。私はこの共通部分を共有プレフィックスと呼ぶ。 観測した報酬の信用を軌跡の複数の部分に配分するなら、共有プレフィックスに含まれる選択をどう扱うか決めなければならない。経路をまとめたとき、同じ信用の全量を二重に数えないようにする配分ルールが必要になる。 一方、ある選択の期待収益を求めるには、別の情報が要る。起こり得る結果それぞれの確率だ。 A には二つの結果がある。確率 p で 10 を受け取り、確率 1 − p でゼロを受け取る。 割引前の期待収益は次のとおりだ。 10 × p + 0 × (1 − p) = 10p 二つの結果を枝分かれで表したからといって、実際にそれぞれが 50% の確率で起きるわけではない。 p = 0.6 のとき、報酬の 10 とゼロを単純に平均すれば 5 になる。問題で定めた確率で重みを付けて平均すると 6 になる。 あるルールが、配分することにした信用の総量を保つかどうかは確認できる。行動に割り当てた価値が期待収益と一致するかを確かめるには、結果の確率分布と、各経路に適用される割引も知る必要がある。 片方の確認が通っても、もう片方が通るとは限らない。 どんな条件で誤りは私たちの選択を変えるのか？ ここまでの計算を使えば、モデルを一つも訓練せずに、余計な割引の影響を調べられる。 割引率が 0.5 のとき、A が報酬を支払う確率が 40% 未満なら、どちらの方法も B を優先する。80% を超えれば、どちらも A を優先する。 この二つの値の間では、方法によって優先する行動が逆になる。境目では、それぞれ片方の方法が二つの行動に同じ価値を与える。 つまり、A の価値を片方が誤って計算していたとしても、両方が同じ行動を優先するような支払い確率を選ぶことはできた。選ばれた行動だけを見て評価すると、この誤りを見落とすことがある。 影響の大きさは割引率にも左右される。 割引率をギリシャ文字 γ で表し、0 \u003c γ ≤ 1 とすると、正しい計算で比較する値は次のとおりだ。 A = 10γp B = 4γ 二つの式を等しく置いて共通因子 γ を消すと、境目は p = 0.4 のままだ。 A だけに余分な割引をかけると、比較は次のように変わる。 A = 10γ²p B = 4γ 新しい境目はこうなる。 p = 0.4 / γ γ が 1 に近づくにつれ、二つの境目の差は小さくなる。γ が 1 なら、この問題では余分なゼロが収益を変えることはない。 γ が 0.4 未満なら、A が必ず 10 を支払うとしても、余分に割り引く計算では B を上回れない。 実験設計には、もう一つ重要な条件がある。余分な割引を入れたのは A だけだ。B にも同じ割引をかければ、両方の価値が同じ割合で下がり、優先順位は変わらない。 これらの関係をもとに訓練条件を選んだ。また、誤った価値を受け取ってもモデルが正しい行動を学べる場合を、事前に見分けることができた。 訓練中に何が起きたか？ まず診断用の対照試験を行い、208、768、1,440、3,888 の四段階に分けた。その後、表形式の表現を使う研究と、ニューラルネットワークを使う研究の二つを行った。 どちらの研究でも、イベントの追加順に信用を計算する方法と、各選択の経路に基づく方法を比べた。選択とは無関係なイベントを入れない対照条件も残した。同じステップ数になるはずの条件で、両者の結果が一致するかを確かめるためだ。 各研究では、同じ乱数シードを使った試行同士をペアにして方法を比較した。まず各ペア内で結果の差を求め、それから観測された効果を推定できるようにした。 追跡した指標の一つは、モデルが A を選ぶ確率 P(A) だ。A が 10 を支払う確率である p とは区別する必要がある。 試験中、p は 0.6 に固定した。モデルが学ぶべきなのは、この報酬分布のもとでどれだけの頻度で A を選ぶかだ。 CPU での表形式の研究 表形式では、行動の価値を表に保存する。最初にこの方法を選んだのは、ニューラルネットワークによる価値の近似を持ち込まずに、信用割当の影響を見たかったからだ。 対応のある乱数シードを 32 個使い、訓練を 1,376,256 エピソード、評価を 688,128 エピソード実施した。 訓練終了時に A を選ぶ確率は、イベントの追加順に計算した場合が 13.18%、経路に沿って信用を割り当てた場合が 93.78% だった。 リグレット（regret）も測定した。この問題では、最善の選択をした場合と比べて、どれだけ期待収益を失ったかを表す。 p = 0.6 では A の価値は 3、B の価値は 2 だ。B を一回選ぶたびに、期待収益を 1 単位失う。 A を選ぶ確率が P(A) なら、私の期待収益は次のようになる。 3 × P(A) + 2 × (1 − P(A)) = 2 + P(A) 得られる最大の期待収益は 3 なので、期待リグレットは次式で求められる。 3 − (2 + P(A)) = 1 − P(A) こうすれば、モデルが A を選ぶ頻度の差を、この問題で使っている収益の単位で解釈できる。 経路に沿って信用を割り当てたとき、ペアごとに比較したリグレットの減少量は 0.805963、区間は [0.799752; 0.812038] だった。 GPU でのニューラルネットワーク研究 二つ目の研究では、A と B のどちらを選ぶかの判断に使う価値を、ニューラルネットワークで学習させた。 対応のある乱数シードを 16 個、パラメータの組を 96 組使った。訓練を 5,505,024 エピソード、評価を 1,376,256 エピソード実施した。 訓練終了時に A を選ぶ確率は、イベントの追加順に計算した場合が 0.13%、経路に沿って信用を割り当てた場合が 99.83% だった。 ペアごとに比較したリグレットの減少量は 0.997008、区間は [0.996434; 0.997535] だった。 余分な割引で訓練したモデルは、最終評価のほぼすべてで B を選んだ。与えられた価値が A は 1.5、B は 2 であることを考えると、これは予想どおりの行動だった。 無関係なイベントのない対照条件では、二つの方法の結果は完全に一致した。 訓練中に優先する行動はどう変わるか合成実験では p = 0.6 とし、追加割引は A のみに適用した。二つの規則はそれぞれのパネル内で比較する。研究間ではモデル、訓練予算、単位が異なる。軸はハードウェアの速度を表していない。CPU での表形式の研究: 訓練エポック, P(A)0%25%50%75%100%02565127681024 追加順（破線）: 13.18%経路順（実線）: 93.78% 測定点での正確な値CPU での表形式の研究: P(A)測定点 (訓練エポック)追加順（破線）経路順（実線）050.0%50.0%149.92187906884400%50.1562330746482700%249.88656446817957300%50.413085042197300%449.81247112888196300%50.7475636662014100%849.5798115419381900%51.3015436577841200%1649.12191461829348300%52.3698341281041100%3248.2033948538227800%54.7009900873986300%6446.00466218821726600%58.2659030976310200%12842.18306831850392500%65.0380582173728600%25635.2242032127412500%76.0690921802893800%51224.94110096214858200%86.8716945246103200%102413.1806545640180600%93.7769482411671400%GPU でのニューラルネットワーク研究: オプティマイザの更新回数, P(A)0%25%50%75%100%064128192256 追加順（破線）: 0.13%経路順（実線）: 99.83% 測定点での正確な値GPU でのニューラルネットワーク研究: P(A)測定点 (オプティマイザの更新回数)追加順（破線）経路順（実線）048.19959215819835700%48.19959215819835700%147.1027676016092300%48.16143829375505400%246.0293846204876900%48.2571359723806400%443.8334723934531200%48.3149193227291100%838.8957649469375600%47.85382747650146500%1629.0654415264725700%47.1436856314539900%3212.80870656482875300%50.6757015362381900%644.13620008621364800%88.6310532689094500%1280.6871366203995421500%99.0766793489456200%2560.12808276187570300%99.8288393020629900%この結果から何が言えるか？ 二つの研究とも、不要な割引を加えると、訓練によってモデルは期待収益の低い行動を優先するようになった。各選択の経路に属するステップだけで信用を計算すると、モデルは A を優先するようになった。 無関係なイベントを入れない対照条件で結果が完全に一致したことには意味がある。私が加えたイベントがなければ、二つの信用計算方法は同じ結果を出した。 ニューラルネットワークの研究で得られた最終確率は、表形式の研究よりも 0% と 100% に近かった。 ただし、この差を GPU の使用に帰すことはできない。モデルの表現も訓練予算も変えているからだ。今回の実験では、それぞれの変更の影響を切り分けたり、二つのハードウェアの性能を比べたりはできない。 この誤りが実際のシステムで起こる頻度も測っていない。私はすべてのイベントの発生元がわかる環境を作り、不要な割引によって行動の優先順位が変わる区間から、意図的に支払い確率を選んだ。 実際のシステムでは、あるイベントがどの処理に属するのかを突き止めること自体が、最も難しいかもしれない。 私が信用の割当を保留する場合 実験では、保留中の更新が A に属さないとわかっていた。もしイベントの並びしか見られなければ、目に入るのは一つの選択、一つのゼロ、一つの支払いだけだ。 この並びには二通りの解釈がある。A が報酬を受け取るまでに本当にもう一ステップ待ったか、待っている間に別の処理から更新が届いたかだ。 どちらと解釈するかで、適用すべき割引は異なる。 記録からイベントの所属先がわからなければ、選択と結果の対応を確かめられるまで、その信用の割当は保留したい。 問題で使う時間の単位も把握しておく必要がある。目的が実際の経過時間を考慮するなら、待っている間、その処理の新しいイベントが記録されなくても、待ち時間にコストがかかることがある。 経路に沿った信用計算で私が扱った問題を解けるのは、その経路に、関係するステップを正しく数えるための情報がそろっている場合だ。 イベント同士のつながりが欠けていたり、時間の進み方に複数の妥当な解釈があったりするなら、どれかを根拠なく選ぶことで、新たな計算ミスが生じかねない。 AReaL では何を調べたか 研究の一環として、AReaL のソースコードを読んだ。行動の実行から訓練に使われる結果の記録まで、設定と rollout の取り決めが軌跡データをどう記述しているかを理解するためだ。 リビジョン d185980… のキャッシュを参照し、353〜432 行、464〜520 行、670〜773 行を読んだ。設定と rollout の取り決めも確認した。 調べたのはソースコードだけだ。研究中に AReaL を実行したわけではなく、プラットフォームの不具合を見つけたわけでもない。 優先順位を逆転させた挙動は、私が One Extra Zero 用の合成環境に組み込んだものだ。この研究は AReaL から独立しており、プラットフォームを拡張するものではない。 ノートブックと実行環境 エンジニアや研究者、学生が、計算を追い、対照試験を確認し、対応する環境で CPU と GPU の実験を実行できるよう、ノートブックを用意した。 ノートブックは次の GitHub リポジトリから確認できる。 github.com/AntonioVFranco/one-extra-zero GitHub ではノートブックの内容を静的に閲覧できる。セルを実行するには、Jupyter、Colab、Kaggle などの対応環境でファイルを開く必要がある。 CPU のノートブックでは、新たに訓練を始めなくても計算を追える。表形式のノートブックは既定で TRAIN=False、GPU のノートブックは RUN=False で、訓練を始めたり GPU を割り当てたりせずにプレビューを表示する。実行を有効にする前に、結果を確認できる。 ニューラルネットワークの研究には、NVIDIA T4 GPU がちょうど 2 基認識されていた環境で、PyTorch と CUDA を使った。訓練はすべて cuda:0 で行った。もう 1 基は利用可能だったが、訓練では使っていない。 さまざまな国のエンジニア、研究者、学生がこの研究にアクセスしやすいよう、ブログと同じ 16 言語でノートブックを公開している。 英語 ヒンディー語 ポルトガル語 スペイン語 イタリア語 フランス語 ドイツ語 ギリシャ語 トルコ語 ペルシャ語 アラビア語 ロシア語 ウクライナ語 中国語（簡体字） 日本語 韓国語 この実験を別の環境に移すなら、私はまず一つの確認をする。選択と結果を記録して収益を計算した後、別の処理に属するとわかっているイベントを二つの記録の間に入れて、もう一度計算する。 選択から結果までの経過時間が同じなら、選択に付けた価値も変わらないはずだ。 One Extra Zero では、モデルを訓練する前に、簡単な計算で 3 と 1.5 の違いを見つけられた。数百万エピソードの実験はその後だ。私が与えた価値から、モデルがどんな選択を学ぶのかを調べるために行った。 プロジェクトや仕事のご連絡： contact@antoniovfranco.com","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#one-extra-zero-section-1","name":"二つの行動にはそれぞれどれだけの価値があるか？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#one-extra-zero-section-2","name":"余分な一ステップはどこから来たか？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#one-extra-zero-section-3","name":"どんな条件で誤りは私たちの選択を変えるのか？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#one-extra-zero-section-4","name":"訓練中に何が起きたか？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#one-extra-zero-section-5","name":"この結果から何が言えるか？"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#one-extra-zero-section-6","name":"AReaL では何を調べたか"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ja/#one-extra-zero-section-7","name":"ノートブックと実行環境"}],"translationOfWork":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/pt/#article"},"citation":["https://github.com/AntonioVFranco/one-extra-zero","https://github.com/areal-project/AReaL/commit/d185980d952fe52e74a9235895f2c6aab3acf397","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L353-L432","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L464-L520","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L670-L773"],"about":[{"@type":"Thing","name":"強化学習"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+
+
+
+<link rel="preload" as="image" href="/assets/one-extra-zero-cover.png"><link rel="stylesheet" href="/assets/one-extra-zero.css"><script src="/assets/one-extra-zero.js" defer></script><link rel="stylesheet" href="/assets/article-contact-card.css">
+<!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/about/ja/">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:modified_time" content="2026-12-22">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../ja/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="すべての記事を見る">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="言語を選択 · 日本語"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">JA</span></summary>
+        <ul class="language-menu"><li><a href="/articles/one-extra-zero/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/one-extra-zero/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/one-extra-zero/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/one-extra-zero/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/one-extra-zero/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/one-extra-zero/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/one-extra-zero/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/one-extra-zero/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/one-extra-zero/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/one-extra-zero/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/one-extra-zero/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/one-extra-zero/ru/" data-lang-choice="ru" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/one-extra-zero/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/one-extra-zero/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/one-extra-zero/ja/" data-lang-choice="ja" hreflang="ja" lang="ja" aria-current="page"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/one-extra-zero/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="ライトテーマを切り替え" title="ライトテーマを切り替え" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">強化学習</span></div>
+  <h1>One Extra Zero</h1>
+  <p class="article-byline">著者：Antonio V. Franco</p>
+  <p class="meta article-published"><time datetime="2026-12-22">2026年12月22日</time></p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">記事を読む</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/one-extra-zero/ja/" data-copied="リンクをコピーしました" data-copy-label="リンクをコピー"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>共有</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/one-extra-zero-cover.png" width="1920" height="1080" alt="柔らかな繊維の質感で枝分かれする青い軌跡と、One Extra Zero のタイトル。" fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+
+  <aside class="toc"><details><summary>この記事の内容</summary><nav aria-label="この記事の内容"><ul><li><a href="#one-extra-zero-section-1">二つの行動にはそれぞれどれだけの価値があるか？</a></li><li><a href="#one-extra-zero-section-2">余分な一ステップはどこから来たか？</a></li><li><a href="#one-extra-zero-section-3">どんな条件で誤りは私たちの選択を変えるのか？</a></li><li><a href="#one-extra-zero-section-4">訓練中に何が起きたか？</a></li><li><a href="#one-extra-zero-section-5">この結果から何が言えるか？</a></li><li><a href="#one-extra-zero-section-6">AReaL では何を調べたか</a></li><li><a href="#one-extra-zero-section-7">ノートブックと実行環境</a></li></ul></nav></details></aside>
+  <article class="prose" id="article-text"><p>ある行動では、試行の 60% で報酬 10 が得られる。もう一方の行動では、毎回 4 が得られる。結果が出るまでの時間が同じなら、前者の期待収益のほうが大きい。ところが私の実験の一つでは、訓練後のモデルが前者を選ぶ確率はわずか 0.13% だった。</p>
+<p>この実験では、報酬が支払われる確率も、その額も、受け取るまでの時間も変えていない。別の処理に属する、報酬ゼロの保留イベントを一つ挿入しただけだ。計算方法はこのイベントを時間が一ステップ進んだものと見なし、前者の報酬をもう一回割り引いた。</p>
+<p>私はこの研究を <em>One Extra Zero</em> と名付けた。こうした誤りがどんな条件で二つの行動の優先順位を逆転させるのか、そしてモデルの訓練にどう影響するのかを知りたかった。そこで、実験前に最善の選択を数学的に求められる合成環境を作った。</p>
+<section id="one-extra-zero-section-1"><h2>二つの行動にはそれぞれどれだけの価値があるか？</h2>
+<p>A と B という二つの行動を考える。</p>
+<p>A は確率 <em>p</em> で 10、それ以外の試行ではゼロを支払う。B は必ず 4 を支払う。どちらも、選択から一ステップ後に報酬を受け取る。</p>
+<p>時間を考慮する前の期待収益は、A が 10p、B が 4 である。</p>
+<p>強化学習では、受け取るまでに時間のかかる報酬の価値を低く見積もることができる。そのために、選択と結果の間に何ステップあるかを数え、そのたびに報酬に割引率を掛ける。</p>
+<p>計算への影響を追いやすいよう、割引率には 0.5 を選んだ。どちらも結果が出るまで一ステップなので、割引はそれぞれ一回だけかける。</p>
+<table>
+<thead>
+<tr class="header">
+<th>行動</th>
+<th>一ステップ分の割引を適用した期待収益</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>0.5 × 10p = 5p</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>0.5 × 4 = 2</td>
+</tr>
+</tbody>
+</table>
+<p>どの確率から A を選ぶほうが得になるかを求めるには、二つの期待収益が等しくなる点を探せばよい。</p>
+<p><strong>5p = 2</strong></p>
+<p><strong>p = 0.4</strong></p>
+<p>報酬が支払われる確率が 40% を上回ると A の期待収益のほうが大きい。40% を下回るなら B がよい。ちょうど 40% なら二つの行動の価値は等しい。</p>
+<p>では、A の記録の途中に報酬ゼロのイベントを一つ挿入するとどうなるか。記録に追加された順にイベントをたどる方法では、支払いにたどり着く前にこのゼロを通るため、割引をもう一回かける。</p>
+<table>
+<thead>
+<tr class="header">
+<th>行動</th>
+<th>イベント挿入後に計算された収益</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>0.5 × 0 + 0.5² × 10p = 2.5p</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>0.5 × 4 = 2</td>
+</tr>
+</tbody>
+</table>
+<p>もう一度、二つの行動の価値を等しく置くと、別の境目が得られる。</p>
+<p><strong>2.5p = 2</strong></p>
+<p><strong>p = 0.8</strong></p>
+<p>この計算で A が B を上回るには、80% を超える試行で A が報酬を支払う必要がある。</p>
+<p>訓練実験では <em>p</em> = 0.6 を選んだ。二つの計算方法が異なる行動を選ぶ区間の、ちょうど真ん中に当たる。</p>
+<table>
+<thead>
+<tr class="header">
+<th>計算方法</th>
+<th>A の価値</th>
+<th>B の価値</th>
+<th>よりよい行動</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>正しい割引</td>
+<td>3</td>
+<td>2</td>
+<td>A</td>
+</tr>
+<tr class="even">
+<td>A への追加割引</td>
+<td>1.5</td>
+<td>2</td>
+<td>B</td>
+</tr>
+</tbody>
+</table>
+<p>余分な割引で A の価値は半分になる。モデルは訓練中に与えられた価値を正確に学ぶからこそ、元の問題では期待収益の低い行動を選ぶようになることがある。</p>
+<section class="oez-card" lang="ja" data-oez-threshold data-a="A" data-b="B" data-tie="同じ価値" aria-labelledby="oez-threshold-title">
+<h2 id="oez-threshold-title">実際には経過しなかった一ステップ</h2><p>計算上、割引が一回なら p = 0.4、もう一回かけると p = 0.8 で二つの行動の価値が等しくなる。初期値は p = 0.6。</p>
+<p hidden><label for="oez-p">A が 10 を支払う確率 p</label><input id="oez-p" type="range" min="0" max="100" step="1" value="60"></p>
+<dl aria-live="polite" aria-atomic="true"><dt>A が 10 を支払う確率 p</dt><dd data-oez-value="0">0.6</dd><dt>割引一回での A の価値</dt><dd data-oez-value="1">3</dd><dt>B の価値</dt><dd data-oez-value="2">2</dd><dt>追加割引をかけた A の価値</dt><dd data-oez-value="3">1.5</dd><dt>割引一回での最善の行動</dt><dd data-oez-value="4">A</dd><dt>追加割引をかけた場合の最善の行動</dt><dd data-oez-value="5">B</dd></dl></section></section><section id="one-extra-zero-section-2"><h2>余分な一ステップはどこから来たか？</h2>
+<p>ある選択とその結果が続けて記録されていれば、記録上の位置から、両者の間に何ステップ経過したかを数えられる。</p>
+<p>難しくなるのは、複数の処理が同時に進んでいる場合だ。</p>
+<p>A の結果を待っている間に、すでに保留されていた別の処理から更新が届くことがある。到着順にイベントを記録すれば、その更新は A を選んだ記録と、それに対応する支払いの間に入る。</p>
+<p>記録の並びは、イベントが到着した順番としては正しい。誤りは、その同じ順番で、A を選んでから報酬が届くまでのステップ数を数えることにある。</p>
+<p>実験では、この保留イベントが A の結果に関与せず、その経路にもステップを加えないようにした。環境のルールは私が定めたので、この関係は実験前からわかっていた。</p>
+<p>そこで、選択に信用を割り当てる二つの方法を比較できた。一つ目は、イベントを記録への追加順にたどり、記録上で位置が一つ増えるたびに割引をかける方法だ。二つ目は、選択から結果につながる経路上のステップだけを数える。</p>
+<p>保留イベントは記録に残したままでよい。その発生を記録することと、A の選択から支払いまでのステップに含めることは別だ。</p>
+<p>この区別から、報酬の列に現れるゼロをすべて取り除くのも誤りだとわかる。</p>
+<p>A が本当にもう一ステップ待たないと支払いを受けられないなら、二回目の割引は正しい。報酬がその場で得られないステップも、時間を使う以上、評価対象の経路に含まれることがある。</p>
+<p>だから、ゼロがどこから来たかを確かめてから、そのゼロを計算に反映させるかどうかを決める必要がある。</p>
+<h3 id="二つの経路が途中まで同じ場合">二つの経路が途中まで同じ場合</h3>
+<p>研究中には、信用割当をめぐる別の問題も考える必要があった。最初はいくつかの選択を共有し、ある地点で分岐する軌跡がある。私はこの共通部分を共有プレフィックスと呼ぶ。</p>
+<p>観測した報酬の信用を軌跡の複数の部分に配分するなら、共有プレフィックスに含まれる選択をどう扱うか決めなければならない。経路をまとめたとき、同じ信用の全量を二重に数えないようにする配分ルールが必要になる。</p>
+<p>一方、ある選択の期待収益を求めるには、別の情報が要る。起こり得る結果それぞれの確率だ。</p>
+<p>A には二つの結果がある。確率 <em>p</em> で 10 を受け取り、確率 1 − p でゼロを受け取る。</p>
+<p>割引前の期待収益は次のとおりだ。</p>
+<p><strong>10 × p + 0 × (1 − p) = 10p</strong></p>
+<p>二つの結果を枝分かれで表したからといって、実際にそれぞれが 50% の確率で起きるわけではない。</p>
+<p><em>p</em> = 0.6 のとき、報酬の 10 とゼロを単純に平均すれば 5 になる。問題で定めた確率で重みを付けて平均すると 6 になる。</p>
+<p>あるルールが、配分することにした信用の総量を保つかどうかは確認できる。行動に割り当てた価値が期待収益と一致するかを確かめるには、結果の確率分布と、各経路に適用される割引も知る必要がある。</p>
+<p>片方の確認が通っても、もう片方が通るとは限らない。</p>
+</section><section id="one-extra-zero-section-3"><h2>どんな条件で誤りは私たちの選択を変えるのか？</h2>
+<p>ここまでの計算を使えば、モデルを一つも訓練せずに、余計な割引の影響を調べられる。</p>
+<p>割引率が 0.5 のとき、A が報酬を支払う確率が 40% 未満なら、どちらの方法も B を優先する。80% を超えれば、どちらも A を優先する。</p>
+<p>この二つの値の間では、方法によって優先する行動が逆になる。境目では、それぞれ片方の方法が二つの行動に同じ価値を与える。</p>
+<p>つまり、A の価値を片方が誤って計算していたとしても、両方が同じ行動を優先するような支払い確率を選ぶことはできた。選ばれた行動だけを見て評価すると、この誤りを見落とすことがある。</p>
+<p>影響の大きさは割引率にも左右される。</p>
+<p>割引率をギリシャ文字 γ で表し、0 &lt; γ ≤ 1 とすると、正しい計算で比較する値は次のとおりだ。</p>
+<p><strong>A = 10γp</strong></p>
+<p><strong>B = 4γ</strong></p>
+<p>二つの式を等しく置いて共通因子 γ を消すと、境目は <em>p</em> = 0.4 のままだ。</p>
+<p>A だけに余分な割引をかけると、比較は次のように変わる。</p>
+<p><strong>A = 10γ²p</strong></p>
+<p><strong>B = 4γ</strong></p>
+<p>新しい境目はこうなる。</p>
+<p><strong>p = 0.4 / γ</strong></p>
+<p>γ が 1 に近づくにつれ、二つの境目の差は小さくなる。γ が 1 なら、この問題では余分なゼロが収益を変えることはない。</p>
+<p>γ が 0.4 未満なら、A が必ず 10 を支払うとしても、余分に割り引く計算では B を上回れない。</p>
+<p>実験設計には、もう一つ重要な条件がある。余分な割引を入れたのは A だけだ。B にも同じ割引をかければ、両方の価値が同じ割合で下がり、優先順位は変わらない。</p>
+<p>これらの関係をもとに訓練条件を選んだ。また、誤った価値を受け取ってもモデルが正しい行動を学べる場合を、事前に見分けることができた。</p>
+</section><section id="one-extra-zero-section-4"><h2>訓練中に何が起きたか？</h2>
+<p>まず診断用の対照試験を行い、208、768、1,440、3,888 の四段階に分けた。その後、表形式の表現を使う研究と、ニューラルネットワークを使う研究の二つを行った。</p>
+<p>どちらの研究でも、イベントの追加順に信用を計算する方法と、各選択の経路に基づく方法を比べた。選択とは無関係なイベントを入れない対照条件も残した。同じステップ数になるはずの条件で、両者の結果が一致するかを確かめるためだ。</p>
+<p>各研究では、同じ乱数シードを使った試行同士をペアにして方法を比較した。まず各ペア内で結果の差を求め、それから観測された効果を推定できるようにした。</p>
+<p>追跡した指標の一つは、モデルが A を選ぶ確率 P(A) だ。A が 10 を支払う確率である <em>p</em> とは区別する必要がある。</p>
+<p>試験中、<em>p</em> は 0.6 に固定した。モデルが学ぶべきなのは、この報酬分布のもとでどれだけの頻度で A を選ぶかだ。</p>
+<h3 id="cpu-での表形式の研究">CPU での表形式の研究</h3>
+<p>表形式では、行動の価値を表に保存する。最初にこの方法を選んだのは、ニューラルネットワークによる価値の近似を持ち込まずに、信用割当の影響を見たかったからだ。</p>
+<p>対応のある乱数シードを 32 個使い、訓練を 1,376,256 エピソード、評価を 688,128 エピソード実施した。</p>
+<p>訓練終了時に A を選ぶ確率は、イベントの追加順に計算した場合が 13.18%、経路に沿って信用を割り当てた場合が 93.78% だった。</p>
+<p>リグレット（<em>regret</em>）も測定した。この問題では、最善の選択をした場合と比べて、どれだけ期待収益を失ったかを表す。</p>
+<p><em>p</em> = 0.6 では A の価値は 3、B の価値は 2 だ。B を一回選ぶたびに、期待収益を 1 単位失う。</p>
+<p>A を選ぶ確率が P(A) なら、私の期待収益は次のようになる。</p>
+<p><strong>3 × P(A) + 2 × (1 − P(A)) = 2 + P(A)</strong></p>
+<p>得られる最大の期待収益は 3 なので、期待リグレットは次式で求められる。</p>
+<p><strong>3 − (2 + P(A)) = 1 − P(A)</strong></p>
+<p>こうすれば、モデルが A を選ぶ頻度の差を、この問題で使っている収益の単位で解釈できる。</p>
+<p>経路に沿って信用を割り当てたとき、ペアごとに比較したリグレットの減少量は <strong>0.805963</strong>、区間は <strong>[0.799752; 0.812038]</strong> だった。</p>
+<h3 id="gpu-でのニューラルネットワーク研究">GPU でのニューラルネットワーク研究</h3>
+<p>二つ目の研究では、A と B のどちらを選ぶかの判断に使う価値を、ニューラルネットワークで学習させた。</p>
+<p>対応のある乱数シードを 16 個、パラメータの組を 96 組使った。訓練を 5,505,024 エピソード、評価を 1,376,256 エピソード実施した。</p>
+<p>訓練終了時に A を選ぶ確率は、イベントの追加順に計算した場合が 0.13%、経路に沿って信用を割り当てた場合が 99.83% だった。</p>
+<p>ペアごとに比較したリグレットの減少量は <strong>0.997008</strong>、区間は <strong>[0.996434; 0.997535]</strong> だった。</p>
+<p>余分な割引で訓練したモデルは、最終評価のほぼすべてで B を選んだ。与えられた価値が A は 1.5、B は 2 であることを考えると、これは予想どおりの行動だった。</p>
+<p>無関係なイベントのない対照条件では、二つの方法の結果は完全に一致した。</p>
+<section class="oez-card" lang="ja" aria-labelledby="oez-charts-title"><h2 id="oez-charts-title">訓練中に優先する行動はどう変わるか</h2><p>合成実験では p = 0.6 とし、追加割引は A のみに適用した。二つの規則はそれぞれのパネル内で比較する。研究間ではモデル、訓練予算、単位が異なる。軸はハードウェアの速度を表していない。</p><div class="oez-grid"><figure><figcaption><strong>CPU での表形式の研究</strong>: 訓練エポック, P(A)</figcaption><svg aria-hidden="true" viewBox="0 0 324 198"><line x1="36" x2="306" y1="168.0" y2="168.0" opacity=".25" stroke="currentColor"/><text x="17" y="172.0">0%</text><line x1="36" x2="306" y1="130.5" y2="130.5" opacity=".25" stroke="currentColor"/><text x="17" y="134.5">25%</text><line x1="36" x2="306" y1="93.0" y2="93.0" opacity=".25" stroke="currentColor"/><text x="17" y="97.0">50%</text><line x1="36" x2="306" y1="55.5" y2="55.5" opacity=".25" stroke="currentColor"/><text x="17" y="59.5">75%</text><line x1="36" x2="306" y1="18.0" y2="18.0" opacity=".25" stroke="currentColor"/><text x="17" y="22.0">100%</text><text x="36.0" y="187">0</text><text x="103.5" y="187">256</text><text x="171.0" y="187">512</text><text x="238.5" y="187">768</text><text x="306.0" y="187">1024</text><g class="oez-i"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,93.00 36.26,93.12 36.53,93.17 37.05,93.28 38.11,93.63 40.22,94.32 44.44,95.69 52.88,98.99 69.75,104.73 103.50,115.16 171.00,130.59 306.00,148.23" stroke-dasharray="5 3"/><circle cx="36.00" cy="93.00" r="2" fill="currentColor"/><circle cx="36.26" cy="93.12" r="2" fill="currentColor"/><circle cx="36.53" cy="93.17" r="2" fill="currentColor"/><circle cx="37.05" cy="93.28" r="2" fill="currentColor"/><circle cx="38.11" cy="93.63" r="2" fill="currentColor"/><circle cx="40.22" cy="94.32" r="2" fill="currentColor"/><circle cx="44.44" cy="95.69" r="2" fill="currentColor"/><circle cx="52.88" cy="98.99" r="2" fill="currentColor"/><circle cx="69.75" cy="104.73" r="2" fill="currentColor"/><circle cx="103.50" cy="115.16" r="2" fill="currentColor"/><circle cx="171.00" cy="130.59" r="2" fill="currentColor"/><circle cx="306.00" cy="148.23" r="2" fill="currentColor"/></g><g class="oez-p"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,93.00 36.26,92.77 36.53,92.38 37.05,91.88 38.11,91.05 40.22,89.45 44.44,85.95 52.88,80.60 69.75,70.44 103.50,53.90 171.00,37.69 306.00,27.33"/><circle cx="36.00" cy="93.00" r="2" fill="currentColor"/><circle cx="36.26" cy="92.77" r="2" fill="currentColor"/><circle cx="36.53" cy="92.38" r="2" fill="currentColor"/><circle cx="37.05" cy="91.88" r="2" fill="currentColor"/><circle cx="38.11" cy="91.05" r="2" fill="currentColor"/><circle cx="40.22" cy="89.45" r="2" fill="currentColor"/><circle cx="44.44" cy="85.95" r="2" fill="currentColor"/><circle cx="52.88" cy="80.60" r="2" fill="currentColor"/><circle cx="69.75" cy="70.44" r="2" fill="currentColor"/><circle cx="103.50" cy="53.90" r="2" fill="currentColor"/><circle cx="171.00" cy="37.69" r="2" fill="currentColor"/><circle cx="306.00" cy="27.33" r="2" fill="currentColor"/></g></svg>
+<p><span class="oez-i">追加順（破線）: 13.18%</span><br><span class="oez-p">経路順（実線）: 93.78%</span></p>
+<details open><summary>測定点での正確な値</summary><div class="oez-scroll"><table><caption>CPU での表形式の研究: P(A)</caption><thead><tr><th scope="col">測定点 (訓練エポック)</th><th scope="col">追加順（破線）</th><th scope="col">経路順（実線）</th></tr></thead><tbody><tr><th scope="row">0</th><td>50.0%</td><td>50.0%</td></tr><tr><th scope="row">1</th><td>49.92187906884400%</td><td>50.1562330746482700%</td></tr><tr><th scope="row">2</th><td>49.88656446817957300%</td><td>50.413085042197300%</td></tr><tr><th scope="row">4</th><td>49.81247112888196300%</td><td>50.7475636662014100%</td></tr><tr><th scope="row">8</th><td>49.5798115419381900%</td><td>51.3015436577841200%</td></tr><tr><th scope="row">16</th><td>49.12191461829348300%</td><td>52.3698341281041100%</td></tr><tr><th scope="row">32</th><td>48.2033948538227800%</td><td>54.7009900873986300%</td></tr><tr><th scope="row">64</th><td>46.00466218821726600%</td><td>58.2659030976310200%</td></tr><tr><th scope="row">128</th><td>42.18306831850392500%</td><td>65.0380582173728600%</td></tr><tr><th scope="row">256</th><td>35.2242032127412500%</td><td>76.0690921802893800%</td></tr><tr><th scope="row">512</th><td>24.94110096214858200%</td><td>86.8716945246103200%</td></tr><tr><th scope="row">1024</th><td>13.1806545640180600%</td><td>93.7769482411671400%</td></tr></tbody></table></div></details></figure><figure><figcaption><strong>GPU でのニューラルネットワーク研究</strong>: オプティマイザの更新回数, P(A)</figcaption><svg aria-hidden="true" viewBox="0 0 324 198"><line x1="36" x2="306" y1="168.0" y2="168.0" opacity=".25" stroke="currentColor"/><text x="17" y="172.0">0%</text><line x1="36" x2="306" y1="130.5" y2="130.5" opacity=".25" stroke="currentColor"/><text x="17" y="134.5">25%</text><line x1="36" x2="306" y1="93.0" y2="93.0" opacity=".25" stroke="currentColor"/><text x="17" y="97.0">50%</text><line x1="36" x2="306" y1="55.5" y2="55.5" opacity=".25" stroke="currentColor"/><text x="17" y="59.5">75%</text><line x1="36" x2="306" y1="18.0" y2="18.0" opacity=".25" stroke="currentColor"/><text x="17" y="22.0">100%</text><text x="36.0" y="187">0</text><text x="103.5" y="187">64</text><text x="171.0" y="187">128</text><text x="238.5" y="187">192</text><text x="306.0" y="187">256</text><g class="oez-i"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,95.70 37.05,97.35 38.11,98.96 40.22,102.25 44.44,109.66 52.88,124.40 69.75,148.79 103.50,161.80 171.00,166.97 306.00,167.81" stroke-dasharray="5 3"/><circle cx="36.00" cy="95.70" r="2" fill="currentColor"/><circle cx="37.05" cy="97.35" r="2" fill="currentColor"/><circle cx="38.11" cy="98.96" r="2" fill="currentColor"/><circle cx="40.22" cy="102.25" r="2" fill="currentColor"/><circle cx="44.44" cy="109.66" r="2" fill="currentColor"/><circle cx="52.88" cy="124.40" r="2" fill="currentColor"/><circle cx="69.75" cy="148.79" r="2" fill="currentColor"/><circle cx="103.50" cy="161.80" r="2" fill="currentColor"/><circle cx="171.00" cy="166.97" r="2" fill="currentColor"/><circle cx="306.00" cy="167.81" r="2" fill="currentColor"/></g><g class="oez-p"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,95.70 37.05,95.76 38.11,95.61 40.22,95.53 44.44,96.22 52.88,97.28 69.75,91.99 103.50,35.05 171.00,19.38 306.00,18.26"/><circle cx="36.00" cy="95.70" r="2" fill="currentColor"/><circle cx="37.05" cy="95.76" r="2" fill="currentColor"/><circle cx="38.11" cy="95.61" r="2" fill="currentColor"/><circle cx="40.22" cy="95.53" r="2" fill="currentColor"/><circle cx="44.44" cy="96.22" r="2" fill="currentColor"/><circle cx="52.88" cy="97.28" r="2" fill="currentColor"/><circle cx="69.75" cy="91.99" r="2" fill="currentColor"/><circle cx="103.50" cy="35.05" r="2" fill="currentColor"/><circle cx="171.00" cy="19.38" r="2" fill="currentColor"/><circle cx="306.00" cy="18.26" r="2" fill="currentColor"/></g></svg>
+<p><span class="oez-i">追加順（破線）: 0.13%</span><br><span class="oez-p">経路順（実線）: 99.83%</span></p>
+<details open><summary>測定点での正確な値</summary><div class="oez-scroll"><table><caption>GPU でのニューラルネットワーク研究: P(A)</caption><thead><tr><th scope="col">測定点 (オプティマイザの更新回数)</th><th scope="col">追加順（破線）</th><th scope="col">経路順（実線）</th></tr></thead><tbody><tr><th scope="row">0</th><td>48.19959215819835700%</td><td>48.19959215819835700%</td></tr><tr><th scope="row">1</th><td>47.1027676016092300%</td><td>48.16143829375505400%</td></tr><tr><th scope="row">2</th><td>46.0293846204876900%</td><td>48.2571359723806400%</td></tr><tr><th scope="row">4</th><td>43.8334723934531200%</td><td>48.3149193227291100%</td></tr><tr><th scope="row">8</th><td>38.8957649469375600%</td><td>47.85382747650146500%</td></tr><tr><th scope="row">16</th><td>29.0654415264725700%</td><td>47.1436856314539900%</td></tr><tr><th scope="row">32</th><td>12.80870656482875300%</td><td>50.6757015362381900%</td></tr><tr><th scope="row">64</th><td>4.13620008621364800%</td><td>88.6310532689094500%</td></tr><tr><th scope="row">128</th><td>0.6871366203995421500%</td><td>99.0766793489456200%</td></tr><tr><th scope="row">256</th><td>0.12808276187570300%</td><td>99.8288393020629900%</td></tr></tbody></table></div></details></figure></div></section></section><section id="one-extra-zero-section-5"><h2>この結果から何が言えるか？</h2>
+<p>二つの研究とも、不要な割引を加えると、訓練によってモデルは期待収益の低い行動を優先するようになった。各選択の経路に属するステップだけで信用を計算すると、モデルは A を優先するようになった。</p>
+<p>無関係なイベントを入れない対照条件で結果が完全に一致したことには意味がある。私が加えたイベントがなければ、二つの信用計算方法は同じ結果を出した。</p>
+<p>ニューラルネットワークの研究で得られた最終確率は、表形式の研究よりも 0% と 100% に近かった。</p>
+<p>ただし、この差を GPU の使用に帰すことはできない。モデルの表現も訓練予算も変えているからだ。今回の実験では、それぞれの変更の影響を切り分けたり、二つのハードウェアの性能を比べたりはできない。</p>
+<p>この誤りが実際のシステムで起こる頻度も測っていない。私はすべてのイベントの発生元がわかる環境を作り、不要な割引によって行動の優先順位が変わる区間から、意図的に支払い確率を選んだ。</p>
+<p>実際のシステムでは、あるイベントがどの処理に属するのかを突き止めること自体が、最も難しいかもしれない。</p>
+<h3 id="私が信用の割当を保留する場合">私が信用の割当を保留する場合</h3>
+<p>実験では、保留中の更新が A に属さないとわかっていた。もしイベントの並びしか見られなければ、目に入るのは一つの選択、一つのゼロ、一つの支払いだけだ。</p>
+<p>この並びには二通りの解釈がある。A が報酬を受け取るまでに本当にもう一ステップ待ったか、待っている間に別の処理から更新が届いたかだ。</p>
+<p>どちらと解釈するかで、適用すべき割引は異なる。</p>
+<p>記録からイベントの所属先がわからなければ、選択と結果の対応を確かめられるまで、その信用の割当は保留したい。</p>
+<p>問題で使う時間の単位も把握しておく必要がある。目的が実際の経過時間を考慮するなら、待っている間、その処理の新しいイベントが記録されなくても、待ち時間にコストがかかることがある。</p>
+<p>経路に沿った信用計算で私が扱った問題を解けるのは、その経路に、関係するステップを正しく数えるための情報がそろっている場合だ。</p>
+<p>イベント同士のつながりが欠けていたり、時間の進み方に複数の妥当な解釈があったりするなら、どれかを根拠なく選ぶことで、新たな計算ミスが生じかねない。</p>
+</section><section id="one-extra-zero-section-6"><h2>AReaL では何を調べたか</h2>
+<p>研究の一環として、AReaL のソースコードを読んだ。行動の実行から訓練に使われる結果の記録まで、設定と <em>rollout</em> の取り決めが軌跡データをどう記述しているかを理解するためだ。</p>
+<p>リビジョン <code><a href="https://github.com/areal-project/AReaL/commit/d185980d952fe52e74a9235895f2c6aab3acf397">d185980…</a></code> のキャッシュを参照し、<a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L353-L432">353〜432</a> 行、<a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L464-L520">464〜520</a> 行、<a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L670-L773">670〜773</a> 行を読んだ。設定と <em>rollout</em> の取り決めも確認した。</p>
+<p>調べたのはソースコードだけだ。研究中に AReaL を実行したわけではなく、プラットフォームの不具合を見つけたわけでもない。</p>
+<p>優先順位を逆転させた挙動は、私が <em>One Extra Zero</em> 用の合成環境に組み込んだものだ。この研究は AReaL から独立しており、プラットフォームを拡張するものではない。</p>
+</section><section id="one-extra-zero-section-7"><h2>ノートブックと実行環境</h2>
+<p>エンジニアや研究者、学生が、計算を追い、対照試験を確認し、対応する環境で CPU と GPU の実験を実行できるよう、ノートブックを用意した。</p>
+<p>ノートブックは次の GitHub リポジトリから確認できる。</p>
+<p><a href="https://github.com/AntonioVFranco/one-extra-zero">github.com/AntonioVFranco/one-extra-zero</a></p>
+<p>GitHub ではノートブックの内容を静的に閲覧できる。セルを実行するには、Jupyter、Colab、Kaggle などの対応環境でファイルを開く必要がある。</p>
+<p>CPU のノートブックでは、新たに訓練を始めなくても計算を追える。表形式のノートブックは既定で <code>TRAIN=False</code>、GPU のノートブックは <code>RUN=False</code> で、訓練を始めたり GPU を割り当てたりせずにプレビューを表示する。実行を有効にする前に、結果を確認できる。</p>
+<p>ニューラルネットワークの研究には、NVIDIA T4 GPU がちょうど 2 基認識されていた環境で、PyTorch と CUDA を使った。訓練はすべて <code>cuda:0</code> で行った。もう 1 基は利用可能だったが、訓練では使っていない。</p>
+<p>さまざまな国のエンジニア、研究者、学生がこの研究にアクセスしやすいよう、ブログと同じ 16 言語でノートブックを公開している。</p>
+<ol type="1">
+<li>英語</li>
+<li>ヒンディー語</li>
+<li>ポルトガル語</li>
+<li>スペイン語</li>
+<li>イタリア語</li>
+<li>フランス語</li>
+<li>ドイツ語</li>
+<li>ギリシャ語</li>
+<li>トルコ語</li>
+<li>ペルシャ語</li>
+<li>アラビア語</li>
+<li>ロシア語</li>
+<li>ウクライナ語</li>
+<li>中国語（簡体字）</li>
+<li>日本語</li>
+<li>韓国語</li>
+</ol>
+<p>この実験を別の環境に移すなら、私はまず一つの確認をする。選択と結果を記録して収益を計算した後、別の処理に属するとわかっているイベントを二つの記録の間に入れて、もう一度計算する。</p>
+<p>選択から結果までの経過時間が同じなら、選択に付けた価値も変わらないはずだ。</p>
+<p><em>One Extra Zero</em> では、モデルを訓練する前に、簡単な計算で 3 と 1.5 の違いを見つけられた。数百万エピソードの実験はその後だ。私が与えた価値から、モデルがどんな選択を学ぶのかを調べるために行った。</p>
+</section>
+<p class="article-contact">プロジェクトや仕事のご連絡：<br>
+<bdi dir="ltr"><!--email_off-->contact@antoniovfranco.com<!--/email_off--></bdi></p></article></div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/ja/">プライバシー</a></div>
+</div></footer>
+</body></html>

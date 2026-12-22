@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ru" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>One Extra Zero | Antonio V. Franco</title>
+<script src="../../../assets/theme.js"></script>
+<link rel="stylesheet" href="../../../assets/editorial.css?v=editorial-3560b6976a92">
+<link rel="stylesheet" href="../../../assets/article-data.css">
+<link rel="stylesheet" href="/assets/opening-article.css">
+<link rel="icon" href="/favicon.ico">
+
+<link rel="canonical" href="https://antoniovfranco.com/articles/one-extra-zero/ru/">
+<link rel="alternate" hreflang="ar" href="https://antoniovfranco.com/articles/one-extra-zero/ar/">
+<link rel="alternate" hreflang="de" href="https://antoniovfranco.com/articles/one-extra-zero/de/">
+<link rel="alternate" hreflang="el" href="https://antoniovfranco.com/articles/one-extra-zero/el/">
+<link rel="alternate" hreflang="en" href="https://antoniovfranco.com/articles/one-extra-zero/en/">
+<link rel="alternate" hreflang="es" href="https://antoniovfranco.com/articles/one-extra-zero/es/">
+<link rel="alternate" hreflang="fa" href="https://antoniovfranco.com/articles/one-extra-zero/fa/">
+<link rel="alternate" hreflang="fr" href="https://antoniovfranco.com/articles/one-extra-zero/fr/">
+<link rel="alternate" hreflang="hi" href="https://antoniovfranco.com/articles/one-extra-zero/hi/">
+<link rel="alternate" hreflang="it" href="https://antoniovfranco.com/articles/one-extra-zero/it/">
+<link rel="alternate" hreflang="ja" href="https://antoniovfranco.com/articles/one-extra-zero/ja/">
+<link rel="alternate" hreflang="ko" href="https://antoniovfranco.com/articles/one-extra-zero/ko/">
+<link rel="alternate" hreflang="pt" href="https://antoniovfranco.com/articles/one-extra-zero/pt/">
+<link rel="alternate" hreflang="ru" href="https://antoniovfranco.com/articles/one-extra-zero/ru/">
+<link rel="alternate" hreflang="tr" href="https://antoniovfranco.com/articles/one-extra-zero/tr/">
+<link rel="alternate" hreflang="uk" href="https://antoniovfranco.com/articles/one-extra-zero/uk/">
+<link rel="alternate" hreflang="zh" href="https://antoniovfranco.com/articles/one-extra-zero/zh/">
+<link rel="alternate" hreflang="x-default" href="https://antoniovfranco.com/articles/one-extra-zero/en/">
+<link rel="alternate" type="application/rss+xml" href="/blog/ru/index.xml">
+<meta name="description" content="Исследование распределения заслуг в обучении с подкреплением и влияния дополнительного дисконтирования на обучение.">
+<meta name="author" content="Antonio V. Franco">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:section" content="Обучение с подкреплением">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One Extra Zero">
+<meta property="og:description" content="Исследование распределения заслуг в обучении с подкреплением и влияния дополнительного дисконтирования на обучение.">
+<meta property="og:url" content="https://antoniovfranco.com/articles/one-extra-zero/ru/">
+<meta property="og:site_name" content="Antonio V. Franco">
+<meta property="og:image" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta property="og:image:secure_url" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Разветвляющиеся синие траектории с мягкой волокнистой текстурой и названием One Extra Zero.">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="One Extra Zero">
+<meta name="twitter:description" content="Исследование распределения заслуг в обучении с подкреплением и влияния дополнительного дисконтирования на обучение.">
+<meta name="twitter:image" content="https://antoniovfranco.com/assets/one-extra-zero-cover.png">
+<meta name="twitter:image:alt" content="Разветвляющиеся синие траектории с мягкой волокнистой текстурой и названием One Extra Zero.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script type="application/ld+json" id="hw-seo-graph">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://antoniovfranco.com/#person","name":"Antonio V. Franco","url":"https://antoniovfranco.com/about/ru/","sameAs":["https://github.com/AntonioVFranco","https://x.com/AntonioVFranco"],"affiliation":{"@id":"https://huyawo.com/#organization"}},{"@type":"Organization","@id":"https://huyawo.com/#organization","name":"Huyawo","url":"https://huyawo.com/","sameAs":["https://github.com/OnHuyawo"],"founder":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebSite","@id":"https://antoniovfranco.com/#website","url":"https://antoniovfranco.com/","name":"Antonio V. Franco","inLanguage":["en","hi","pt-BR","es","it","fr","de","el","tr","fa","ar","ru","uk","zh-CN","ja","ko"],"publisher":{"@id":"https://antoniovfranco.com/#person"}},{"@type":"WebPage","@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#webpage","url":"https://antoniovfranco.com/articles/one-extra-zero/ru/","name":"One Extra Zero","inLanguage":"ru","description":"Исследование распределения заслуг в обучении с подкреплением и влияния дополнительного дисконтирования на обучение.","isPartOf":{"@id":"https://antoniovfranco.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","contentUrl":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","width":1920,"height":1080,"caption":"Разветвляющиеся синие траектории с мягкой волокнистой текстурой и названием One Extra Zero."},"mainEntity":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#article"}},{"@type":"BlogPosting","@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#article","url":"https://antoniovfranco.com/articles/one-extra-zero/ru/","headline":"One Extra Zero","description":"Исследование распределения заслуг в обучении с подкреплением и влияния дополнительного дисконтирования на обучение.","inLanguage":"ru","isAccessibleForFree":true,"author":{"@id":"https://antoniovfranco.com/#person"},"publisher":{"@id":"https://antoniovfranco.com/#person"},"image":{"@type":"ImageObject","url":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","contentUrl":"https://antoniovfranco.com/assets/one-extra-zero-cover.png","width":1920,"height":1080,"caption":"Разветвляющиеся синие траектории с мягкой волокнистой текстурой и названием One Extra Zero."},"mainEntityOfPage":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#webpage"},"datePublished":"2026-12-22","dateModified":"2026-12-22","articleSection":"Обучение с подкреплением","articleBody":"Одно действие приносит 10 в 60% попыток. Другое приносит 4 в каждой попытке. Если результата обоих действий приходится ждать одинаково долго, ожидаемая отдача первого выше. Однако в одном из моих экспериментов по окончании обучения модель выбирала первое действие лишь в 0,13% случаев. Чтобы получить такой результат, я не менял ни вероятности выплат, ни размер наград, ни время ожидания. Я добавил лишь одно незавершённое событие с нулевой наградой, относившееся к другой операции. Метод расчёта принял это событие за ещё один шаг по времени и дополнительно дисконтировал награду за первое действие. Я назвал исследование One Extra Zero. Мне хотелось понять, при каких условиях такая ошибка способна перевернуть предпочтение между двумя действиями и как это отражается на обучении моделей. Для этого я создал синтетическую среду, в которой лучшее решение можно было вычислить ещё до начала опытов. Сколько стоит каждое действие? Рассмотрим два действия: A и B. Действие A приносит 10 с вероятностью p, а в остальных попытках даёт ноль. Действие B гарантированно приносит 4. В обоих случаях награда приходит через один шаг после решения. Если не учитывать время, ожидаемая отдача A равна 10p, а B — 4. В обучении с подкреплением награде, которой приходится дольше ждать, можно придать меньшую ценность. Для этого я умножаю её величину на коэффициент дисконтирования за каждый шаг между решением и результатом. Я взял коэффициент 0,5, чтобы его влияние было проще проследить в расчётах. Результат каждого действия приходит через один шаг, поэтому я применяю дисконтирование один раз в обоих случаях. Действие Ожидаемая отдача с одним шагом дисконтирования A 0,5 × 10p = 5p B 0,5 × 4 = 2 Чтобы узнать, начиная с какой вероятности выгодно выбирать A, нужно найти точку, где ожидаемые отдачи сравниваются. 5p = 2 p = 0,4 Если вероятность выплаты выше 40%, ожидаемая отдача A больше. Ниже 40% лучше выбирать B. Ровно при 40% действия равноценны. Теперь посмотрим, что произойдёт, если я добавлю в журнал A промежуточное событие с нулевой наградой. Метод, который обходит события в порядке их добавления, встречает этот ноль раньше выплаты и применяет дисконтирование второй раз. Действие Отдача, рассчитанная после вставки A 0,5 × 0 + 0,5² × 10p = 2,5p B 0,5 × 4 = 2 Снова приравняв значения двух действий, я получаю другую точку равновесия. 2,5p = 2 p = 0,8 По этому расчёту A становится выгоднее B, только если выплата происходит более чем в 80% попыток. Для экспериментов по обучению я выбрал p = 0,6: ровно середину интервала, в котором два метода расчёта отдают предпочтение разным действиям. Метод расчёта Ценность A Ценность B Лучшее действие Правильное дисконтирование 3 2 A Дополнительное дисконтирование A 1,5 2 B Дополнительное дисконтирование вдвое уменьшает значение, приписанное A. Если модель правильно усвоит значения, которые получает во время обучения, то именно поэтому она может научиться выбирать действие с меньшей ожидаемой отдачей в исходной задаче. Несостоявшийся шагРасчёт даёт равенство при 0,4 с одним дисконтированием и при 0,8 с дополнительным. Исходное значение: p = 0,6. Вероятность p того, что A принесёт 10 Вероятность p того, что A принесёт 100,6Ценность A с одним дисконтированием3Ценность B2Ценность A с дополнительным дисконтированием1,5Лучшее действие с одним дисконтированиемAЛучшее действие с дополнительным дисконтированиемBОткуда взялся лишний шаг? Когда решение и его результат идут в журнале друг за другом, по положению событий можно определить, сколько шагов прошло между ними. Сложности начинаются, когда одновременно выполняется несколько операций. Пока я жду результат A, может прийти обновление о другой, ранее начатой операции. Если записывать события по мере поступления, это обновление окажется между решением выбрать A и соответствующей выплатой. Запись сохраняет порядок поступления событий. Ошибка возникает, когда я использую тот же порядок, чтобы посчитать шаги между выбором A и его наградой. В эксперименте я устроил незавершённое событие так, чтобы оно не влияло на результат A и не добавляло шага к его пути. Я мог это знать, поскольку сам задал правила среды. Так я сравнил два способа распределения заслуг. В первом случае я проходил события в порядке добавления и применял дисконтирование за каждую лишнюю позицию в журнале. Во втором считал только шаги по пути, который связывал решение с его результатом. При этом незавершённое событие оставалось в журнале. Сам факт события можно сохранить, не включая его в число шагов между A и выплатой. По той же причине было бы ошибкой удалить из последовательности наград все нули. Если бы A действительно ожидало выплату на один шаг дольше, второе дисконтирование было бы верным. Шаг без немедленной награды может занимать время и относиться к пути, который я оцениваю. Поэтому, прежде чем включать ноль в расчёт, нужно установить, откуда он взялся. Когда у двух путей общее начало Ещё один вопрос, который возник в исследовании: как распределять заслуги, если траектории начинаются одной и той же последовательностью решений, а затем расходятся? Этот общий отрезок я называю общим префиксом. Если награда уже наблюдалась и я хочу распределить заслугу за неё между частями траектории, нужно решить, как учитывать решения из этого префикса. Правило распределения позволяет при объединении путей не посчитать одну и ту же заслугу целиком несколько раз. Чтобы рассчитать ожидаемую отдачу от решения, нужны другие сведения: вероятности всех возможных исходов. У A два исхода. С вероятностью p я получаю 10. С вероятностью 1 − p — ноль. До дисконтирования ожидаемая отдача равна: 10 × p + 0 × (1 − p) = 10p Если изобразить эти исходы двумя ветвями, это не сделает вероятность каждой из них равной 50%. При p = 0,6 простое среднее выплат 10 и ноль составило бы 5. Среднее, взвешенное по вероятностям задачи, равно 6. Я могу проверить, сохраняет ли выбранное правило суммарную заслугу, которую я распределяю. Чтобы проверить, соответствует ли ценность действия его ожидаемой отдаче, нужно также знать распределение исходов и дисконтирование по каждому пути. Одна из этих проверок может пройти, даже если другая не прошла. При каких условиях ошибка меняет наш выбор? Эти расчёты дают возможность изучить влияние дополнительного дисконтирования без обучения модели. При коэффициенте дисконтирования 0,5 оба метода предпочитают B, если вероятность выплаты A ниже 40%. Выше 80% оба предпочитают A. Между этими границами предпочтения двух методов расходятся. На каждой границе один из методов даёт действию A ту же ценность, что и B. Я мог бы выбрать такую вероятность выплаты, при которой оба метода предпочли бы одно действие, хотя один из них неверно оценивал бы A. Проверка только выбранного действия могла бы пропустить эту ошибку. Величина эффекта зависит и от коэффициента дисконтирования. Обозначим этот коэффициент греческой буквой γ, где 0 \u003c γ ≤ 1. Правильный расчёт сравнивает: A = 10γp B = 4γ Приравняв выражения, можно сократить общий множитель γ. Точка равенства остаётся при p = 0,4. Если я дополнительно дисконтирую только A, сравниваются уже: A = 10γ²p B = 4γ Новая точка равенства: p = 0,4 / γ По мере приближения γ к 1 расстояние между двумя точками равенства сокращается. При γ, равном 1, лишний ноль в этой задаче уже не меняет отдачу. Если γ меньше 0,4, то при дополнительном дисконтировании A не превзойдёт B даже с гарантированной выплатой 10. У эксперимента есть ещё одно важное условие: дополнительное дисконтирование я применил только к A. Если бы то же самое произошло с B, ценность обоих действий уменьшилась бы в одной пропорции и предпочтение не изменилось бы. Эти соотношения помогли мне выбрать условия обучения и выделить случаи, когда модель могла бы научиться принимать правильное решение даже при неверных оценках. Что происходит во время обучения? Я начал с диагностических проверок в четыре этапа: 208, 768, 1.440 и 3.888. Затем провёл два исследования обучения: одно с табличным представлением, другое с нейронной сетью. В обоих случаях я сравнивал распределение заслуг по порядку добавления событий с расчётом по пути каждого решения. Я также оставил контрольный сценарий без постороннего события, чтобы проверить, совпадут ли результаты методов там, где они должны насчитать одинаковое число шагов. В каждом исследовании я сопоставлял методы по парным начальным значениям генератора случайных чисел. Так я мог сначала вычислить разность внутри каждой пары, а затем оценить наблюдавшийся эффект. Один из показателей, за которыми я следил, — вероятность выбора A моделью. Я обозначаю её P(A). Её важно отличать от p, вероятности выплаты 10 за действие A. В ходе тестов p оставалась равной 0,6. Модели нужно было выучить, как часто ей стоит выбирать A при таком распределении выплат. Табличное исследование на CPU При табличном представлении ценность действий хранится в таблице. Я начал с этого подхода, чтобы посмотреть на эффект распределения заслуг без аппроксимации значений нейронной сетью. Я использовал 32 парных начальных значения генератора, 1.376.256 эпизодов обучения и 688.128 эпизодов оценки. К концу обучения вероятность выбора A составила 13,18% при расчёте в порядке добавления событий и 93,78% при расчёте по пути. Я также измерял потери (regret): в этой задаче это недополученная ожидаемая отдача по сравнению с лучшим доступным решением. При p = 0,6 ценность A равна 3, а B — 2. Каждый раз, выбирая B, я недополучаю одну единицу ожидаемой отдачи. Если я выбираю A с вероятностью P(A), ожидаемая отдача равна: 3 × P(A) + 2 × (1 − P(A)) = 2 + P(A) Лучшая доступная ожидаемая отдача равна 3, поэтому ожидаемые потери можно вычислить так: 3 − (2 + P(A)) = 1 − P(A) Это позволяет выразить разницу в том, как часто модели выбирают A, в единицах отдачи самой задачи. При расчёте по пути парное снижение потерь составило 0,805963, с интервалом [0,799752; 0,812038]. Исследование с нейронной сетью на GPU Во втором исследовании я использовал нейронную сеть, чтобы выучить значения, которые определяли выбор между A и B. Я работал с 16 парными начальными значениями генератора и 96 наборами параметров. Было проведено 5.505.024 эпизода обучения и 1.376.256 эпизодов оценки. К концу обучения вероятность выбора A составила 0,13% при расчёте по порядку добавления событий и 99,83% при расчёте по пути. Парное снижение потерь составило 0,997008, с интервалом [0,996434; 0,997535]. Модель, обученная с дополнительным дисконтированием, выбрала B практически во всех финальных оценках. Именно этого я ожидал исходя из значений 1,5 для A и 2 для B. В контрольном сценарии без лишнего события результаты двух методов совпали точно. Как меняется предпочтение во время обученияСинтетические эксперименты при p = 0,6 с дополнительным дисконтированием только A. Сравнивайте правила в пределах каждого графика. В исследованиях разные модели, бюджеты и единицы измерения; оси не показывают скорость оборудования.Табличное исследование на CPU: эпоха обучения, P(A)0%25%50%75%100%02565127681024 По порядку добавления (пунктирная линия): 13,18%По пути (сплошная линия): 93,78% Точные значения в точках измеренияТабличное исследование на CPU: P(A)Точка измерения (эпоха обучения)По порядку добавления (пунктирная линия)По пути (сплошная линия)050,0%50,0%149,92187906884400%50,1562330746482700%249,88656446817957300%50,413085042197300%449,81247112888196300%50,7475636662014100%849,5798115419381900%51,3015436577841200%1649,12191461829348300%52,3698341281041100%3248,2033948538227800%54,7009900873986300%6446,00466218821726600%58,2659030976310200%12842,18306831850392500%65,0380582173728600%25635,2242032127412500%76,0690921802893800%51224,94110096214858200%86,8716945246103200%102413,1806545640180600%93,7769482411671400%Исследование нейронной сети на GPU: обновление оптимизатора, P(A)0%25%50%75%100%064128192256 По порядку добавления (пунктирная линия): 0,13%По пути (сплошная линия): 99,83% Точные значения в точках измеренияИсследование нейронной сети на GPU: P(A)Точка измерения (обновление оптимизатора)По порядку добавления (пунктирная линия)По пути (сплошная линия)048,19959215819835700%48,19959215819835700%147,1027676016092300%48,16143829375505400%246,0293846204876900%48,2571359723806400%443,8334723934531200%48,3149193227291100%838,8957649469375600%47,85382747650146500%1629,0654415264725700%47,1436856314539900%3212,80870656482875300%50,6757015362381900%644,13620008621364800%88,6310532689094500%1280,6871366203995421500%99,0766793489456200%2560,12808276187570300%99,8288393020629900%Какие выводы позволяют сделать результаты? В обоих исследованиях я смог направить обучение к действию с меньшей ожидаемой отдачей, введя необоснованное дисконтирование. После перехода к расчёту заслуг по шагам, которые действительно относились к пути решения, модели стали предпочитать A. Точное совпадение результатов в чистом сценарии — важный контроль. Без добавленного мной события оба способа распределения заслуг дали одинаковый результат. В исследовании с нейронной сетью итоговые вероятности оказались ближе к 0% и 100%, чем в табличном исследовании. Я не могу приписать эту разницу использованию GPU: я также изменил представление модели и бюджет обучения. Эти эксперименты не позволяют выделить вклад каждого изменения или сравнить производительность двух типов оборудования. Я также не измерял частоту такой ошибки в реальных системах. Я построил среду, где знал происхождение каждого события, и сознательно выбрал вероятность выплаты из диапазона, в котором ошибочное дисконтирование меняет предпочтение между действиями. В реальной системе выяснить, к какой операции относится событие, может оказаться самым трудным. Когда я предпочитаю не распределять заслугу В эксперименте я знал, что незавершённое обновление не относилось к A. Если бы мне была доступна только последовательность событий, я увидел бы решение, ноль и выплату. У этой последовательности есть два объяснения: либо A действительно ждало награду на шаг дольше, либо во время ожидания пришло обновление от другой операции. При каждом объяснении дисконтирование рассчитывается по-разному. Если по журналу нельзя выяснить, к какой операции относится событие, я предпочитаю оставить вопрос о распределении этой заслуги открытым, пока не смогу связать решение с его результатом. Также нужно знать, какую единицу времени использует задача. Если цель учитывает фактически прошедшее время, ожидание может иметь цену, даже если за этот промежуток в журнале не появилось ни одного нового события от этой операции. Расчёт заслуг по пути решает исследованную мной задачу, если в пути хватает информации, чтобы посчитать нужные шаги. Когда связи неполны или течение времени можно правдоподобно истолковать по-разному, произвольный выбор одного объяснения может внести в расчёт другую ошибку. Что я изучил в AReaL В рамках работы я просмотрел исходный код AReaL, чтобы понять, как конфигурация и контракт rollout описывают данные траектории, от выполнения действий до записи результатов, которые идут в обучение. Я использовал кешированную копию ревизии d185980… и просмотрел строки с 353 по 432, с 464 по 520 и с 670 по 773. Я также изучил конфигурацию и контракт rollout. Мой обзор ограничивался исходным кодом. Я не запускал AReaL в рамках исследования и не обнаружил ошибки в платформе. Поведение, из-за которого предпочтение перевернулось, я сам ввёл в синтетическую среду для One Extra Zero. Это независимое исследование, а не расширение AReaL. Ноутбуки и среды запуска Я подготовил ноутбуки, чтобы инженеры, исследователи и студенты могли проследить расчёты, изучить контрольные проверки и запустить эксперименты CPU и GPU в совместимой среде. Посмотрите ноутбуки в этом репозитории на GitHub: github.com/AntonioVFranco/one-extra-zero В GitHub ноутбуки можно просматривать в статическом виде. Для запуска ячеек нужно открыть файлы в Jupyter, Colab, Kaggle или другой совместимой среде. Ноутбуки CPU позволяют проследить расчёты без нового обучения. В табличном ноутбуке по умолчанию задано TRAIN=False; в ноутбуке GPU RUN=False включает предварительный просмотр, не запуская обучение и не выделяя GPU. Так читатель может изучить результаты до включения запуска. В исследовании с нейронной сетью я использовал PyTorch с CUDA в среде, где было видно ровно два GPU NVIDIA T4. Обучение проходило только на устройстве cuda:0. Второй GPU был доступен, но для обучения не использовался. Чтобы инженерам, исследователям и студентам из разных стран было проще познакомиться с исследованием, я выложил ноутбуки на тех же 16 языках, что и в моём блоге: английский хинди португальский испанский итальянский французский немецкий греческий турецкий персидский арабский русский украинский китайский (упрощённый) японский корейский При переносе эксперимента в другую среду я бы начал с одной проверки. Я записал бы решение и его результат, вычислил отдачу, затем вставил бы между ними событие, заведомо относящееся к другой операции, и повторил расчёт. Если между решением и его результатом прошло столько же времени, то и ценность, приписанная решению, должна остаться прежней. В One Extra Zero разницу между 3 и 1,5 я смог обнаружить простым расчётом, ещё до обучения моделей. Миллионы эпизодов понадобились позже, чтобы увидеть, чему модели научатся на тех значениях, которые я им задал. По вопросам проектов и работы: contact@antoniovfranco.com","hasPart":[{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#one-extra-zero-section-1","name":"Сколько стоит каждое действие?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#one-extra-zero-section-2","name":"Откуда взялся лишний шаг?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#one-extra-zero-section-3","name":"При каких условиях ошибка меняет наш выбор?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#one-extra-zero-section-4","name":"Что происходит во время обучения?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#one-extra-zero-section-5","name":"Какие выводы позволяют сделать результаты?"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#one-extra-zero-section-6","name":"Что я изучил в AReaL"},{"@type":"WebPageElement","@id":"https://antoniovfranco.com/articles/one-extra-zero/ru/#one-extra-zero-section-7","name":"Ноутбуки и среды запуска"}],"translationOfWork":{"@id":"https://antoniovfranco.com/articles/one-extra-zero/pt/#article"},"citation":["https://github.com/AntonioVFranco/one-extra-zero","https://github.com/areal-project/AReaL/commit/d185980d952fe52e74a9235895f2c6aab3acf397","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L353-L432","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L464-L520","https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L670-L773"],"about":[{"@type":"Thing","name":"Обучение с подкреплением"}]}]}</script>
+<script src="../../../assets/editorial.js?v=language-76effe1683b5" defer></script>
+<script src="../../../assets/article-data.js" defer></script>
+<script src="/assets/analytics-config.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+
+
+
+<link rel="preload" as="image" href="/assets/one-extra-zero-cover.png"><link rel="stylesheet" href="/assets/one-extra-zero.css"><script src="/assets/one-extra-zero.js" defer></script><link rel="stylesheet" href="/assets/article-contact-card.css">
+<!-- article-search:start -->
+<meta property="article:author" content="https://antoniovfranco.com/about/ru/">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:modified_time" content="2026-12-22">
+<!-- article-search:end -->
+</head>
+<body class="editorial-article" data-analytics="production">
+<a class="skip-link" href="#content">Skip to the article</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand brand-wordmark" href="../../../ru/" aria-label="Antonio V. Franco">Antonio V. Franco</a>
+  <nav class="header-actions" aria-label="Все статьи">
+    <div class="header-tools">
+      <details class="language">
+        <summary aria-label="Выбрать язык · Русский"><svg class="language" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a16 16 0 0 1 0 18 16 16 0 0 1 0-18Z"></path></svg><span class="language-code">RU</span></summary>
+        <ul class="language-menu"><li><a href="/articles/one-extra-zero/en/" data-lang-choice="en" hreflang="en" lang="en"><span class="code" aria-hidden="true">EN</span>English</a></li><li><a href="/articles/one-extra-zero/hi/" data-lang-choice="hi" hreflang="hi" lang="hi"><span class="code" aria-hidden="true">HI</span>हिन्दी</a></li><li><a href="/articles/one-extra-zero/pt/" data-lang-choice="pt" hreflang="pt" lang="pt"><span class="code" aria-hidden="true">PT</span>Português</a></li><li><a href="/articles/one-extra-zero/es/" data-lang-choice="es" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span>Español</a></li><li><a href="/articles/one-extra-zero/it/" data-lang-choice="it" hreflang="it" lang="it"><span class="code" aria-hidden="true">IT</span>Italiano</a></li><li><a href="/articles/one-extra-zero/fr/" data-lang-choice="fr" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span>Français</a></li><li><a href="/articles/one-extra-zero/de/" data-lang-choice="de" hreflang="de" lang="de"><span class="code" aria-hidden="true">DE</span>Deutsch</a></li><li><a href="/articles/one-extra-zero/el/" data-lang-choice="el" hreflang="el" lang="el"><span class="code" aria-hidden="true">EL</span>Ελληνικά</a></li><li><a href="/articles/one-extra-zero/tr/" data-lang-choice="tr" hreflang="tr" lang="tr"><span class="code" aria-hidden="true">TR</span>Türkçe</a></li><li><a href="/articles/one-extra-zero/fa/" data-lang-choice="fa" hreflang="fa" lang="fa"><span class="code" aria-hidden="true">FA</span>فارسی</a></li><li><a href="/articles/one-extra-zero/ar/" data-lang-choice="ar" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span>العربية</a></li><li><a href="/articles/one-extra-zero/ru/" data-lang-choice="ru" hreflang="ru" lang="ru" aria-current="page"><span class="code" aria-hidden="true">RU</span>Русский</a></li><li><a href="/articles/one-extra-zero/uk/" data-lang-choice="uk" hreflang="uk" lang="uk"><span class="code" aria-hidden="true">UK</span>Українська</a></li><li><a href="/articles/one-extra-zero/zh/" data-lang-choice="zh" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span>简体中文</a></li><li><a href="/articles/one-extra-zero/ja/" data-lang-choice="ja" hreflang="ja" lang="ja"><span class="code" aria-hidden="true">JA</span>日本語</a></li><li><a href="/articles/one-extra-zero/ko/" data-lang-choice="ko" hreflang="ko" lang="ko"><span class="code" aria-hidden="true">KO</span>한국어</a></li></ul>
+      </details>
+      <button type="button" class="tool theme-switch" aria-label="Переключить светлую тему" title="Переключить светлую тему" aria-pressed="false"><svg class="sun" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m-14 0 1.4-1.4M19 5l-1.4 1.4"></path></svg><svg class="moon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20.75 14.1A8.8 8.8 0 0 1 9.9 3.25 9 9 0 1 0 20.75 14.1Z"></path></svg></button>
+    </div>
+  </nav>
+</div></header>
+<main id="content" tabindex="-1">
+<header class="shell article-header">
+  <div class="meta article-eyebrow"><span class="meta-topic">Обучение с подкреплением</span></div>
+  <h1>One Extra Zero</h1>
+  <p class="article-byline">автор: Antonio V. Franco</p>
+  <p class="meta article-published"><time datetime="2026-12-22">22 декабря 2026 г.</time></p>
+  <div class="article-actions">
+    <a class="call-to-action" href="#article-start">Читать статью</a>
+    <button class="share-button" type="button" data-share-url="https://antoniovfranco.com/articles/one-extra-zero/ru/" data-copied="Ссылка скопирована" data-copy-label="Копировать ссылку"><svg class="share" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>Поделиться</span></button>
+    <span class="sr-only" role="status" id="share-status"></span>
+  </div>
+</header>
+<figure class="shell article-art"><img src="/assets/one-extra-zero-cover.png" width="1920" height="1080" alt="Разветвляющиеся синие траектории с мягкой волокнистой текстурой и названием One Extra Zero." fetchpriority="high"></figure>
+<div class="reading-column" id="article-start">
+
+  <aside class="toc"><details><summary>В этой статье</summary><nav aria-label="В этой статье"><ul><li><a href="#one-extra-zero-section-1">Сколько стоит каждое действие?</a></li><li><a href="#one-extra-zero-section-2">Откуда взялся лишний шаг?</a></li><li><a href="#one-extra-zero-section-3">При каких условиях ошибка меняет наш выбор?</a></li><li><a href="#one-extra-zero-section-4">Что происходит во время обучения?</a></li><li><a href="#one-extra-zero-section-5">Какие выводы позволяют сделать результаты?</a></li><li><a href="#one-extra-zero-section-6">Что я изучил в AReaL</a></li><li><a href="#one-extra-zero-section-7">Ноутбуки и среды запуска</a></li></ul></nav></details></aside>
+  <article class="prose" id="article-text"><p>Одно действие приносит 10 в 60% попыток. Другое приносит 4 в каждой попытке. Если результата обоих действий приходится ждать одинаково долго, ожидаемая отдача первого выше. Однако в одном из моих экспериментов по окончании обучения модель выбирала первое действие лишь в 0,13% случаев.</p>
+<p>Чтобы получить такой результат, я не менял ни вероятности выплат, ни размер наград, ни время ожидания. Я добавил лишь одно незавершённое событие с нулевой наградой, относившееся к другой операции. Метод расчёта принял это событие за ещё один шаг по времени и дополнительно дисконтировал награду за первое действие.</p>
+<p>Я назвал исследование <em>One Extra Zero</em>. Мне хотелось понять, при каких условиях такая ошибка способна перевернуть предпочтение между двумя действиями и как это отражается на обучении моделей. Для этого я создал синтетическую среду, в которой лучшее решение можно было вычислить ещё до начала опытов.</p>
+<section id="one-extra-zero-section-1"><h2>Сколько стоит каждое действие?</h2>
+<p>Рассмотрим два действия: A и B.</p>
+<p>Действие A приносит 10 с вероятностью <em>p</em>, а в остальных попытках даёт ноль. Действие B гарантированно приносит 4. В обоих случаях награда приходит через один шаг после решения.</p>
+<p>Если не учитывать время, ожидаемая отдача A равна 10p, а B — 4.</p>
+<p>В обучении с подкреплением награде, которой приходится дольше ждать, можно придать меньшую ценность. Для этого я умножаю её величину на коэффициент дисконтирования за каждый шаг между решением и результатом.</p>
+<p>Я взял коэффициент 0,5, чтобы его влияние было проще проследить в расчётах. Результат каждого действия приходит через один шаг, поэтому я применяю дисконтирование один раз в обоих случаях.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Действие</th>
+<th>Ожидаемая отдача с одним шагом дисконтирования</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>0,5 × 10p = 5p</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>0,5 × 4 = 2</td>
+</tr>
+</tbody>
+</table>
+<p>Чтобы узнать, начиная с какой вероятности выгодно выбирать A, нужно найти точку, где ожидаемые отдачи сравниваются.</p>
+<p><strong>5p = 2</strong></p>
+<p><strong>p = 0,4</strong></p>
+<p>Если вероятность выплаты выше 40%, ожидаемая отдача A больше. Ниже 40% лучше выбирать B. Ровно при 40% действия равноценны.</p>
+<p>Теперь посмотрим, что произойдёт, если я добавлю в журнал A промежуточное событие с нулевой наградой. Метод, который обходит события в порядке их добавления, встречает этот ноль раньше выплаты и применяет дисконтирование второй раз.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Действие</th>
+<th>Отдача, рассчитанная после вставки</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>0,5 × 0 + 0,5² × 10p = 2,5p</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>0,5 × 4 = 2</td>
+</tr>
+</tbody>
+</table>
+<p>Снова приравняв значения двух действий, я получаю другую точку равновесия.</p>
+<p><strong>2,5p = 2</strong></p>
+<p><strong>p = 0,8</strong></p>
+<p>По этому расчёту A становится выгоднее B, только если выплата происходит более чем в 80% попыток.</p>
+<p>Для экспериментов по обучению я выбрал <em>p</em> = 0,6: ровно середину интервала, в котором два метода расчёта отдают предпочтение разным действиям.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Метод расчёта</th>
+<th>Ценность A</th>
+<th>Ценность B</th>
+<th>Лучшее действие</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Правильное дисконтирование</td>
+<td>3</td>
+<td>2</td>
+<td>A</td>
+</tr>
+<tr class="even">
+<td>Дополнительное дисконтирование A</td>
+<td>1,5</td>
+<td>2</td>
+<td>B</td>
+</tr>
+</tbody>
+</table>
+<p>Дополнительное дисконтирование вдвое уменьшает значение, приписанное A. Если модель правильно усвоит значения, которые получает во время обучения, то именно поэтому она может научиться выбирать действие с меньшей ожидаемой отдачей в исходной задаче.</p>
+<section class="oez-card" lang="ru" data-oez-threshold data-a="A" data-b="B" data-tie="Равенство" aria-labelledby="oez-threshold-title">
+<h2 id="oez-threshold-title">Несостоявшийся шаг</h2><p>Расчёт даёт равенство при 0,4 с одним дисконтированием и при 0,8 с дополнительным. Исходное значение: p = 0,6.</p>
+<p hidden><label for="oez-p">Вероятность p того, что A принесёт 10</label><input id="oez-p" type="range" min="0" max="100" step="1" value="60"></p>
+<dl aria-live="polite" aria-atomic="true"><dt>Вероятность p того, что A принесёт 10</dt><dd data-oez-value="0">0,6</dd><dt>Ценность A с одним дисконтированием</dt><dd data-oez-value="1">3</dd><dt>Ценность B</dt><dd data-oez-value="2">2</dd><dt>Ценность A с дополнительным дисконтированием</dt><dd data-oez-value="3">1,5</dd><dt>Лучшее действие с одним дисконтированием</dt><dd data-oez-value="4">A</dd><dt>Лучшее действие с дополнительным дисконтированием</dt><dd data-oez-value="5">B</dd></dl></section></section><section id="one-extra-zero-section-2"><h2>Откуда взялся лишний шаг?</h2>
+<p>Когда решение и его результат идут в журнале друг за другом, по положению событий можно определить, сколько шагов прошло между ними.</p>
+<p>Сложности начинаются, когда одновременно выполняется несколько операций.</p>
+<p>Пока я жду результат A, может прийти обновление о другой, ранее начатой операции. Если записывать события по мере поступления, это обновление окажется между решением выбрать A и соответствующей выплатой.</p>
+<p>Запись сохраняет порядок поступления событий. Ошибка возникает, когда я использую тот же порядок, чтобы посчитать шаги между выбором A и его наградой.</p>
+<p>В эксперименте я устроил незавершённое событие так, чтобы оно не влияло на результат A и не добавляло шага к его пути. Я мог это знать, поскольку сам задал правила среды.</p>
+<p>Так я сравнил два способа распределения заслуг. В первом случае я проходил события в порядке добавления и применял дисконтирование за каждую лишнюю позицию в журнале. Во втором считал только шаги по пути, который связывал решение с его результатом.</p>
+<p>При этом незавершённое событие оставалось в журнале. Сам факт события можно сохранить, не включая его в число шагов между A и выплатой.</p>
+<p>По той же причине было бы ошибкой удалить из последовательности наград все нули.</p>
+<p>Если бы A действительно ожидало выплату на один шаг дольше, второе дисконтирование было бы верным. Шаг без немедленной награды может занимать время и относиться к пути, который я оцениваю.</p>
+<p>Поэтому, прежде чем включать ноль в расчёт, нужно установить, откуда он взялся.</p>
+<h3 id="когда-у-двух-путей-общее-начало">Когда у двух путей общее начало</h3>
+<p>Ещё один вопрос, который возник в исследовании: как распределять заслуги, если траектории начинаются одной и той же последовательностью решений, а затем расходятся? Этот общий отрезок я называю общим префиксом.</p>
+<p>Если награда уже наблюдалась и я хочу распределить заслугу за неё между частями траектории, нужно решить, как учитывать решения из этого префикса. Правило распределения позволяет при объединении путей не посчитать одну и ту же заслугу целиком несколько раз.</p>
+<p>Чтобы рассчитать ожидаемую отдачу от решения, нужны другие сведения: вероятности всех возможных исходов.</p>
+<p>У A два исхода. С вероятностью <em>p</em> я получаю 10. С вероятностью 1 − p — ноль.</p>
+<p>До дисконтирования ожидаемая отдача равна:</p>
+<p><strong>10 × p + 0 × (1 − p) = 10p</strong></p>
+<p>Если изобразить эти исходы двумя ветвями, это не сделает вероятность каждой из них равной 50%.</p>
+<p>При <em>p</em> = 0,6 простое среднее выплат 10 и ноль составило бы 5. Среднее, взвешенное по вероятностям задачи, равно 6.</p>
+<p>Я могу проверить, сохраняет ли выбранное правило суммарную заслугу, которую я распределяю. Чтобы проверить, соответствует ли ценность действия его ожидаемой отдаче, нужно также знать распределение исходов и дисконтирование по каждому пути.</p>
+<p>Одна из этих проверок может пройти, даже если другая не прошла.</p>
+</section><section id="one-extra-zero-section-3"><h2>При каких условиях ошибка меняет наш выбор?</h2>
+<p>Эти расчёты дают возможность изучить влияние дополнительного дисконтирования без обучения модели.</p>
+<p>При коэффициенте дисконтирования 0,5 оба метода предпочитают B, если вероятность выплаты A ниже 40%. Выше 80% оба предпочитают A.</p>
+<p>Между этими границами предпочтения двух методов расходятся. На каждой границе один из методов даёт действию A ту же ценность, что и B.</p>
+<p>Я мог бы выбрать такую вероятность выплаты, при которой оба метода предпочли бы одно действие, хотя один из них неверно оценивал бы A. Проверка только выбранного действия могла бы пропустить эту ошибку.</p>
+<p>Величина эффекта зависит и от коэффициента дисконтирования.</p>
+<p>Обозначим этот коэффициент греческой буквой γ, где 0 &lt; γ ≤ 1. Правильный расчёт сравнивает:</p>
+<p><strong>A = 10γp</strong></p>
+<p><strong>B = 4γ</strong></p>
+<p>Приравняв выражения, можно сократить общий множитель γ. Точка равенства остаётся при <em>p</em> = 0,4.</p>
+<p>Если я дополнительно дисконтирую только A, сравниваются уже:</p>
+<p><strong>A = 10γ²p</strong></p>
+<p><strong>B = 4γ</strong></p>
+<p>Новая точка равенства:</p>
+<p><strong>p = 0,4 / γ</strong></p>
+<p>По мере приближения γ к 1 расстояние между двумя точками равенства сокращается. При γ, равном 1, лишний ноль в этой задаче уже не меняет отдачу.</p>
+<p>Если γ меньше 0,4, то при дополнительном дисконтировании A не превзойдёт B даже с гарантированной выплатой 10.</p>
+<p>У эксперимента есть ещё одно важное условие: дополнительное дисконтирование я применил только к A. Если бы то же самое произошло с B, ценность обоих действий уменьшилась бы в одной пропорции и предпочтение не изменилось бы.</p>
+<p>Эти соотношения помогли мне выбрать условия обучения и выделить случаи, когда модель могла бы научиться принимать правильное решение даже при неверных оценках.</p>
+</section><section id="one-extra-zero-section-4"><h2>Что происходит во время обучения?</h2>
+<p>Я начал с диагностических проверок в четыре этапа: 208, 768, 1.440 и 3.888. Затем провёл два исследования обучения: одно с табличным представлением, другое с нейронной сетью.</p>
+<p>В обоих случаях я сравнивал распределение заслуг по порядку добавления событий с расчётом по пути каждого решения. Я также оставил контрольный сценарий без постороннего события, чтобы проверить, совпадут ли результаты методов там, где они должны насчитать одинаковое число шагов.</p>
+<p>В каждом исследовании я сопоставлял методы по парным начальным значениям генератора случайных чисел. Так я мог сначала вычислить разность внутри каждой пары, а затем оценить наблюдавшийся эффект.</p>
+<p>Один из показателей, за которыми я следил, — вероятность выбора A моделью. Я обозначаю её P(A). Её важно отличать от <em>p</em>, вероятности выплаты 10 за действие A.</p>
+<p>В ходе тестов <em>p</em> оставалась равной 0,6. Модели нужно было выучить, как часто ей стоит выбирать A при таком распределении выплат.</p>
+<h3 id="табличное-исследование-на-cpu">Табличное исследование на CPU</h3>
+<p>При табличном представлении ценность действий хранится в таблице. Я начал с этого подхода, чтобы посмотреть на эффект распределения заслуг без аппроксимации значений нейронной сетью.</p>
+<p>Я использовал 32 парных начальных значения генератора, 1.376.256 эпизодов обучения и 688.128 эпизодов оценки.</p>
+<p>К концу обучения вероятность выбора A составила 13,18% при расчёте в порядке добавления событий и 93,78% при расчёте по пути.</p>
+<p>Я также измерял потери (<em>regret</em>): в этой задаче это недополученная ожидаемая отдача по сравнению с лучшим доступным решением.</p>
+<p>При <em>p</em> = 0,6 ценность A равна 3, а B — 2. Каждый раз, выбирая B, я недополучаю одну единицу ожидаемой отдачи.</p>
+<p>Если я выбираю A с вероятностью P(A), ожидаемая отдача равна:</p>
+<p><strong>3 × P(A) + 2 × (1 − P(A)) = 2 + P(A)</strong></p>
+<p>Лучшая доступная ожидаемая отдача равна 3, поэтому ожидаемые потери можно вычислить так:</p>
+<p><strong>3 − (2 + P(A)) = 1 − P(A)</strong></p>
+<p>Это позволяет выразить разницу в том, как часто модели выбирают A, в единицах отдачи самой задачи.</p>
+<p>При расчёте по пути парное снижение потерь составило <strong>0,805963</strong>, с интервалом <strong>[0,799752; 0,812038]</strong>.</p>
+<h3 id="исследование-с-нейронной-сетью-на-gpu">Исследование с нейронной сетью на GPU</h3>
+<p>Во втором исследовании я использовал нейронную сеть, чтобы выучить значения, которые определяли выбор между A и B.</p>
+<p>Я работал с 16 парными начальными значениями генератора и 96 наборами параметров. Было проведено 5.505.024 эпизода обучения и 1.376.256 эпизодов оценки.</p>
+<p>К концу обучения вероятность выбора A составила 0,13% при расчёте по порядку добавления событий и 99,83% при расчёте по пути.</p>
+<p>Парное снижение потерь составило <strong>0,997008</strong>, с интервалом <strong>[0,996434; 0,997535]</strong>.</p>
+<p>Модель, обученная с дополнительным дисконтированием, выбрала B практически во всех финальных оценках. Именно этого я ожидал исходя из значений 1,5 для A и 2 для B.</p>
+<p>В контрольном сценарии без лишнего события результаты двух методов совпали точно.</p>
+<section class="oez-card" lang="ru" aria-labelledby="oez-charts-title"><h2 id="oez-charts-title">Как меняется предпочтение во время обучения</h2><p>Синтетические эксперименты при p = 0,6 с дополнительным дисконтированием только A. Сравнивайте правила в пределах каждого графика. В исследованиях разные модели, бюджеты и единицы измерения; оси не показывают скорость оборудования.</p><div class="oez-grid"><figure><figcaption><strong>Табличное исследование на CPU</strong>: эпоха обучения, P(A)</figcaption><svg aria-hidden="true" viewBox="0 0 324 198"><line x1="36" x2="306" y1="168.0" y2="168.0" opacity=".25" stroke="currentColor"/><text x="17" y="172.0">0%</text><line x1="36" x2="306" y1="130.5" y2="130.5" opacity=".25" stroke="currentColor"/><text x="17" y="134.5">25%</text><line x1="36" x2="306" y1="93.0" y2="93.0" opacity=".25" stroke="currentColor"/><text x="17" y="97.0">50%</text><line x1="36" x2="306" y1="55.5" y2="55.5" opacity=".25" stroke="currentColor"/><text x="17" y="59.5">75%</text><line x1="36" x2="306" y1="18.0" y2="18.0" opacity=".25" stroke="currentColor"/><text x="17" y="22.0">100%</text><text x="36.0" y="187">0</text><text x="103.5" y="187">256</text><text x="171.0" y="187">512</text><text x="238.5" y="187">768</text><text x="306.0" y="187">1024</text><g class="oez-i"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,93.00 36.26,93.12 36.53,93.17 37.05,93.28 38.11,93.63 40.22,94.32 44.44,95.69 52.88,98.99 69.75,104.73 103.50,115.16 171.00,130.59 306.00,148.23" stroke-dasharray="5 3"/><circle cx="36.00" cy="93.00" r="2" fill="currentColor"/><circle cx="36.26" cy="93.12" r="2" fill="currentColor"/><circle cx="36.53" cy="93.17" r="2" fill="currentColor"/><circle cx="37.05" cy="93.28" r="2" fill="currentColor"/><circle cx="38.11" cy="93.63" r="2" fill="currentColor"/><circle cx="40.22" cy="94.32" r="2" fill="currentColor"/><circle cx="44.44" cy="95.69" r="2" fill="currentColor"/><circle cx="52.88" cy="98.99" r="2" fill="currentColor"/><circle cx="69.75" cy="104.73" r="2" fill="currentColor"/><circle cx="103.50" cy="115.16" r="2" fill="currentColor"/><circle cx="171.00" cy="130.59" r="2" fill="currentColor"/><circle cx="306.00" cy="148.23" r="2" fill="currentColor"/></g><g class="oez-p"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,93.00 36.26,92.77 36.53,92.38 37.05,91.88 38.11,91.05 40.22,89.45 44.44,85.95 52.88,80.60 69.75,70.44 103.50,53.90 171.00,37.69 306.00,27.33"/><circle cx="36.00" cy="93.00" r="2" fill="currentColor"/><circle cx="36.26" cy="92.77" r="2" fill="currentColor"/><circle cx="36.53" cy="92.38" r="2" fill="currentColor"/><circle cx="37.05" cy="91.88" r="2" fill="currentColor"/><circle cx="38.11" cy="91.05" r="2" fill="currentColor"/><circle cx="40.22" cy="89.45" r="2" fill="currentColor"/><circle cx="44.44" cy="85.95" r="2" fill="currentColor"/><circle cx="52.88" cy="80.60" r="2" fill="currentColor"/><circle cx="69.75" cy="70.44" r="2" fill="currentColor"/><circle cx="103.50" cy="53.90" r="2" fill="currentColor"/><circle cx="171.00" cy="37.69" r="2" fill="currentColor"/><circle cx="306.00" cy="27.33" r="2" fill="currentColor"/></g></svg>
+<p><span class="oez-i">По порядку добавления (пунктирная линия): 13,18%</span><br><span class="oez-p">По пути (сплошная линия): 93,78%</span></p>
+<details open><summary>Точные значения в точках измерения</summary><div class="oez-scroll"><table><caption>Табличное исследование на CPU: P(A)</caption><thead><tr><th scope="col">Точка измерения (эпоха обучения)</th><th scope="col">По порядку добавления (пунктирная линия)</th><th scope="col">По пути (сплошная линия)</th></tr></thead><tbody><tr><th scope="row">0</th><td>50,0%</td><td>50,0%</td></tr><tr><th scope="row">1</th><td>49,92187906884400%</td><td>50,1562330746482700%</td></tr><tr><th scope="row">2</th><td>49,88656446817957300%</td><td>50,413085042197300%</td></tr><tr><th scope="row">4</th><td>49,81247112888196300%</td><td>50,7475636662014100%</td></tr><tr><th scope="row">8</th><td>49,5798115419381900%</td><td>51,3015436577841200%</td></tr><tr><th scope="row">16</th><td>49,12191461829348300%</td><td>52,3698341281041100%</td></tr><tr><th scope="row">32</th><td>48,2033948538227800%</td><td>54,7009900873986300%</td></tr><tr><th scope="row">64</th><td>46,00466218821726600%</td><td>58,2659030976310200%</td></tr><tr><th scope="row">128</th><td>42,18306831850392500%</td><td>65,0380582173728600%</td></tr><tr><th scope="row">256</th><td>35,2242032127412500%</td><td>76,0690921802893800%</td></tr><tr><th scope="row">512</th><td>24,94110096214858200%</td><td>86,8716945246103200%</td></tr><tr><th scope="row">1024</th><td>13,1806545640180600%</td><td>93,7769482411671400%</td></tr></tbody></table></div></details></figure><figure><figcaption><strong>Исследование нейронной сети на GPU</strong>: обновление оптимизатора, P(A)</figcaption><svg aria-hidden="true" viewBox="0 0 324 198"><line x1="36" x2="306" y1="168.0" y2="168.0" opacity=".25" stroke="currentColor"/><text x="17" y="172.0">0%</text><line x1="36" x2="306" y1="130.5" y2="130.5" opacity=".25" stroke="currentColor"/><text x="17" y="134.5">25%</text><line x1="36" x2="306" y1="93.0" y2="93.0" opacity=".25" stroke="currentColor"/><text x="17" y="97.0">50%</text><line x1="36" x2="306" y1="55.5" y2="55.5" opacity=".25" stroke="currentColor"/><text x="17" y="59.5">75%</text><line x1="36" x2="306" y1="18.0" y2="18.0" opacity=".25" stroke="currentColor"/><text x="17" y="22.0">100%</text><text x="36.0" y="187">0</text><text x="103.5" y="187">64</text><text x="171.0" y="187">128</text><text x="238.5" y="187">192</text><text x="306.0" y="187">256</text><g class="oez-i"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,95.70 37.05,97.35 38.11,98.96 40.22,102.25 44.44,109.66 52.88,124.40 69.75,148.79 103.50,161.80 171.00,166.97 306.00,167.81" stroke-dasharray="5 3"/><circle cx="36.00" cy="95.70" r="2" fill="currentColor"/><circle cx="37.05" cy="97.35" r="2" fill="currentColor"/><circle cx="38.11" cy="98.96" r="2" fill="currentColor"/><circle cx="40.22" cy="102.25" r="2" fill="currentColor"/><circle cx="44.44" cy="109.66" r="2" fill="currentColor"/><circle cx="52.88" cy="124.40" r="2" fill="currentColor"/><circle cx="69.75" cy="148.79" r="2" fill="currentColor"/><circle cx="103.50" cy="161.80" r="2" fill="currentColor"/><circle cx="171.00" cy="166.97" r="2" fill="currentColor"/><circle cx="306.00" cy="167.81" r="2" fill="currentColor"/></g><g class="oez-p"><polyline fill="none" stroke="currentColor" stroke-width="2" points="36.00,95.70 37.05,95.76 38.11,95.61 40.22,95.53 44.44,96.22 52.88,97.28 69.75,91.99 103.50,35.05 171.00,19.38 306.00,18.26"/><circle cx="36.00" cy="95.70" r="2" fill="currentColor"/><circle cx="37.05" cy="95.76" r="2" fill="currentColor"/><circle cx="38.11" cy="95.61" r="2" fill="currentColor"/><circle cx="40.22" cy="95.53" r="2" fill="currentColor"/><circle cx="44.44" cy="96.22" r="2" fill="currentColor"/><circle cx="52.88" cy="97.28" r="2" fill="currentColor"/><circle cx="69.75" cy="91.99" r="2" fill="currentColor"/><circle cx="103.50" cy="35.05" r="2" fill="currentColor"/><circle cx="171.00" cy="19.38" r="2" fill="currentColor"/><circle cx="306.00" cy="18.26" r="2" fill="currentColor"/></g></svg>
+<p><span class="oez-i">По порядку добавления (пунктирная линия): 0,13%</span><br><span class="oez-p">По пути (сплошная линия): 99,83%</span></p>
+<details open><summary>Точные значения в точках измерения</summary><div class="oez-scroll"><table><caption>Исследование нейронной сети на GPU: P(A)</caption><thead><tr><th scope="col">Точка измерения (обновление оптимизатора)</th><th scope="col">По порядку добавления (пунктирная линия)</th><th scope="col">По пути (сплошная линия)</th></tr></thead><tbody><tr><th scope="row">0</th><td>48,19959215819835700%</td><td>48,19959215819835700%</td></tr><tr><th scope="row">1</th><td>47,1027676016092300%</td><td>48,16143829375505400%</td></tr><tr><th scope="row">2</th><td>46,0293846204876900%</td><td>48,2571359723806400%</td></tr><tr><th scope="row">4</th><td>43,8334723934531200%</td><td>48,3149193227291100%</td></tr><tr><th scope="row">8</th><td>38,8957649469375600%</td><td>47,85382747650146500%</td></tr><tr><th scope="row">16</th><td>29,0654415264725700%</td><td>47,1436856314539900%</td></tr><tr><th scope="row">32</th><td>12,80870656482875300%</td><td>50,6757015362381900%</td></tr><tr><th scope="row">64</th><td>4,13620008621364800%</td><td>88,6310532689094500%</td></tr><tr><th scope="row">128</th><td>0,6871366203995421500%</td><td>99,0766793489456200%</td></tr><tr><th scope="row">256</th><td>0,12808276187570300%</td><td>99,8288393020629900%</td></tr></tbody></table></div></details></figure></div></section></section><section id="one-extra-zero-section-5"><h2>Какие выводы позволяют сделать результаты?</h2>
+<p>В обоих исследованиях я смог направить обучение к действию с меньшей ожидаемой отдачей, введя необоснованное дисконтирование. После перехода к расчёту заслуг по шагам, которые действительно относились к пути решения, модели стали предпочитать A.</p>
+<p>Точное совпадение результатов в чистом сценарии — важный контроль. Без добавленного мной события оба способа распределения заслуг дали одинаковый результат.</p>
+<p>В исследовании с нейронной сетью итоговые вероятности оказались ближе к 0% и 100%, чем в табличном исследовании.</p>
+<p>Я не могу приписать эту разницу использованию GPU: я также изменил представление модели и бюджет обучения. Эти эксперименты не позволяют выделить вклад каждого изменения или сравнить производительность двух типов оборудования.</p>
+<p>Я также не измерял частоту такой ошибки в реальных системах. Я построил среду, где знал происхождение каждого события, и сознательно выбрал вероятность выплаты из диапазона, в котором ошибочное дисконтирование меняет предпочтение между действиями.</p>
+<p>В реальной системе выяснить, к какой операции относится событие, может оказаться самым трудным.</p>
+<h3 id="когда-я-предпочитаю-не-распределять-заслугу">Когда я предпочитаю не распределять заслугу</h3>
+<p>В эксперименте я знал, что незавершённое обновление не относилось к A. Если бы мне была доступна только последовательность событий, я увидел бы решение, ноль и выплату.</p>
+<p>У этой последовательности есть два объяснения: либо A действительно ждало награду на шаг дольше, либо во время ожидания пришло обновление от другой операции.</p>
+<p>При каждом объяснении дисконтирование рассчитывается по-разному.</p>
+<p>Если по журналу нельзя выяснить, к какой операции относится событие, я предпочитаю оставить вопрос о распределении этой заслуги открытым, пока не смогу связать решение с его результатом.</p>
+<p>Также нужно знать, какую единицу времени использует задача. Если цель учитывает фактически прошедшее время, ожидание может иметь цену, даже если за этот промежуток в журнале не появилось ни одного нового события от этой операции.</p>
+<p>Расчёт заслуг по пути решает исследованную мной задачу, если в пути хватает информации, чтобы посчитать нужные шаги.</p>
+<p>Когда связи неполны или течение времени можно правдоподобно истолковать по-разному, произвольный выбор одного объяснения может внести в расчёт другую ошибку.</p>
+</section><section id="one-extra-zero-section-6"><h2>Что я изучил в AReaL</h2>
+<p>В рамках работы я просмотрел исходный код AReaL, чтобы понять, как конфигурация и контракт <em>rollout</em> описывают данные траектории, от выполнения действий до записи результатов, которые идут в обучение.</p>
+<p>Я использовал кешированную копию ревизии <code><a href="https://github.com/areal-project/AReaL/commit/d185980d952fe52e74a9235895f2c6aab3acf397">d185980…</a></code> и просмотрел строки с <a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L353-L432">353 по 432</a>, с <a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L464-L520">464 по 520</a> и с <a href="https://github.com/areal-project/AReaL/blob/d185980d952fe52e74a9235895f2c6aab3acf397/areal/experimental/openai/cache.py#L670-L773">670 по 773</a>. Я также изучил конфигурацию и контракт <em>rollout</em>.</p>
+<p>Мой обзор ограничивался исходным кодом. Я не запускал AReaL в рамках исследования и не обнаружил ошибки в платформе.</p>
+<p>Поведение, из-за которого предпочтение перевернулось, я сам ввёл в синтетическую среду для <em>One Extra Zero</em>. Это независимое исследование, а не расширение AReaL.</p>
+</section><section id="one-extra-zero-section-7"><h2>Ноутбуки и среды запуска</h2>
+<p>Я подготовил ноутбуки, чтобы инженеры, исследователи и студенты могли проследить расчёты, изучить контрольные проверки и запустить эксперименты CPU и GPU в совместимой среде.</p>
+<p>Посмотрите ноутбуки в этом репозитории на GitHub:</p>
+<p><a href="https://github.com/AntonioVFranco/one-extra-zero">github.com/AntonioVFranco/one-extra-zero</a></p>
+<p>В GitHub ноутбуки можно просматривать в статическом виде. Для запуска ячеек нужно открыть файлы в Jupyter, Colab, Kaggle или другой совместимой среде.</p>
+<p>Ноутбуки CPU позволяют проследить расчёты без нового обучения. В табличном ноутбуке по умолчанию задано <code>TRAIN=False</code>; в ноутбуке GPU <code>RUN=False</code> включает предварительный просмотр, не запуская обучение и не выделяя GPU. Так читатель может изучить результаты до включения запуска.</p>
+<p>В исследовании с нейронной сетью я использовал PyTorch с CUDA в среде, где было видно ровно два GPU NVIDIA T4. Обучение проходило только на устройстве <code>cuda:0</code>. Второй GPU был доступен, но для обучения не использовался.</p>
+<p>Чтобы инженерам, исследователям и студентам из разных стран было проще познакомиться с исследованием, я выложил ноутбуки на тех же 16 языках, что и в моём блоге:</p>
+<ol type="1">
+<li>английский</li>
+<li>хинди</li>
+<li>португальский</li>
+<li>испанский</li>
+<li>итальянский</li>
+<li>французский</li>
+<li>немецкий</li>
+<li>греческий</li>
+<li>турецкий</li>
+<li>персидский</li>
+<li>арабский</li>
+<li>русский</li>
+<li>украинский</li>
+<li>китайский (упрощённый)</li>
+<li>японский</li>
+<li>корейский</li>
+</ol>
+<p>При переносе эксперимента в другую среду я бы начал с одной проверки. Я записал бы решение и его результат, вычислил отдачу, затем вставил бы между ними событие, заведомо относящееся к другой операции, и повторил расчёт.</p>
+<p>Если между решением и его результатом прошло столько же времени, то и ценность, приписанная решению, должна остаться прежней.</p>
+<p>В <em>One Extra Zero</em> разницу между 3 и 1,5 я смог обнаружить простым расчётом, ещё до обучения моделей. Миллионы эпизодов понадобились позже, чтобы увидеть, чему модели научатся на тех значениях, которые я им задал.</p>
+</section>
+<p class="article-contact">По вопросам проектов и работы:<br>
+<bdi dir="ltr"><!--email_off-->contact@antoniovfranco.com<!--/email_off--></bdi></p></article></div>
+</main>
+<footer class="site-footer"><div class="shell footer-row">
+  <small class="brand brand-wordmark footer-brand">© Antonio V. Franco</small>
+  <div class="footer-links"><a href="../../../privacy/ru/">Конфиденциальность</a></div>
+</div></footer>
+</body></html>

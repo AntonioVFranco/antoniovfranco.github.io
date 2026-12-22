@@ -1,0 +1,12 @@
+.oez-card{margin-block:2rem;padding:clamp(.75rem,3vw,1.5rem);border:1px solid currentColor;border-radius:1rem;min-inline-size:0}
+.oez-card input[type=range]{width:100%;min-height:44px;accent-color:#73a3ff}
+.oez-card summary{cursor:pointer;padding:.6rem 0}
+.oez-card :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.oez-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
+.oez-grid figure{margin:0;min-width:0}
+.oez-card svg{display:block;width:100%;height:auto;color:inherit;direction:ltr}
+.oez-card svg text{fill:currentColor;font:12px system-ui;text-anchor:middle}
+.oez-card .oez-scroll{overflow:auto}
+.oez-card th,.oez-card td{padding:.35rem;text-align:start}
+.oez-i{color:#697a97}.oez-p{color:#2866c6}
+[data-theme=dark] .oez-i{color:#aebdd5}[data-theme=dark] .oez-p{color:#77a8ff}
