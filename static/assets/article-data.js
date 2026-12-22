@@ -3,19 +3,19 @@
 
   const language = document.documentElement.lang;
   const labels = {
-    en: ['Table', 'Chart', 'Download CSV', 'Sort by', 'Scroll to see all columns', 'Article data'],
-    pt: ['Tabela', 'Gráfico', 'Baixar CSV', 'Ordenar por', 'Role para ver todas as colunas', 'Dados do artigo'],
-    es: ['Tabla', 'Gráfico', 'Descargar CSV', 'Ordenar por', 'Desplaza para ver todas las columnas', 'Datos del artículo'],
-    zh: ['表格', '图表', '下载 CSV', '排序依据', '滑动以查看全部列', '文章数据'],
-    ar: ['الجدول', 'الرسم البياني', 'تنزيل CSV', 'فرز حسب', 'مرّر لعرض كل الأعمدة', 'بيانات المقال'],
-    ru: ['Таблица', 'График', 'Скачать CSV', 'Сортировать по', 'Прокрутите, чтобы увидеть все столбцы', 'Данные статьи'],
-    it: ['Tabella', 'Grafico', 'Scarica CSV', 'Ordina per', 'Scorri per vedere tutte le colonne', 'Dati dell’articolo'],
-    fr: ['Tableau', 'Graphique', 'Télécharger le CSV', 'Trier par', 'Faites défiler pour voir toutes les colonnes', 'Données de l’article'],
-    de: ['Tabelle', 'Diagramm', 'CSV herunterladen', 'Sortieren nach', 'Scrollen, um alle Spalten zu sehen', 'Artikeldaten'],
-    ja: ['表', 'グラフ', 'CSV をダウンロード', '並べ替え', 'スクロールしてすべての列を表示', '記事データ'],
-    ko: ['표', '차트', 'CSV 다운로드', '정렬 기준', '스크롤하여 모든 열 보기', '기사 데이터'],
+    en: ['Table', 'Chart', 'Sort by', 'Scroll to see all columns', 'Article data'],
+    pt: ['Tabela', 'Gráfico', 'Ordenar por', 'Role para ver todas as colunas', 'Dados do artigo'],
+    es: ['Tabla', 'Gráfico', 'Ordenar por', 'Desplaza para ver todas las columnas', 'Datos del artículo'],
+    zh: ['表格', '图表', '排序依据', '滑动以查看全部列', '文章数据'],
+    ar: ['الجدول', 'الرسم البياني', 'فرز حسب', 'مرّر لعرض كل الأعمدة', 'بيانات المقال'],
+    ru: ['Таблица', 'График', 'Сортировать по', 'Прокрутите, чтобы увидеть все столбцы', 'Данные статьи'],
+    it: ['Tabella', 'Grafico', 'Ordina per', 'Scorri per vedere tutte le colonne', 'Dati dell’articolo'],
+    fr: ['Tableau', 'Graphique', 'Trier par', 'Faites défiler pour voir toutes les colonnes', 'Données de l’article'],
+    de: ['Tabelle', 'Diagramm', 'Sortieren nach', 'Scrollen, um alle Spalten zu sehen', 'Artikeldaten'],
+    ja: ['表', 'グラフ', '並べ替え', 'スクロールしてすべての列を表示', '記事データ'],
+    ko: ['표', '차트', '정렬 기준', '스크롤하여 모든 열 보기', '기사 데이터'],
   };
-  const [tableLabel, chartLabel, downloadLabel, sortLabel, scrollLabel, dataLabel] = labels[language.split('-')[0]] || labels.en;
+  const [tableLabel, chartLabel, sortLabel, scrollLabel, dataLabel] = labels[language.split('-')[0]] || labels.en;
   const collator = new Intl.Collator(language, { numeric: true, sensitivity: 'base' });
 
   function element(tag, className, text) {
@@ -162,24 +162,6 @@
     });
   }
 
-  function csvCell(cell) {
-    let value = cellText(cell);
-    if (cellValue(cell) === null && /^[=+@-]/.test(value)) value = "'" + value;
-    return '"' + value.replaceAll('"', '""') + '"';
-  }
-
-  function downloadCsv(table, index) {
-    const csv = [...table.rows].map(row => [...row.cells].map(csvCell).join(',')).join('\r\n');
-    const url = URL.createObjectURL(new Blob(['\ufeff', csv, '\r\n'], { type: 'text/csv;charset=utf-8' }));
-    const download = element('a');
-    download.href = url;
-    download.download = `article-data-${index + 1}.csv`;
-    document.body.append(download);
-    download.click();
-    download.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  }
-
   function wrap(table) {
     let scroll = table.parentElement;
     if (!scroll.classList.contains('data-scroll')) {
@@ -202,7 +184,7 @@
     return { panel, scroll };
   }
 
-  function enhance(table, index) {
+  function enhance(table) {
     const { panel, scroll } = wrap(table);
     const headers = [...(table.tHead?.rows[0]?.cells || [])];
     const rows = [...(table.tBodies[0]?.rows || [])];
@@ -212,9 +194,9 @@
       );
 
     if (plainGrid) {
-      const toolbar = element('div', 'data-toolbar');
       const plot = chartFor(table, panel, headers, rows);
       if (plot) {
+        const toolbar = element('div', 'data-toolbar');
         const viewGroup = element('div', 'data-views');
         viewGroup.setAttribute('role', 'group');
         viewGroup.setAttribute('aria-label', dataLabel);
@@ -232,19 +214,10 @@
         chartButton.addEventListener('click', () => setView(true));
         viewGroup.append(tableButton, chartButton);
         toolbar.append(viewGroup);
+        scroll.before(toolbar);
         panel.append(plot);
         setView(false);
       }
-      const download = element('button', 'data-button', 'CSV');
-      download.type = 'button';
-      download.title = downloadLabel;
-      download.setAttribute('aria-label', downloadLabel);
-      const icon = svg('svg', { viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.7, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': true });
-      icon.append(svg('path', { d: 'M12 3v12m-4-4 4 4 4-4M5 16v5h14v-5' }));
-      download.prepend(icon);
-      download.addEventListener('click', () => downloadCsv(table, index));
-      toolbar.append(download);
-      scroll.before(toolbar);
       if (rows.filter(row => !row.hasAttribute('data-fixed-row')).length > 1 && !table.hasAttribute('data-no-sort')) {
         initSort(table, headers);
       }

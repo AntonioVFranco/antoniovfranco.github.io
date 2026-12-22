@@ -23,7 +23,9 @@ PALETTE = {'light': ('rgb(255, 255, 255)', 'rgb(0, 0, 0)', 'rgb(255, 255, 255)')
 def main():
     arg = argparse.ArgumentParser(description=__doc__)
     arg.add_argument('--root', type=Path, default=Path('static'))
-    root = arg.parse_args().root.resolve()
+    arg.add_argument('--data-ui-only', action='store_true', help='Run the data component regression only')
+    options = arg.parse_args()
+    root = options.root.resolve()
 
     def route_local(route):
         u = urlsplit(route.request.url)
@@ -49,6 +51,98 @@ def main():
     with sync_playwright() as p:
         executable = os.environ.get('EDITORIAL_CHROMIUM')
         browser = p.chromium.launch(executable_path=executable, args=['--no-sandbox'])
+        # The shared component must never create export controls, even after
+        # expanding a card. Exercise every published locale and article, not
+        # just the latest article, at mobile and desktop viewport widths.
+        article_checks = table_checks = sort_checks = 0
+        for width, theme in ((390, 'dark'), (1024, 'light')):
+            with browser_context(browser, width, theme) as context:
+                page = context.new_page()
+                errors = []
+                page.on('pageerror', lambda error: errors.append(str(error)))
+                for lang in LANGUAGES:
+                    feed = ET.parse(root / 'blog' / lang / 'index.xml')
+                    for item in feed.findall('channel/item'):
+                        path = urlsplit(item.findtext('link')).path
+                        label = (lang, path, width, theme)
+                        errors.clear()
+                        response = page.goto(HOST + path, wait_until='domcontentloaded')
+                        assert response and response.ok, label
+                        page.locator('article.prose details').evaluate_all(
+                            "nodes=>nodes.forEach(n=>n.open=true)")
+                        result = page.evaluate("""() => {
+                            const article = document.querySelector('article.prose');
+                            const tables = [...article.querySelectorAll('table')];
+                            const panels = [...article.querySelectorAll('.article-data')];
+                            const exports = article.querySelectorAll(
+                                '.data-toolbar > .data-button, .article-data [download]').length;
+                            let sorts = 0, invalid = 0;
+                            for (const panel of panels) {
+                                const table = panel.querySelector('table');
+                                const toolbar = panel.querySelector(':scope > .data-toolbar');
+                                const plot = panel.querySelector(':scope > .data-plot');
+                                if (!!toolbar !== !!plot ||
+                                    (toolbar && toolbar.querySelectorAll('.data-views > button').length !== 2) ||
+                                    !table || !table.getBoundingClientRect().height) invalid++;
+                                const sort = table?.querySelector('.data-sort');
+                                if (sort) {
+                                    const rows = () => JSON.stringify([...table.tBodies[0].rows]
+                                        .map(row => row.textContent).sort());
+                                    const before = rows();
+                                    sort.click();
+                                    if (sort.parentElement.getAttribute('aria-sort') !== 'ascending') invalid++;
+                                    sort.click();
+                                    if (sort.parentElement.getAttribute('aria-sort') !== 'descending' ||
+                                        rows() !== before) invalid++;
+                                    sorts++;
+                                }
+                            }
+                            return {exports, invalid, sorts, tables: tables.length, panels: panels.length};
+                        }""")
+                        assert result['exports'] == result['invalid'] == 0, (label, result)
+                        assert result['tables'] == result['panels'], (label, result)
+                        table_checks += result['tables']
+                        sort_checks += result['sorts']
+                        assert not errors, (label, errors)
+                        article_checks += 1
+
+        # Real published cards mostly use dedicated chart widgets. Keep the
+        # shared chart/table switch and point interactions tested on real DOM
+        # with fixtures even if no current page opts into data-chart.
+        with browser_context(browser, 390, 'dark') as context:
+            page = context.new_page()
+            page.set_content("""<html lang="en"><article class="prose">
+              <table data-chart="bar"><thead><tr><th>Name</th><th>Value</th></tr></thead>
+                <tbody><tr><td>A</td><td data-value="2">2</td></tr><tr><td>B</td><td data-value="-1">-1</td></tr></tbody></table>
+              <table data-chart="line"><thead><tr><th>Name</th><th>Value</th></tr></thead>
+                <tbody><tr><td>A</td><td data-value="2">2</td></tr><tr><td>B</td><td data-value="5">5</td></tr></tbody></table>
+              <table><thead><tr><th>Name</th><th>Value</th></tr></thead>
+                <tbody><tr><td>A</td><td>2</td></tr><tr><td>B</td><td>5</td></tr></tbody></table>
+              </article></html>""")
+            page.add_script_tag(path=root / 'assets' / 'article-data.js')
+            panels = page.locator('.article-data')
+            expect(panels).to_have_count(3)
+            expect(page.locator('.data-toolbar')).to_have_count(2)
+            expect(page.locator('.data-toolbar > .data-button')).to_have_count(0)
+            for panel in panels.all()[:2]:
+                controls = panel.locator('.data-views button')
+                expect(controls).to_have_count(2)
+                controls.nth(1).click()
+                expect(panel.locator('.data-plot')).to_be_visible()
+                expect(panel.locator('.data-scroll')).to_be_hidden()
+                expect(controls.nth(1)).to_have_attribute('aria-pressed', 'true')
+                controls.nth(0).click()
+                expect(panel.locator('.data-scroll')).to_be_visible()
+                expect(panel.locator('.data-plot')).to_be_hidden()
+            panels.nth(1).locator('.data-views button').nth(1).click()
+            panels.nth(1).locator('.plot-line-labels button').nth(1).click()
+            expect(panels.nth(1).locator('.plot-detail')).to_have_text('B · 5')
+        assert article_checks and table_checks and sort_checks
+        print(f'PASS: {article_checks} localized article views, {table_checks} enhanced tables, '
+              f'{sort_checks} reversible sorts, and both chart control fixtures; no data exports.')
+        if options.data_ui_only:
+            return
+
         for width in WIDTHS:
             for theme in PALETTE:
                 bg, active_bg, active_text = PALETTE[theme]
@@ -260,21 +354,15 @@ def main():
                     expect(page.locator('html')).to_have_attribute('dir', 'rtl' if lang in {'ar', 'fa'} else 'ltr')
                     expect(page.locator('.oez-grid figure').nth(0).locator('tbody tr')).to_have_count(12)
                     expect(page.locator('.oez-grid figure').nth(1).locator('tbody tr')).to_have_count(10)
-                    # Expanding both measured-value tables must keep their CSV controls
-                    # compact; the responsive chart SVG rule must never style button icons.
+                    # Expanding measured-value tables reveals data, not downloads.
                     for fig in page.locator('.oez-grid figure').all():
                         details = fig.locator('details')
                         summary = details.locator('summary')
                         if details.get_attribute('open') is None:
                             summary.click()
-                        control = fig.locator('.data-toolbar .data-button').last
-                        expect(control).to_be_visible()
-                        icon = control.locator('svg')
-                        expect(icon).to_have_count(1)
-                        icon_rect, control_rect = icon.bounding_box(), control.bounding_box()
-                        assert icon_rect and 10 <= icon_rect['width'] <= 24 and 10 <= icon_rect['height'] <= 24, (lang, icon_rect)
-                        assert control_rect and 24 <= control_rect['height'] <= 56 and control_rect['width'] <= 120, (lang, control_rect)
-                        assert control.get_attribute('aria-label'), lang
+                        expect(fig.locator('table')).to_be_visible()
+                        expect(fig.locator('.data-toolbar')).to_have_count(0)
+                        expect(fig.locator('.data-sort').first).to_be_visible()
                         assert fig.locator('tbody td').first.evaluate("(e)=>getComputedStyle(e).whiteSpace") == 'nowrap', lang
             for lang in ('pt', 'ar', 'fa'):
                 for width in (320, 390, 1024):

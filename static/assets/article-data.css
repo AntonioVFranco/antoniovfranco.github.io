@@ -31,7 +31,6 @@
   display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .4rem;
   min-block-size: 2.85rem; padding: .2rem .35rem .45rem;
 }
-.data-toolbar > .data-button:last-child { margin-inline-start: auto; }
 .data-views { display: inline-flex; gap: .15rem; align-items: center; background: var(--data-raised); padding: .18rem; border-radius: .7rem; }
 .data-button {
   display: inline-flex; align-items: center; justify-content: center; gap: .32rem;
@@ -40,7 +39,6 @@
 }
 .data-button:hover { color: var(--data-ink); background: var(--data-raised); }
 .data-button[aria-pressed="true"] { color: var(--data-accent); background: var(--data-selected); }
-.data-button svg { inline-size: .94rem; block-size: .94rem; }
 .data-scroll {
   overflow-x: auto; overscroll-behavior-inline: contain; scrollbar-width: thin;
   border-radius: .8rem; background: var(--bg);
