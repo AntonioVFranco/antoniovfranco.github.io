@@ -50,6 +50,7 @@ def validate_routes():
         '/articles/ai-quantum-computing-fourth-dimension/en/',
         '/articles/designing-my-mathematics-study-environment/en/',
         '/articles/introducing-shansu/en/',
+        '/articles/one-extra-zero/en/',
         '/articles/universeamplun-beta-01/en/',
         '/articles/what-looking-around-can-reveal-about-a-signal/en/',
         '/articles/when-do-two-squares-overlap/en/',

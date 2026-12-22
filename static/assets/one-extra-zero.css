@@ -4,8 +4,11 @@
 .oez-card :focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .oez-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
 .oez-grid figure{margin:0;min-width:0}
-.oez-card svg{display:block;width:100%;height:auto;color:inherit;direction:ltr}
-.oez-card svg text{fill:currentColor;font:12px system-ui;text-anchor:middle}
+.oez-grid figure > svg{display:block;inline-size:100%;max-inline-size:100%;block-size:auto;color:inherit;direction:ltr}
+.oez-grid figure > svg text{fill:currentColor;font:12px system-ui;text-anchor:middle}
+.oez-grid .data-toolbar .data-button{white-space:nowrap;flex:none}
+.oez-grid .data-toolbar .data-button > svg{inline-size:.94rem;block-size:.94rem;flex:none}
+.oez-grid .data-scroll td{white-space:nowrap;font-variant-numeric:tabular-nums}
 .oez-card .oez-scroll{overflow:auto}
 .oez-card th,.oez-card td{padding:.35rem;text-align:start}
 .oez-i{color:#697a97}.oez-p{color:#2866c6}

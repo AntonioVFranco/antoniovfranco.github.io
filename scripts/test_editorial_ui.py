@@ -260,6 +260,22 @@ def main():
                     expect(page.locator('html')).to_have_attribute('dir', 'rtl' if lang in {'ar', 'fa'} else 'ltr')
                     expect(page.locator('.oez-grid figure').nth(0).locator('tbody tr')).to_have_count(12)
                     expect(page.locator('.oez-grid figure').nth(1).locator('tbody tr')).to_have_count(10)
+                    # Expanding both measured-value tables must keep their CSV controls
+                    # compact; the responsive chart SVG rule must never style button icons.
+                    for fig in page.locator('.oez-grid figure').all():
+                        details = fig.locator('details')
+                        summary = details.locator('summary')
+                        if details.get_attribute('open') is None:
+                            summary.click()
+                        control = fig.locator('.data-toolbar .data-button').last
+                        expect(control).to_be_visible()
+                        icon = control.locator('svg')
+                        expect(icon).to_have_count(1)
+                        icon_rect, control_rect = icon.bounding_box(), control.bounding_box()
+                        assert icon_rect and 10 <= icon_rect['width'] <= 24 and 10 <= icon_rect['height'] <= 24, (lang, icon_rect)
+                        assert control_rect and 24 <= control_rect['height'] <= 56 and control_rect['width'] <= 120, (lang, control_rect)
+                        assert control.get_attribute('aria-label'), lang
+                        assert fig.locator('tbody td').first.evaluate("(e)=>getComputedStyle(e).whiteSpace") == 'nowrap', lang
             for lang in ('pt', 'ar', 'fa'):
                 for width in (320, 390, 1024):
                     for js in (True, False):
